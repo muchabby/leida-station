@@ -1,18 +1,35 @@
-// 舆情数据文件 — 由 fetch.js / fetch-xhs.js / fetch-zhihu.js / fetch-maimai.js 自动写入，请勿手动编辑
+// 舆情数据文件 — 由 fetch.js / fetch-xhs.js 自动写入，请勿手动编辑
 // 页面通过 <script src="data.js"> 读取，避免 file:// 下 fetch 被浏览器拦截
 window.MONITOR_DATA = {
-  "updatedAt": "2026-11-28 21:34",
-  "keywords": [
-    "吉比特",
-    "雷霆游戏"
-  ],
   "loginStatus": {
     "脉脉": {
       "failedSince": "2026-11-24 11:00",
       "lastCheck": "2026-11-29 11:00"
     }
   },
+  "updatedAt": "2026-11-28 21:34",
+  "keywords": [
+    "吉比特",
+    "雷霆游戏"
+  ],
   "items": [
+    {
+      "id": "media-21xnpo",
+      "platform": "触乐",
+      "title": "触乐本周行业大事：《GTA6》首周末销量预估超4490万份，《蓝色星原：旅谣》流水破亿，年末二游混战正式拉开序幕",
+      "summary": "■ 北京市出版版权协会主办的游戏年会在京举行 11月25日，由北京市出版版权协会主办的游戏年会在北京国家会议中心举行，本次年会由北京朝阳国家文化产业创新实验区管理委员会、北京市朝阳区奥运村街道办事处协办，以&ldquo;智汇京游，竞驰新程&rdquo;为主题。 本次年会设置了四场特色配套活动，覆盖产业出海、合规维权、安全防护、政企服务多个维度，在25日下午同步开展。 本次年会是北京市出版版权协会举办的首次年会，集中展示北京游戏产业年度发",
+      "url": "http://www.chuapp.com/article/291796.html",
+      "sentiment": "negative",
+      "time": "2026-11-28 19:03",
+      "tags": [
+        "触乐",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "经营管理"
+    },
     {
       "id": "xhs-6b0a4933000000002b028e3d",
       "platform": "小红书",
@@ -42,7 +59,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "再也不玩抽象了 游戏圈现状 二游推荐",
       "summary": "momo · 👍2 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6b09b552000000002b01e640?xsec_token=ABccr0Wc1B9cC9jldXU7GHGB8vpoLHw-KorcMH70o6z7s=",
+      "url": "https://www.xiaohongshu.com/explore/6b09b552000000002b01e640?xsec_token=ABccr0Wc1B9cC9jldXU7GHGJ7g7fShd2u7to4547-mdXs=",
       "sentiment": "neutral",
       "time": "2026-11-28 00:52",
       "tags": [
@@ -55,9 +72,96 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
+    },
+    {
+      "id": "xhs-6b09a0590000000023013e66",
+      "platform": "小红书",
+      "title": "求问吉比特财务专员",
+      "summary": "momo · 👍3 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/6b09a0590000000023013e66?xsec_token=ABccr0Wc1B9cC9jldXU7GHGJSphh0q0vNeI77zVTnyslo=",
+      "sentiment": "neutral",
+      "time": "2026-11-27 23:23",
+      "tags": [
+        "小红书",
+        "吉比特",
+        "👍3",
+        "秋招每日一投",
+        "吉比特招聘",
+        "吉比特秋招",
+        "秋招有路子"
+      ],
+      "category": "小红书",
+      "_srcKw": "吉比特",
+      "topic": "公司综合"
+    },
+    {
+      "id": "media-1kw1bh",
+      "platform": "触乐",
+      "title": "游戏大厂都在投入的AI漫剧，中小团队却用不起",
+      "summary": "&ldquo;啊？真出剧了，我还以为广告呢？&rdquo;这是一条来自3D AI短剧《全球淹没，我靠净水器称霸末日》的评论。 这部短剧是益世界《疯狂水世界》官方自制的衍生作品，今年8月在红果漫剧、火龙漫剧、抖音等多平台上线。它沿用了游戏的世界观，同时增加了网文爽剧常见的&ldquo;底层逆袭&rdquo;情节元素。目前，该部短剧在抖音总播放量已超346.9万。 《疯狂水世界》官方短剧《全球淹没，我靠净水器称霸末日》 2026年以来，AI",
+      "url": "http://www.chuapp.com/article/291797.html",
+      "sentiment": "positive",
+      "time": "2026-11-27 19:05",
+      "tags": [
+        "触乐",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8ck8f",
+      "platform": "GameLook",
+      "title": "游戏人热议：《GTA6》有哪些不可思议之处？",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/《GTA6》已经上线差不多一周时间了，这一周时间我们已经听到了太多《GTA6》在数据层面创造历史的消息，包括MC站媒体评...",
+      "url": "http://www.gamelook.com.cn/2026/11/607358/",
+      "sentiment": "positive",
+      "time": "2026-11-27 10:59",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8chbd",
+      "platform": "GameLook",
+      "title": "育碧要求新立项游戏用AI、不用AI必须给解释！引发员工吐槽",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/接连在生成式AI领域动作频频的育碧，近日又一次整出了新活。 先是上周高调成立了专注于生成式AI的子公司Motherbra...",
+      "url": "http://www.gamelook.com.cn/2026/11/607396/",
+      "sentiment": "negative",
+      "time": "2026-11-27 09:13",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "经营管理"
+    },
+    {
+      "id": "media-fyyr1z",
+      "platform": "游戏陀螺",
+      "title": "七年研发、三年创收534亿元，这款休闲游戏再创记录",
+      "summary": "近日，Scopely官宣旗下休闲游戏《Monopoly Go》玩家累计支出突破80亿美元（约534亿元人民币）。 这一成绩在2026年夏季达成，较2025年公布的60亿美元有明显增长。 《Monopoly Go》于2023年4月正式上线，项目研发周期长达七年。游戏上线不到半年，玩家累计支出突破10亿美元，上线一周年达到30亿美元，直至2026年夏季跨过80亿美元关口，从首发算起历时三年有余。 目前该游戏的收入主要来自应用内购买，以及网页",
+      "url": "https://www.youxituoluo.com/535096.html",
+      "sentiment": "positive",
+      "time": "2026-11-26 23:02",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
     },
     {
       "id": "xhs-6b08420e000000002a038723",
@@ -78,6 +182,40 @@ window.MONITOR_DATA = {
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
+    },
+    {
+      "id": "media-gg0dg6",
+      "platform": "游戏陀螺",
+      "title": "超3000万预约，上海厂商今天把「没人做过」的大世界二游做成了",
+      "summary": "今天，《蓝色星原：旅谣》（以下简称《蓝色星原》）正式公测了。 作为今年市场上压箱底的美少女捉宠大世界二游，《蓝色星原》上线前就已经达成了全网3000万玩家预约。 目前，游戏在B站的评价也稳定在9.2的高分。 回过头来看，这款产品的首次亮相依然让人印象深刻：作为蛮啾旗下首款3D大世界旗舰产品，它既有&ldquo;蛮啾味&rdquo;美少女的熟悉感，又有奇波的新鲜感，还带着浓厚的异世界王道冒险氛围。 而今天，《蓝色星原》正式交出了答卷：这款",
+      "url": "https://www.youxituoluo.com/535095.html",
+      "sentiment": "positive",
+      "time": "2026-11-26 19:16",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "企业文化"
+    },
+    {
+      "id": "media-gx1zud",
+      "platform": "游戏陀螺",
+      "title": "日本畅销榜第一：出版数十本轻小说的作家，烧光积蓄转行做游戏？",
+      "summary": "《异病侦探》曾登上日本Steam畅销榜第一。 来自日本玩家的喜好与讨论，让制作人小鹿感到意外，但在接受游戏陀螺采访时，他说，游戏仍在回本过程中。 为了把项目撑下来，小鹿投入了个人存款，也借了一些钱：&ldquo;现在就是已经烧干了，大概这种感觉。&rdquo; 在进入游戏行业之前，他已经出版过数十本轻小说，通过台湾角川的轻小说比赛获奖出道，与多家出版社合作。 后来，他选择封笔，重新学习如何做游戏，理由很直接：&ldquo;想让自己的故事",
+      "url": "https://www.youxituoluo.com/535094.html",
+      "sentiment": "positive",
+      "time": "2026-11-26 18:04",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6b07c823000000002303c007",
@@ -105,11 +243,304 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "xhs-6b07a4ad000000002b018836",
+      "platform": "小红书",
+      "title": "雷霆游戏",
+      "summary": "绝望的蛋仔（放假中） · 👍18 收藏26 · 视频",
+      "url": "https://www.xiaohongshu.com/explore/6b07a4ad000000002b018836?xsec_token=ABf4AbFi-dMXFBcyJ_7qf_7DTinn0ExPbmvtrGwbDeZbk=",
+      "sentiment": "neutral",
+      "time": "2026-11-26 11:17",
+      "tags": [
+        "小红书",
+        "雷霆游戏",
+        "👍18",
+        "网络游戏",
+        "热门游戏",
+        "单机游戏",
+        "经典游戏"
+      ],
+      "category": "小红书",
+      "_srcKw": "雷霆游戏",
+      "topic": "公司综合"
+    },
+    {
+      "id": "media-a8d9jh",
+      "platform": "GameLook",
+      "title": "腾讯魔方新游戏《狩》首曝，没练过连招的朋友能一起玩吗？",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/动作游戏大概是最容易让人在屏幕前手痒的游戏。看别人把对手挑上天，再一套连招砸回地面，谁都知道这一套打得漂亮。 可等朋友让...",
+      "url": "http://www.gamelook.com.cn/2026/11/607224/",
+      "sentiment": "neutral",
+      "time": "2026-11-26 10:00",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8d5u0",
+      "platform": "GameLook",
+      "title": "《昭和米国物语》再次跳票：2027年10月28日发售、内容已全部完成",
+      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/在不久前《影之刃零》上线并取得优异市场表现后，GameLook曾说这反映了国产单机游戏行业已经取得了脚踏实地的进...",
+      "url": "http://www.gamelook.com.cn/2026/11/607274/",
+      "sentiment": "neutral",
+      "time": "2026-11-26 09:58",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8d7yn",
+      "platform": "GameLook",
+      "title": "“二游大佬”散爆乔迁！首次在上海拥有独栋办公楼，全力冲刺新游戏",
+      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/昨天（11月24日），散爆网络正式宣布搬进新的办公地址，这是散爆成立十一年来首次拥有独栋办公大楼。 此前散爆是在...",
+      "url": "http://www.gamelook.com.cn/2026/11/607248/",
+      "sentiment": "neutral",
+      "time": "2026-11-26 09:53",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8d9hr",
+      "platform": "GameLook",
+      "title": "《因缘精灵》三测开启：米哈游的老绝活与新花样",
+      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/今天（11月25日），米哈游的《崩坏：因缘精灵》（以下简称为《因缘精灵》）开启了三测。 作为崩坏IP的新一代旗舰...",
+      "url": "http://www.gamelook.com.cn/2026/11/607226/",
+      "sentiment": "neutral",
+      "time": "2026-11-26 09:48",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "公司综合"
+    },
+    {
+      "id": "media-a8d51l",
+      "platform": "GameLook",
+      "title": "制作人卢克：“游戏一定要自己也爱玩”，《DNF手游》迎来大重构",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/11月的成都，DNF嘉年华（DNFU2026）的热度还未散去。在这场汇聚了DNF IP旗下五款产品的年度盛会上，DNF手...",
+      "url": "http://www.gamelook.com.cn/2026/11/607286/",
+      "sentiment": "neutral",
+      "time": "2026-11-26 08:12",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-fs8p5b",
+      "platform": "触乐",
+      "title": "做出百万销量爆款后，他们现在不做超过一年半的项目",
+      "summary": "&ldquo;当时已经不想考虑太多，做完了赶紧上。&rdquo;2024年1月底，折腾近三年，&ldquo;奥秘之家&rdquo;终于上架了国风解谜游戏《山河旅探》。当时正是春节前夕，陈振没事会打开Steam瞄一眼后台&mdash;&mdash;越看他越心灰意冷，觉得游戏恐怕要&ldquo;扑街&rdquo;了。 陈振是奥秘之家的联合创始人。当时，他对这个结果不太意外。&ldquo;我们花了不少功夫做推广，但折腾到上线前，愿望单也没过3",
+      "url": "http://www.chuapp.com/article/291788.html",
+      "sentiment": "positive",
+      "time": "2026-11-26 00:30",
+      "tags": [
+        "触乐",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "理念价值观"
+    },
+    {
+      "id": "media-ic6v0y",
+      "platform": "游戏陀螺",
+      "title": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo",
+      "summary": "2026年11月24日，广州&mdash;&mdash;跨境支付风险管理服务商跨拒通SecureGo与全球领先的AI营销科技企业钛动科技正式举行品牌战略合作签约仪式。 双方将整合全球营销与跨境交易风险管理领域的专业资源，围绕游戏、电商及数字业务出海需求，探索营销增长与交易风控的协同服务模式。 近年来，游戏出海持续升温，AI技术进一步提升了海外市场洞察、广告投放和用户运营效率。通过 Facebook、Google、TikTok 等媒体渠道",
+      "url": "https://www.youxituoluo.com/535091.html",
+      "sentiment": "positive",
+      "time": "2026-11-25 18:52",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "经营管理"
+    },
+    {
+      "id": "media-a8dv47",
+      "platform": "GameLook",
+      "title": "《甄嬛传》小游戏大乱斗，有人靠AI漫剧摸到微信畅销榜第16名！",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/很长一段时间里，国内游戏行业对「女性向游戏」的认知，几乎与叠纸代表的乙女游戏划上等号。这类游戏特征很明显：精致的美术乃至...",
+      "url": "http://www.gamelook.com.cn/2026/11/607141/",
+      "sentiment": "neutral",
+      "time": "2026-11-25 10:33",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "公司综合"
+    },
+    {
+      "id": "media-a8ducn",
+      "platform": "GameLook",
+      "title": "耗时数年《饥困荒野》国服今日发布！世纪华通向腾讯兑现承诺",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/今天（11月24日），由腾讯代理发行、盛趣游戏研发的《饥困荒野》正式上线。这是一款由 Klei 正版授权的饥荒IP改编沙...",
+      "url": "http://www.gamelook.com.cn/2026/11/607152/",
+      "sentiment": "positive",
+      "time": "2026-11-25 10:32",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8dsso",
+      "platform": "GameLook",
+      "title": "魔方新游《异人之下》定档12月17日！年末“二游大混战”全部就位",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/临近11月底，2026年年末国内游戏市场的“神仙打架”局势已经彻底明朗。 此前各家大厂的新游相继公布档期，把跨年时间表排...",
+      "url": "http://www.gamelook.com.cn/2026/11/607175/",
+      "sentiment": "neutral",
+      "time": "2026-11-25 10:05",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8dvo0",
+      "platform": "GameLook",
+      "title": "俄罗斯要搞游戏版号？考虑强制游戏许可，并允许安全局获取玩家数据",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/据《莫斯科时报》消息，俄罗斯当局正在考虑对游戏实施强制性的发行许可制度，同时还会设定相关监控要求，以便联邦安全局（FSB...",
+      "url": "http://www.gamelook.com.cn/2026/11/607139/",
+      "sentiment": "neutral",
+      "time": "2026-11-25 09:25",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "经营管理"
+    },
+    {
+      "id": "media-t8863f",
+      "platform": "游戏陀螺",
+      "title": "手握3款Top 30出海榜单产品，这家华南大厂正式切入二合赛道",
+      "summary": "在今年的出海游戏中，三七互娱在自己擅长的SLG阵地交出了两大新作： 《Last Asylum: Plague》和《Z Route:Redemption》。 凭借这两款SLG新品，加上长青产品《Puzzles &amp; Survival》，三七互娱在Sensor Tower统计的中国出海收入Top 30榜单里同时占据了三个席位。 但在SLG之外，这家老牌厂商今年悄悄在另一个出海热门赛道落下了子。 今年6月，三七互娱旗下首款二合产品《Me",
+      "url": "https://www.youxituoluo.com/535089.html",
+      "sentiment": "neutral",
+      "time": "2026-11-24 22:57",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "公司综合"
+    },
+    {
+      "id": "media-u6bevt",
+      "platform": "游戏陀螺",
+      "title": "英雄联盟的王牌女团K/DA，这次给大学生们组了个不一样的局",
+      "summary": "11月初，英雄联盟的人气女团K/DA迎来了第三代回归，分别在《英雄联盟》和《英雄联盟手游》上线不同主题风格的&ldquo;打歌服&rdquo;。 时隔六年，K/DA新EP《FIRESTARTER》上线，首支同名MV在24小时内拿下920万次播放，刷新了女团在 YouTube 的首日播放纪录。在B站，这支MV的播放量也接近480万。 11月14日，K/DA还和True Damage一起登上了《英雄联盟》全球总决赛开幕式，在布鲁克林巴克莱中",
+      "url": "https://www.youxituoluo.com/535087.html",
+      "sentiment": "positive",
+      "time": "2026-11-24 18:14",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8eglh",
+      "platform": "GameLook",
+      "title": "“猫咪游戏专业户”来中国踢馆：上线抖音微信小游戏，月收入破5000万！",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/小游戏，是这几年中国游戏版图里最具辨识度的阵地之一，甚至成为海外同行观望学习的对象。 不只有《Whiteout Surv...",
+      "url": "http://www.gamelook.com.cn/2026/11/607062/",
+      "sentiment": "positive",
+      "time": "2026-11-24 10:54",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-und1a0",
+      "platform": "游戏陀螺",
+      "title": "汉末十周年 制作人众筹开发新产品《汉末霸业：再起》",
+      "summary": "2016年启动的三国历史策略游戏《汉末霸业》，至今已经走过十年。近日，《汉末霸业》制作人邓钢（网名：浪子韩柏）发布了一段十周年特别分享视频，回顾了团队过去十年的开发历程，并首次较为系统地展示了此前续作开发过程中积累的部分内容。同时，基于这些开发积累打造的新作《汉末霸业：再起》，也正式开启了众筹，希望借助玩家的支持，让项目重新踏上开发征程。 十年开发历程：一款游戏背后的坚持与遗憾 《汉末霸业》是一款以东汉末年三国历史为背景的策略模拟游戏。",
+      "url": "https://www.youxituoluo.com/535086.html",
+      "sentiment": "neutral",
+      "time": "2026-11-24 01:51",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "理念价值观"
+    },
+    {
+      "id": "media-v4eno7",
+      "platform": "游戏陀螺",
+      "title": "腾讯Q3游戏收入665亿，网易游戏收入下滑，《GTA6》首日销售额超253亿元｜陀螺周报",
+      "summary": "随着这些年国内游戏厂商声量壮大，中国游戏全球化、区域化新品布局，以及中国厂商在宣发联动、投资并购等领域的动作日益频繁。在越来越多成功案例的推动下，我们是否能从中寻找适合自己的新机遇？每周末，我们将为大家盘点一周的产业要点。 业内声音🔊 &mdash;&mdash;&ldquo;短剧今年呈现爆炸式发展，对用户注意力的吸引力巨大，短期内确实会对游戏产生影响。&rdquo; 11月19日晚，网易举行2026年第三季度业绩电话会。面对投资者有",
+      "url": "https://www.youxituoluo.com/535085.html",
+      "sentiment": "negative",
+      "time": "2026-11-23 23:12",
+      "tags": [
+        "游戏陀螺",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "经营管理"
+    },
+    {
       "id": "xhs-6b044fdf000000002a02daef",
       "platform": "小红书",
       "title": "吉比特2026年第三季度报告",
       "summary": "深圳诚之者 · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6b044fdf000000002a02daef?xsec_token=ABw_xNCqoN_tv9McPNsiIwuJWkZZE7s6G7CA9bKhriKFo=",
+      "url": "https://www.xiaohongshu.com/explore/6b044fdf000000002a02daef?xsec_token=ABw_xNCqoN_tv9McPNsiIwuEIaZIssSBWPHFAlL0M5HVI=",
       "sentiment": "neutral",
       "time": "2026-11-23 22:38",
       "tags": [
@@ -119,34 +550,48 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6b041dee000000002a00d167",
       "platform": "小红书",
       "title": "吉比特 MMO营销策划 一面面经",
-      "summary": "小小水怪 · 👍13 收藏9",
-      "url": "https://www.xiaohongshu.com/explore/6b041dee000000002a00d167?xsec_token=ABw_xNCqoN_tv9McPNsiIwuGakWSsfHXBFCSeY5iJxALc=",
+      "summary": "小小水怪 · 👍13 收藏10",
+      "url": "https://www.xiaohongshu.com/explore/6b041dee000000002a00d167?xsec_token=ABw_xNCqoN_tv9McPNsiIwuNCCJleIBf7ortafTjgbncE=",
       "sentiment": "neutral",
       "time": "2026-11-23 19:05",
       "tags": [
         "小红书",
+        "吉比特",
         "👍13"
       ],
       "category": "小红书",
-      "_srcKw": "吉比特 裁员",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "_srcKw": "吉比特",
+      "topic": "招聘求职"
+    },
+    {
+      "id": "media-i5gt4a",
+      "platform": "触乐",
+      "title": "《星际理想国》删档测试：野心勃勃的开放宇宙",
+      "summary": "&ldquo;问题很多，但是问题不大，需要耐心玩。&rdquo;一位玩家在《星际理想国》测试群里这样说。在一款刚刚开放测试的游戏里，玩家愿意花多少时间去适应这些&ldquo;不大的问题&rdquo;，又能从中得到多少乐趣？ 11月18日，由像素软件研发、腾讯游戏发行的开放宇宙沙盒游戏《星际理想国》开启了首次删档公开测试&ldquo;比邻星测试&rdquo;，这款游戏最早在2024年腾讯游戏发布会上亮相，当时还叫《硅基宇宙》。他们邀请了墨",
+      "url": "http://www.chuapp.com/article/291783.html",
+      "sentiment": "negative",
+      "time": "2026-11-23 17:37",
+      "tags": [
+        "触乐",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
     },
     {
       "id": "xhs-6b0339a8000000002b034710",
       "platform": "小红书",
       "title": "每天了解一家上市公司：吉比特 603444",
       "summary": "大炜的股市笔记 · 👍5 收藏3 · 视频",
-      "url": "https://www.xiaohongshu.com/explore/6b0339a8000000002b034710?xsec_token=ABKQnfmVmHDjDTt0JbweGV9jZfKxLpy5Bug8DppHAqFGc=",
+      "url": "https://www.xiaohongshu.com/explore/6b0339a8000000002b034710?xsec_token=ABKQnfmVmHDjDTt0JbweGV9u1zDehkMB_20OSWFAibKXE=",
       "sentiment": "neutral",
       "time": "2026-11-23 17:00",
       "tags": [
@@ -156,9 +601,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "股票财务",
-      "section": "舆情",
-      "pushable": true
+      "topic": "股票财务"
     },
     {
       "id": "xhs-6b040083000000002500a264",
@@ -181,23 +624,106 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "media-a8ek98",
+      "platform": "GameLook",
+      "title": "二游大佬傲娇：“8款游戏成了7款，成功率高达88%”，老板拍板：再做7个游戏！",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/做二游，什么样的新作算打赢了一仗？ 拿国内厂商来说，鹰角能拿出《明日方舟：终末地》开服两周全球全平台流水超过12亿元的成...",
+      "url": "http://www.gamelook.com.cn/2026/11/607014/",
+      "sentiment": "neutral",
+      "time": "2026-11-23 11:51",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
+      "id": "media-a8skib",
+      "platform": "GameLook",
+      "title": "“AI垃圾” 堵死Steam：过审时间几天变几周，有独游被卡到错过发售日",
+      "summary": "【GameLook专稿，未经允许禁止转载！】 游戏发售前夕，TwoMenGames 大概还在改商店页的图和文案。游戏做完了、测试结束了、demo也放出去了。唯一没到位的是Valve...",
+      "url": "http://www.gamelook.com.cn/2026/11/606933/",
+      "sentiment": "neutral",
+      "time": "2026-11-23 09:51",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "公司综合"
+    },
+    {
+      "id": "media-a8t33e",
+      "platform": "GameLook",
+      "title": "“上班摸鱼神器”！《挂币英雄》Steam在线破 4.3万人，好评率却卡在一半",
+      "summary": "【GameLook专稿，未经允许禁止转载！】 晚上十点，方案还差最后两页。你把游戏窗口拖到屏幕最底下，本来只想看一眼，结果发现那条战斗带里的小人正自己往前冲、自己砍怪、自己捡钱，金...",
+      "url": "http://www.gamelook.com.cn/2026/11/606891/",
+      "sentiment": "positive",
+      "time": "2026-11-23 09:41",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "公司综合"
+    },
+    {
+      "id": "media-a8smm3",
+      "platform": "GameLook",
+      "title": "《原神》IP新项目曝光，UE5新概念PVP；AI时代下技术人员应该如何成长？",
+      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/昨天（11月19日），米哈游在电子科技大学举行了一场校招宣讲会，主讲人为《原神》项目技术负责人王萌。由于本场宣讲会是面向...",
+      "url": "http://www.gamelook.com.cn/2026/11/606908/",
+      "sentiment": "neutral",
+      "time": "2026-11-23 09:38",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "招聘求职"
+    },
+    {
+      "id": "media-a8sg30",
+      "platform": "GameLook",
+      "title": "一款未上线的游戏全额退款，网易这个团队准备做点不一样的",
+      "summary": "【GamneLook专稿。未经允许禁止转载！】 GameLook报道/一款尚处在研发阶段的游戏，突然宣布为过往付费测试玩家办理全额退款。 这件事，放在游戏行业里并不常见。 11月1...",
+      "url": "http://www.gamelook.com.cn/2026/11/606992/",
+      "sentiment": "neutral",
+      "time": "2026-11-23 08:59",
+      "tags": [
+        "GameLook",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
       "id": "xhs-6b035ee5000000002b0380b8",
       "platform": "小红书",
       "title": "吉比特",
-      "summary": "大白话说 · 👍1 收藏2 · 视频",
-      "url": "https://www.xiaohongshu.com/explore/6b035ee5000000002b0380b8?xsec_token=ABKQnfmVmHDjDTt0JbweGV9jwHOBmj1JY03xVz6zTGb38=",
+      "summary": "大白话说 · 👍2 收藏2 · 视频",
+      "url": "https://www.xiaohongshu.com/explore/6b035ee5000000002b0380b8?xsec_token=ABKQnfmVmHDjDTt0JbweGV9tZskZKrK0aNChx0RtK01Lc=",
       "sentiment": "neutral",
       "time": "2026-11-23 05:30",
       "tags": [
         "小红书",
         "吉比特",
-        "👍1"
+        "👍2"
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6b02ba6a000000002b007703",
@@ -289,7 +815,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特：不赛马，养马群",
       "summary": "ALLPKUCLC · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6b01744200000000160311ba?xsec_token=AB8zIrDtsvpSIxUsjegfc35vY71y9ioxMLhQyuz7dcZII=",
+      "url": "https://www.xiaohongshu.com/explore/6b01744200000000160311ba?xsec_token=AB8zIrDtsvpSIxUsjegfc35p6KKyQ-O3aaNXZc08dMYxo=",
       "sentiment": "neutral",
       "time": "2026-11-21 18:36",
       "tags": [
@@ -299,9 +825,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6b0171780000000026026de1",
@@ -363,11 +887,28 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "media-veq85q",
+      "platform": "触乐",
+      "title": "触乐本周行业大事：腾讯网易Q3财报发布，《哈利波特：魔法觉醒》宣布停运，《GTA 6》发售席卷全球市场",
+      "summary": "■ 腾讯Q3财报：游戏总收入665亿，本土增长11% 腾讯2026年第三季度财报于11月18日公布。网络游戏业务总收入665亿元，同比增长5%。其中，本土市场游戏收入476亿元，同比增长11%；国际市场游戏收入189亿元，同比下降9%。 本土游戏收入增长主要来自《三角洲行动》《无畏契约：源能行动》和《王者荣耀》等产品。《三角洲行动》DAU已突破5800万，上线两年仍在持续扩大用户规模。《无畏契约：源能行动》累计注册用户突破1亿。《王者荣",
+      "url": "http://www.chuapp.com/article/291776.html",
+      "sentiment": "positive",
+      "time": "2026-11-21 14:16",
+      "tags": [
+        "触乐",
+        "行业"
+      ],
+      "section": "行业",
+      "pushable": false,
+      "category": "财经新闻",
+      "topic": "产品游戏"
+    },
+    {
       "id": "xhs-6b010db2000000002a038b67",
       "platform": "小红书",
       "title": "【每天拆解一家公司】吉比特",
       "summary": "每天拆解一家公司 · 👍1 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6b010db2000000002a038b67?xsec_token=AB8zIrDtsvpSIxUsjegfc35oOxpHdmSI5NaALTRKv1UKM=",
+      "url": "https://www.xiaohongshu.com/explore/6b010db2000000002a038b67?xsec_token=AB8zIrDtsvpSIxUsjegfc35l_sVFs8QD3PR5AY3rY7fpA=",
       "sentiment": "neutral",
       "time": "2026-11-21 11:19",
       "tags": [
@@ -377,9 +918,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6b005380000000002b019f5d",
@@ -407,7 +946,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特三季报｜净利增30%豪派60元",
       "summary": "ALLPKUCLC · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6affd053000000002b02a7de?xsec_token=ABjN9hlr2a6iFAKWmSan0DBgy7GBrGUZfTkdAC8YUcxs8=",
+      "url": "https://www.xiaohongshu.com/explore/6affd053000000002b02a7de?xsec_token=ABjN9hlr2a6iFAKWmSan0DBuhCgNenGf_qaSuVvegoEgE=",
       "sentiment": "positive",
       "time": "2026-11-20 12:45",
       "tags": [
@@ -417,9 +956,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "股票财务",
-      "section": "舆情",
-      "pushable": true
+      "topic": "股票财务"
     },
     {
       "id": "maimai-23e77641354ce693",
@@ -444,7 +981,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "秋招面经攒人品5 吉比特雷霆游戏营销策划",
       "summary": "re · 👍16 收藏11",
-      "url": "https://www.xiaohongshu.com/explore/6afbfdb40000000016018ff4?xsec_token=ABMDLvLwll42rSU8hFi750a_CI9mJzplirpD5GhlA-mKs=",
+      "url": "https://www.xiaohongshu.com/explore/6afbfdb40000000016018ff4?xsec_token=ABMDLvLwll42rSU8hFi750axRpuB4FF7xBZ82NFl5sLqo=",
       "sentiment": "neutral",
       "time": "2026-11-17 15:09",
       "tags": [
@@ -454,27 +991,24 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "xhs-6afbfc4a000000002a0298f1",
       "platform": "小红书",
       "title": "面了吉比特，被面试官打断了十几次",
-      "summary": "路过的云朵 · 👍112 收藏16",
-      "url": "https://www.xiaohongshu.com/explore/6afbfc4a000000002a0298f1?xsec_token=ABMDLvLwll42rSU8hFi750ayjcEbgmkNSfmP_klGXH5JE=",
+      "summary": "路过的云朵 · 👍114 收藏16",
+      "url": "https://www.xiaohongshu.com/explore/6afbfc4a000000002a0298f1?xsec_token=ABMDLvLwll42rSU8hFi750awo0_4G_ryu4ejZ11fChPnI=",
       "sentiment": "neutral",
       "time": "2026-11-17 15:03",
       "tags": [
         "小红书",
-        "👍112"
+        "吉比特",
+        "👍114"
       ],
       "category": "小红书",
-      "_srcKw": "吉比特 裁员",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "_srcKw": "吉比特",
+      "topic": "招聘求职"
     },
     {
       "id": "xhs-6afb3890000000001b01f447",
@@ -535,7 +1069,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "这是我最后一次玩这个雷霆游戏，我准备换",
       "summary": "又菜又爱玩的羊 · 👍3 收藏3 · 视频",
-      "url": "https://www.xiaohongshu.com/explore/6af9ab20000000002a03bf1a?xsec_token=ABvVsu7NgY-bS0yi0SHXtF735ELQSvRKZFnBGIdzuYuSs=",
+      "url": "https://www.xiaohongshu.com/explore/6af9ab20000000002a03bf1a?xsec_token=ABvVsu7NgY-bS0yi0SHXtF7--vSC0YsMp3tTbkH3Zzn1E=",
       "sentiment": "neutral",
       "time": "2026-11-15 20:52",
       "tags": [
@@ -545,9 +1079,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6af992290000000009020e3d",
@@ -572,14 +1104,14 @@ window.MONITOR_DATA = {
       "id": "xhs-6af85055000000001803ab74",
       "platform": "小红书",
       "title": "秋招有路子 秋招邪修版 游戏策划 属于我的萝卜坑到底在哪里",
-      "summary": "您的小兔正在食用小狗！ · 👍44 收藏5",
-      "url": "https://www.xiaohongshu.com/explore/6af85055000000001803ab74?xsec_token=ABWbFMpEUwu9Kx-Ab4RweAqKIkSi8ZGqVTkT5woLG3c58=",
+      "summary": "您的小兔正在食用小狗！ · 👍46 收藏7",
+      "url": "https://www.xiaohongshu.com/explore/6af85055000000001803ab74?xsec_token=ABWbFMpEUwu9Kx-Ab4RweAqCs_B0j4tAF81wiIrFMpX60=",
       "sentiment": "neutral",
       "time": "2026-11-14 20:13",
       "tags": [
         "小红书",
         "吉比特",
-        "👍44",
+        "👍46",
         "秋招有路子",
         "秋招邪修版",
         "游戏策划",
@@ -587,9 +1119,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "xhs-6af76348000000002a010b64",
@@ -638,7 +1168,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "三生国健 vs 吉比特",
       "summary": "研究范儿 · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6af7182d0000000025011db2?xsec_token=ABQdovBEOHGLW8RFlROyo5Alpm6xFQI9M1w6BkLVZbHAA=",
+      "url": "https://www.xiaohongshu.com/explore/6af7182d0000000025011db2?xsec_token=ABQdovBEOHGLW8RFlROyo5ArOWfmWb17Su5vZUr6JOz-c=",
       "sentiment": "neutral",
       "time": "2026-11-13 22:01",
       "tags": [
@@ -648,16 +1178,14 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6af67872000000001802eab9",
       "platform": "小红书",
       "title": "想问下吉比特这个岗位笔试一般都是什么题目",
       "summary": "上岸 · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6af67872000000001802eab9?xsec_token=ABfLJwFqSmT66Gq2vfmCd_Pr-MVD10XKjkBlpQt6jkTP4=",
+      "url": "https://www.xiaohongshu.com/explore/6af67872000000001802eab9?xsec_token=ABfLJwFqSmT66Gq2vfmCd_Pp1TjAJ1MAolQTlRfWxQuqo=",
       "sentiment": "neutral",
       "time": "2026-11-13 10:39",
       "tags": [
@@ -667,9 +1195,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "maimai-7f30fef75a74b083",
@@ -713,7 +1239,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特财务一面凉经",
       "summary": "每天一遍what is love · 👍16 收藏12",
-      "url": "https://www.xiaohongshu.com/explore/6af5a730000000002203abf3?xsec_token=ABOarhR6X0TzAwlQq3TTLBewn1KDIbvN13mYDp3ZdF2-8=",
+      "url": "https://www.xiaohongshu.com/explore/6af5a730000000002203abf3?xsec_token=ABOarhR6X0TzAwlQq3TTLBe-NIu5N0app_UXELX95pBlc=",
       "sentiment": "neutral",
       "time": "2026-11-12 19:46",
       "tags": [
@@ -723,9 +1249,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "xhs-6af307170000000026011ad4",
@@ -775,7 +1299,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特2026年第三季度报告",
       "summary": "深圳诚之者 · 👍1 收藏1",
-      "url": "https://www.xiaohongshu.com/explore/6af1bb3f0000000033023a5f?xsec_token=ABNcVBowY5t000mVKY0TLRlCfaaFfeefNs2hCum1Jkmzg=",
+      "url": "https://www.xiaohongshu.com/explore/6af1bb3f0000000033023a5f?xsec_token=ABNcVBowY5t000mVKY0TLRlGCf7CEXrn7_JsM03iL-MfE=",
       "sentiment": "neutral",
       "time": "2026-11-09 20:23",
       "tags": [
@@ -785,9 +1309,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "maimai-4f4a91977e298724",
@@ -811,36 +1333,49 @@ window.MONITOR_DATA = {
       "id": "xhs-6af093ba000000000900eae2",
       "platform": "小红书",
       "title": "论小红书里的一些雷霆游戏",
-      "summary": "云光点点 · 👍6231 收藏5447",
-      "url": "https://www.xiaohongshu.com/explore/6af093ba000000000900eae2?xsec_token=ABd2bKknMOaZkNsL5EemHYF_wsHIyuxvTyIDbhq_Fo5R0=",
+      "summary": "云光点点 · 👍6448 收藏5641",
+      "url": "https://www.xiaohongshu.com/explore/6af093ba000000000900eae2?xsec_token=ABd2bKknMOaZkNsL5EemHYF5k7fWQ0QMIkeR_DNvniEzw=",
       "sentiment": "neutral",
       "time": "2026-11-08 23:22",
       "tags": [
         "小红书",
         "雷霆游戏",
-        "👍6231"
+        "👍6448"
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6aeeb97a000000000300b0dd",
       "platform": "小红书",
       "title": "吉比特749天，撤离！",
       "summary": "windsing（休假中） · 👍72 收藏15",
-      "url": "https://www.xiaohongshu.com/explore/6aeeb97a000000000300b0dd?xsec_token=ABpokf7GWXdVoaHg7VUmah0m4SEZpHAjumUULrnxCxKD8=",
+      "url": "https://www.xiaohongshu.com/explore/6aeeb97a000000000300b0dd?xsec_token=ABpokf7GWXdVoaHg7VUmah0jfJ2vMZIHc-UGPDRMxRNOs=",
       "sentiment": "neutral",
       "time": "2026-11-07 13:39",
       "tags": [
         "小红书",
-        "雷霆游戏",
+        "吉比特",
         "👍72"
       ],
       "category": "小红书",
-      "_srcKw": "雷霆游戏",
+      "_srcKw": "吉比特",
+      "topic": "公司综合"
+    },
+    {
+      "id": "ann-AN202611061831500761",
+      "platform": "公司公告",
+      "title": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
+      "summary": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202611061831500761.html",
+      "sentiment": "neutral",
+      "time": "2026-11-07 00:00",
+      "tags": [
+        "公告",
+        "法律意见书"
+      ],
+      "category": "公司公告",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -856,23 +1391,6 @@ window.MONITOR_DATA = {
       "tags": [
         "公告",
         "分配方案实施"
-      ],
-      "category": "公司公告",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "ann-AN202611061831500761",
-      "platform": "公司公告",
-      "title": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
-      "summary": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202611061831500761.html",
-      "sentiment": "neutral",
-      "time": "2026-11-07 00:00",
-      "tags": [
-        "公告",
-        "法律意见书"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -902,7 +1420,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特暑期前端一面面经",
       "summary": "不要香菜谢谢 · 👍2 收藏3",
-      "url": "https://www.xiaohongshu.com/explore/6aec4444000000000f01de80?xsec_token=ABVfVvuiBYbK8Dtai01BgnV6Fcaz9f8X_nWG19LCjdc6M=",
+      "url": "https://www.xiaohongshu.com/explore/6aec4444000000000f01de80?xsec_token=ABVfVvuiBYbK8Dtai01BgnVyuBnT_rv6O3jEIuiPiAwkg=",
       "sentiment": "neutral",
       "time": "2026-11-05 16:54",
       "tags": [
@@ -912,9 +1430,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "xhs-6aebe15c0000000015004e20",
@@ -1023,7 +1539,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "雷霆游戏-本地化PM实习生-面经",
       "summary": "小红薯6AE171AC · 👍18 收藏12",
-      "url": "https://www.xiaohongshu.com/explore/6aead5cb000000000502f76a?xsec_token=ABSM79SwjaNRRIdiSGvPiCLr1CGzeCHDAAwb35XhiYfgY=",
+      "url": "https://www.xiaohongshu.com/explore/6aead5cb000000000502f76a?xsec_token=ABSM79SwjaNRRIdiSGvPiCLgs3QmHaojv8vzxjq3M1kyY=",
       "sentiment": "neutral",
       "time": "2026-11-04 14:50",
       "tags": [
@@ -1033,9 +1549,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "ann-AN202611031831365269",
@@ -1059,7 +1573,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "改一个半小时图就能得到这种雷霆游戏",
       "summary": "GOA-PLAZA · 👍3659 收藏648 · 视频",
-      "url": "https://www.xiaohongshu.com/explore/6ae9f72e000000001803a5d6?xsec_token=ABX892EC8Vk5yR34l-CsFpFiETXacm0BXLEijMyKONr1s=",
+      "url": "https://www.xiaohongshu.com/explore/6ae9f72e000000001803a5d6?xsec_token=ABX892EC8Vk5yR34l-CsFpFuPf3VBhpXVVe1Ghuj_7N0k=",
       "sentiment": "neutral",
       "time": "2026-11-03 23:01",
       "tags": [
@@ -1069,16 +1583,14 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6ae99681000000000e02f982",
       "platform": "小红书",
       "title": "五步分析法拆吉比特",
       "summary": "老江笔记 · 👍7 收藏6 · 视频",
-      "url": "https://www.xiaohongshu.com/explore/6ae99681000000000e02f982?xsec_token=ABX892EC8Vk5yR34l-CsFpFlvcjfmNlCjDRHDfQLDNjuY=",
+      "url": "https://www.xiaohongshu.com/explore/6ae99681000000000e02f982?xsec_token=ABX892EC8Vk5yR34l-CsFpFqPk7fNwXsbPGHMf14XMgnY=",
       "sentiment": "neutral",
       "time": "2026-11-03 16:08",
       "tags": [
@@ -1088,9 +1600,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6ae966e5000000001a03248c",
@@ -1242,18 +1752,17 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "AI时代下我们的出路，吉比特业绩说明会感想",
       "summary": "momo · 👍11 收藏5",
-      "url": "https://www.xiaohongshu.com/explore/6ae739de0000000006021c0e?xsec_token=ABx_9obXQ-sbICpTp6p3feWAJU4aUoEPmfs7aYlIc60JY=",
+      "url": "https://www.xiaohongshu.com/explore/6ae739de0000000006021c0e?xsec_token=ABx_9obXQ-sbICpTp6p3feWNPwUyjF8GY1BU_bY8fsqno=",
       "sentiment": "neutral",
       "time": "2026-11-01 21:08",
       "tags": [
         "小红书",
+        "吉比特",
         "👍11"
       ],
       "category": "小红书",
-      "_srcKw": "吉比特 裁员",
-      "topic": "股票财务",
-      "section": "舆情",
-      "pushable": true
+      "_srcKw": "吉比特",
+      "topic": "股票财务"
     },
     {
       "id": "xhs-6ae71871000000000300ad32",
@@ -1279,7 +1788,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "🎤《吉比特2025年报·这段账我给你押》",
       "summary": "莓一苹 · 👍2 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6ae697ae00000000150093ee?xsec_token=AB0z9-h9cRAhmQtvfXsrS0fvvH6st1F_Wd-f-tVwyiaNQ=",
+      "url": "https://www.xiaohongshu.com/explore/6ae697ae00000000150093ee?xsec_token=AB0z9-h9cRAhmQtvfXsrS0fuHCW2eet1fpZTNCEHlF4R4=",
       "sentiment": "neutral",
       "time": "2026-11-01 09:36",
       "tags": [
@@ -1289,16 +1798,14 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "股票财务",
-      "section": "舆情",
-      "pushable": true
+      "topic": "股票财务"
     },
     {
       "id": "xhs-6ae610ac000000000d020885",
       "platform": "小红书",
       "title": "吉比特27届秋招启动！",
       "summary": "小红薯6AA431D4 · 👍12 收藏5",
-      "url": "https://www.xiaohongshu.com/explore/6ae610ac000000000d020885?xsec_token=AB0z9-h9cRAhmQtvfXsrS0fp6kBmLqlH1nV0p955x69dQ=",
+      "url": "https://www.xiaohongshu.com/explore/6ae610ac000000000d020885?xsec_token=AB0z9-h9cRAhmQtvfXsrS0foUFgu6c4MmmjYCAnU_i2HU=",
       "sentiment": "neutral",
       "time": "2026-11-01 00:00",
       "tags": [
@@ -1308,35 +1815,31 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "xhs-6ae5a1f1000000001200c797",
       "platform": "小红书",
       "title": "吉比特雷霆游戏财务笔试",
       "summary": "momo · 👍9 收藏5",
-      "url": "https://www.xiaohongshu.com/explore/6ae5a1f1000000001200c797?xsec_token=ABwye5kzIpp4udmUggYdIXIZFa9cWb9t_X2okEAih99hw=",
+      "url": "https://www.xiaohongshu.com/explore/6ae5a1f1000000001200c797?xsec_token=ABwye5kzIpp4udmUggYdIXIb9EmX5waV5MQgeWPp3e_HM=",
       "sentiment": "neutral",
       "time": "2026-10-31 16:08",
       "tags": [
         "小红书",
-        "雷霆游戏",
+        "吉比特",
         "👍9"
       ],
       "category": "小红书",
-      "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "_srcKw": "吉比特",
+      "topic": "招聘求职"
     },
     {
       "id": "xhs-6ae4ab88000000001200e89e",
       "platform": "小红书",
       "title": "吉比特三季报笔记",
       "summary": "甜三七果 · 👍3 收藏2",
-      "url": "https://www.xiaohongshu.com/explore/6ae4ab88000000001200e89e?xsec_token=ABGsZzuc-h57nmeIT2q1Na4sH_b4HIWg2eA9exvsQr8W4=",
+      "url": "https://www.xiaohongshu.com/explore/6ae4ab88000000001200e89e?xsec_token=ABGsZzuc-h57nmeIT2q1Na4rSck6QJ2QahgHECjS5YsyE=",
       "sentiment": "neutral",
       "time": "2026-10-30 22:36",
       "tags": [
@@ -1346,9 +1849,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6ae33cd1000000000302f7b9",
@@ -1612,7 +2113,7 @@ window.MONITOR_DATA = {
         "GameLook",
         "品牌相关"
       ],
-      "category": "游戏垂媒",
+      "category": "财经新闻",
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
@@ -1816,7 +2317,7 @@ window.MONITOR_DATA = {
         "GameLook",
         "品牌相关"
       ],
-      "category": "游戏垂媒",
+      "category": "财经新闻",
       "topic": "股票财务",
       "section": "舆情",
       "pushable": true
@@ -1869,7 +2370,7 @@ window.MONITOR_DATA = {
         "GameLook",
         "品牌相关"
       ],
-      "category": "游戏垂媒",
+      "category": "财经新闻",
       "topic": "股票财务",
       "section": "舆情",
       "pushable": true
@@ -1964,7 +2465,7 @@ window.MONITOR_DATA = {
         "游戏陀螺",
         "品牌相关"
       ],
-      "category": "游戏垂媒",
+      "category": "财经新闻",
       "topic": "经营管理",
       "section": "舆情",
       "pushable": true
@@ -1990,16 +2491,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202610221830804110",
+      "id": "ann-AN202610221830804111",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度报告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度报告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202610221830804110.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度利润分配方案公告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度利润分配方案公告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202610221830804111.html",
       "sentiment": "neutral",
       "time": "2026-10-23 00:00",
       "tags": [
         "公告",
-        "三季度报告全文"
+        "分配预案"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -2025,16 +2526,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202610221830804111",
+      "id": "ann-AN202610221830804110",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度利润分配方案公告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度利润分配方案公告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202610221830804111.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度报告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年第三季度报告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202610221830804110.html",
       "sentiment": "neutral",
       "time": "2026-10-23 00:00",
       "tags": [
         "公告",
-        "分配预案"
+        "三季度报告全文"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -2138,7 +2639,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特&雷霆游戏27秋招｜岗位上新啦！",
       "summary": "吉比特招聘 · 👍24 收藏17",
-      "url": "https://www.xiaohongshu.com/explore/6ad9be3b0000000033021457?xsec_token=AB2hMmOZElGD8QIvdEwbUtlkSxHmP7P2m9dXPDyqWYnJE=",
+      "url": "https://www.xiaohongshu.com/explore/6ad9be3b0000000033021457?xsec_token=AB2hMmOZElGD8QIvdEwbUtloU4iDVkw3R60gcVj9feOrM=",
       "sentiment": "neutral",
       "time": "2026-10-22 15:41",
       "tags": [
@@ -2148,9 +2649,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "maimai-43e32dbe7dfbe82b",
@@ -2462,19 +2961,17 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特限制上厕所时间吗？",
       "summary": "游戏行业bot · 👍75 收藏24",
-      "url": "https://www.xiaohongshu.com/explore/6ad363f3000000001500277a?xsec_token=ABxEb6t_dqUoqDp0jBOKqKU99ip-wIGMJ0l00yuiOmoiw=",
+      "url": "https://www.xiaohongshu.com/explore/6ad363f3000000001500277a?xsec_token=ABxEb6t_dqUoqDp0jBOKqKU-l06Spj2rb37OEej3gQ_gE=",
       "sentiment": "neutral",
       "time": "2026-10-17 20:02",
       "tags": [
         "小红书",
-        "雷霆游戏",
+        "吉比特",
         "👍75"
       ],
       "category": "小红书",
-      "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "_srcKw": "吉比特",
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6ad346c4000000000a0279ad",
@@ -2747,10 +3244,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-ea7548f0635436d2",
+      "id": "maimai-35aa6ef847b1d4ff",
       "platform": "脉脉",
-      "title": "同事圈新功能已解锁 🔓 \n限时可见帖来了！\n首次打开限时阅读，读后自动…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
+      "title": "今年是不是要发个duo",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/8/1",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-10-14 11:00",
@@ -2765,10 +3262,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-35aa6ef847b1d4ff",
+      "id": "maimai-ea7548f0635436d2",
       "platform": "脉脉",
-      "title": "今年是不是要发个duo",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/8/1",
+      "title": "同事圈新功能已解锁 🔓 \n限时可见帖来了！\n首次打开限时阅读，读后自动…",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-10-14 11:00",
@@ -5064,23 +5561,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202609091829173898",
-      "platform": "公司公告",
-      "title": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
-      "summary": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202609091829173898.html",
-      "sentiment": "neutral",
-      "time": "2026-09-10 00:00",
-      "tags": [
-        "公告",
-        "法律意见书"
-      ],
-      "category": "公司公告",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "ann-AN202609091829173897",
       "platform": "公司公告",
       "title": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度权益分派实施公告",
@@ -5091,6 +5571,23 @@ window.MONITOR_DATA = {
       "tags": [
         "公告",
         "分配方案实施"
+      ],
+      "category": "公司公告",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "ann-AN202609091829173898",
+      "platform": "公司公告",
+      "title": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
+      "summary": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202609091829173898.html",
+      "sentiment": "neutral",
+      "time": "2026-09-10 00:00",
+      "tags": [
+        "公告",
+        "法律意见书"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -5754,25 +6251,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "xhs-6a992ba4000000002a024aa5",
-      "platform": "小红书",
-      "title": "内推‼️厦门应届生冲🔥吉比特 雷霆游戏秋招",
-      "summary": "耶比 · 👍25 收藏14",
-      "url": "https://www.xiaohongshu.com/explore/6a992ba4000000002a024aa5?xsec_token=ABw93fX4BWIR0KH4b0s3bfXYHa6rbfPrdF64G5A7IQBwY=",
-      "sentiment": "neutral",
-      "time": "2026-09-03 16:11",
-      "tags": [
-        "小红书",
-        "雷霆游戏",
-        "👍25"
-      ],
-      "category": "小红书",
-      "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "xhs-6a992bb4000000001001c2e3",
       "platform": "小红书",
       "title": "吉比特2027校招（26届友好 内推码：4J67PM",
@@ -5784,6 +6262,25 @@ window.MONITOR_DATA = {
         "小红书",
         "雷霆游戏",
         "👍83"
+      ],
+      "category": "小红书",
+      "_srcKw": "雷霆游戏",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "xhs-6a992ba4000000002a024aa5",
+      "platform": "小红书",
+      "title": "内推‼️厦门应届生冲🔥吉比特 雷霆游戏秋招",
+      "summary": "耶比 · 👍25 收藏14",
+      "url": "https://www.xiaohongshu.com/explore/6a992ba4000000002a024aa5?xsec_token=ABw93fX4BWIR0KH4b0s3bfXYHa6rbfPrdF64G5A7IQBwY=",
+      "sentiment": "neutral",
+      "time": "2026-09-03 16:11",
+      "tags": [
+        "小红书",
+        "雷霆游戏",
+        "👍25"
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
@@ -5867,6 +6364,24 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-b5a568ad186a1b24",
+      "platform": "脉脉",
+      "title": "吉比特2027秋招开启，内推码：40AF4J",
+      "summary": "💬职言 职言匿名",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-09-03 15:35",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "xhs-6a9923430000000025036cbc",
       "platform": "小红书",
       "title": "吉比特&雷霆游戏秋招重磅来了",
@@ -5881,24 +6396,6 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-b5a568ad186a1b24",
-      "platform": "脉脉",
-      "title": "吉比特2027秋招开启，内推码：40AF4J",
-      "summary": "💬职言 职言匿名",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-09-03 15:35",
-      "tags": [
-        "脉脉",
-        "职言",
-        "吉比特"
-      ],
-      "category": "脉脉",
       "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
@@ -6036,6 +6533,24 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-ee906b83fe44c5f8",
+      "platform": "脉脉",
+      "title": "欢迎加入，内推码：XI048R",
+      "summary": "💬职言 职言匿名",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-09-03 15:20",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "xhs-6a991fac000000002902ffec",
       "platform": "小红书",
       "title": "吉比特&雷霆游戏秋招开启啦",
@@ -6055,19 +6570,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-ee906b83fe44c5f8",
-      "platform": "脉脉",
-      "title": "欢迎加入，内推码：XI048R",
-      "summary": "💬职言 职言匿名",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "id": "xhs-6a991f49000000002902fe92",
+      "platform": "小红书",
+      "title": "吉比特&雷霆游戏2027秋招内推",
+      "summary": "lmy · 👍0 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/6a991f49000000002902fe92?xsec_token=ABw93fX4BWIR0KH4b0s3bfXeskeMbFi5mjH3oqpiCdO0A=",
       "sentiment": "neutral",
-      "time": "2026-09-03 15:20",
+      "time": "2026-09-03 15:18",
       "tags": [
-        "脉脉",
-        "职言",
-        "吉比特"
+        "小红书",
+        "雷霆游戏",
+        "👍0"
       ],
-      "category": "脉脉",
+      "category": "小红书",
+      "_srcKw": "雷霆游戏",
       "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
@@ -6092,20 +6608,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "xhs-6a991f49000000002902fe92",
+      "id": "xhs-6a991ed9000000002b025529",
       "platform": "小红书",
-      "title": "吉比特&雷霆游戏2027秋招内推",
-      "summary": "lmy · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6a991f49000000002902fe92?xsec_token=ABw93fX4BWIR0KH4b0s3bfXeskeMbFi5mjH3oqpiCdO0A=",
+      "title": "吉比特雷霆游戏27秋招&暑期实习招聘启动！",
+      "summary": "寰醉 · 👍4 收藏2",
+      "url": "https://www.xiaohongshu.com/explore/6a991ed9000000002b025529?xsec_token=ABw93fX4BWIR0KH4b0s3bfXaIRVMOREGJBWlHpv8B4vto=",
       "sentiment": "neutral",
-      "time": "2026-09-03 15:18",
+      "time": "2026-09-03 15:16",
       "tags": [
         "小红书",
-        "雷霆游戏",
-        "👍0"
+        "吉比特",
+        "👍4"
       ],
       "category": "小红书",
-      "_srcKw": "雷霆游戏",
+      "_srcKw": "吉比特",
       "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
@@ -6133,21 +6649,21 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "xhs-6a991ed9000000002b025529",
+      "id": "xhs-6a991e2000000000110354b8",
       "platform": "小红书",
-      "title": "吉比特雷霆游戏27秋招&暑期实习招聘启动！",
-      "summary": "寰醉 · 👍4 收藏2",
-      "url": "https://www.xiaohongshu.com/explore/6a991ed9000000002b025529?xsec_token=ABw93fX4BWIR0KH4b0s3bfXaIRVMOREGJBWlHpv8B4vto=",
+      "title": "来吉比特啦！",
+      "summary": "朝不悦 · 👍5 收藏3",
+      "url": "https://www.xiaohongshu.com/explore/6a991e2000000000110354b8?xsec_token=ABw93fX4BWIR0KH4b0s3bfXdyIpkNZqr4s1m-fRBmzXxw=",
       "sentiment": "neutral",
-      "time": "2026-09-03 15:16",
+      "time": "2026-09-03 15:13",
       "tags": [
         "小红书",
         "吉比特",
-        "👍4"
+        "👍5"
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -6167,25 +6683,6 @@ window.MONITOR_DATA = {
       "category": "小红书",
       "_srcKw": "雷霆游戏",
       "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "xhs-6a991e2000000000110354b8",
-      "platform": "小红书",
-      "title": "来吉比特啦！",
-      "summary": "朝不悦 · 👍5 收藏3",
-      "url": "https://www.xiaohongshu.com/explore/6a991e2000000000110354b8?xsec_token=ABw93fX4BWIR0KH4b0s3bfXdyIpkNZqr4s1m-fRBmzXxw=",
-      "sentiment": "neutral",
-      "time": "2026-09-03 15:13",
-      "tags": [
-        "小红书",
-        "吉比特",
-        "👍5"
-      ],
-      "category": "小红书",
-      "_srcKw": "吉比特",
-      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -6237,26 +6734,41 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "因为热爱，所以出发！吉比特2027秋招启动！",
       "summary": "吉比特招聘 · 👍748 收藏545",
-      "url": "https://www.xiaohongshu.com/explore/6a991b35000000001203d233?xsec_token=ABw93fX4BWIR0KH4b0s3bfXWM8N22lD2_Qdaun8guNmZ8=",
+      "url": "https://www.xiaohongshu.com/explore/6a991b35000000001203d233?xsec_token=ABw93fX4BWIR0KH4b0s3bfXVken6Q-9DlYVr7z39z2hHE=",
       "sentiment": "neutral",
       "time": "2026-09-03 15:01",
       "tags": [
         "小红书",
-        "雷霆游戏",
+        "吉比特",
         "👍748"
       ],
       "category": "小红书",
-      "_srcKw": "雷霆游戏",
+      "_srcKw": "吉比特",
+      "topic": "招聘求职"
+    },
+    {
+      "id": "nowcoder-70",
+      "platform": "牛客",
+      "title": "吉比特2027 秋招【推荐码】Z0JA46_牛客网",
+      "summary": "吉比特2027 秋招⏰ 9 月3 日网申开启，岗位招满即止，尽早投递快人一步！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、市场营销类、游戏 ...",
+      "url": "https://www.nowcoder.com/feed/main/detail/70cb63bd7ffd46e48b1d861c3cf9a2f5",
+      "sentiment": "neutral",
+      "time": "2026-09-03 00:00",
+      "tags": [
+        "牛客",
+        "吉比特"
+      ],
+      "category": "牛客",
       "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
     {
-      "id": "nowcoder-926511309359706112",
+      "id": "nowcoder-927196548797075456",
       "platform": "牛客",
       "title": "吉比特内推码分享",
       "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
-      "url": "https://www.nowcoder.com/discuss/926511309359706112",
+      "url": "https://www.nowcoder.com/discuss/927196548797075456",
       "sentiment": "neutral",
       "time": "2026-09-03 00:00",
       "tags": [
@@ -6270,11 +6782,65 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-927965618244976640",
+      "id": "nowcoder-929010979793301504",
+      "platform": "牛客",
+      "title": "吉比特内推，吉比特游戏27秋招正式启动！",
+      "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
+      "url": "https://www.nowcoder.com/discuss/929010979793301504?urlSource=home-api",
+      "sentiment": "neutral",
+      "time": "2026-09-03 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-925482650968625152",
       "platform": "牛客",
       "title": "吉比特内推码分享",
       "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
-      "url": "https://www.nowcoder.com/discuss/927965618244976640",
+      "url": "https://www.nowcoder.com/discuss/925482650968625152",
+      "sentiment": "neutral",
+      "time": "2026-09-03 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-929509682576621568",
+      "platform": "牛客",
+      "title": "吉比特内推码分享",
+      "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
+      "url": "https://www.nowcoder.com/discuss/929509682576621568?urlSource=home-api",
+      "sentiment": "neutral",
+      "time": "2026-09-03 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-926931458923458560",
+      "platform": "牛客",
+      "title": "吉比特内推，吉比特游戏27秋招正式启动！",
+      "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
+      "url": "https://www.nowcoder.com/discuss/926931458923458560?urlSource=home-api",
       "sentiment": "neutral",
       "time": "2026-09-03 00:00",
       "tags": [
@@ -6308,29 +6874,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-926931458923458560",
-      "platform": "牛客",
-      "title": "吉比特内推，吉比特游戏27秋招正式启动！",
-      "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
-      "url": "https://www.nowcoder.com/discuss/926931458923458560?urlSource=home-api",
-      "sentiment": "neutral",
-      "time": "2026-09-03 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-929509682576621568",
+      "id": "nowcoder-927965618244976640",
       "platform": "牛客",
       "title": "吉比特内推码分享",
       "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
-      "url": "https://www.nowcoder.com/discuss/929509682576621568?urlSource=home-api",
+      "url": "https://www.nowcoder.com/discuss/927965618244976640",
       "sentiment": "neutral",
       "time": "2026-09-03 00:00",
       "tags": [
@@ -6344,70 +6892,17 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-925482650968625152",
+      "id": "nowcoder-926511309359706112",
       "platform": "牛客",
       "title": "吉比特内推码分享",
       "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
-      "url": "https://www.nowcoder.com/discuss/925482650968625152",
+      "url": "https://www.nowcoder.com/discuss/926511309359706112",
       "sentiment": "neutral",
       "time": "2026-09-03 00:00",
       "tags": [
         "牛客",
         "吉比特",
         "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-929010979793301504",
-      "platform": "牛客",
-      "title": "吉比特内推，吉比特游戏27秋招正式启动！",
-      "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
-      "url": "https://www.nowcoder.com/discuss/929010979793301504?urlSource=home-api",
-      "sentiment": "neutral",
-      "time": "2026-09-03 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-927196548797075456",
-      "platform": "牛客",
-      "title": "吉比特内推码分享",
-      "summary": "吉比特-雷霆游戏2027届校招正式启动！9月3日网申开启，招满即止，先投先面！内推更快！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、 ...",
-      "url": "https://www.nowcoder.com/discuss/927196548797075456",
-      "sentiment": "neutral",
-      "time": "2026-09-03 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-70",
-      "platform": "牛客",
-      "title": "吉比特2027 秋招【推荐码】Z0JA46_牛客网",
-      "summary": "吉比特2027 秋招⏰ 9 月3 日网申开启，岗位招满即止，尽早投递快人一步！ ✓ 核心岗位全覆盖：研发技术类、美术设计类、产品运营类、市场营销类、游戏 ...",
-      "url": "https://www.nowcoder.com/feed/main/detail/70cb63bd7ffd46e48b1d861c3cf9a2f5",
-      "sentiment": "neutral",
-      "time": "2026-09-03 00:00",
-      "tags": [
-        "牛客",
-        "吉比特"
       ],
       "category": "牛客",
       "topic": "招聘求职",
@@ -6577,7 +7072,7 @@ window.MONITOR_DATA = {
         "版号",
         "官方"
       ],
-      "category": "版号",
+      "category": "财经新闻",
       "topic": "经营管理",
       "section": "舆情",
       "pushable": true
@@ -6639,24 +7134,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-8740c7aa81e744f7",
-      "platform": "脉脉",
-      "title": "待遇拉满但是996： 网易雷火、电魂网络、吉比特游戏...",
-      "summary": "💬职言 职言匿名 · 1 赞 3 评论",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-08-28 16:30",
-      "tags": [
-        "脉脉",
-        "职言",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-7817e8aeaaffd6bd",
       "platform": "脉脉",
       "title": "总有人问游戏厂的工作强度咋样，其实不同部门不同业务差别还挺大的...待遇…",
@@ -6675,9 +7152,27 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-905c2b4471327336",
+      "id": "maimai-8740c7aa81e744f7",
       "platform": "脉脉",
-      "title": "吉比特2026年上半年营业收入同比增长48%...",
+      "title": "待遇拉满但是996： 网易雷火、电魂网络、吉比特游戏...",
+      "summary": "💬职言 职言匿名 · 1 赞 3 评论",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-08-28 16:30",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-25334869469f4a5a",
+      "platform": "脉脉",
+      "title": "8月28日，游戏板块早盘表现略微震荡，游戏...ETF华夏（159869…",
       "summary": "💬职言 职言匿名 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "positive",
@@ -6693,9 +7188,9 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-25334869469f4a5a",
+      "id": "maimai-905c2b4471327336",
       "platform": "脉脉",
-      "title": "8月28日，游戏板块早盘表现略微震荡，游戏...ETF华夏（159869…",
+      "title": "吉比特2026年上半年营业收入同比增长48%...",
       "summary": "💬职言 职言匿名 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "positive",
@@ -6770,9 +7265,9 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-3ae26badf02750a0",
+      "id": "maimai-21598f45f688fe3f",
       "platform": "脉脉",
-      "title": "⏰吉比特： 公积金规范缴纳且配有住房类长期福利...",
+      "title": "⏰莉莉丝游戏： 工作节奏比较宽松、公司内部环境和氛围好...⏰叠纸游戏：…",
       "summary": "💬职言 职言匿名 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
@@ -6788,9 +7283,9 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-21598f45f688fe3f",
+      "id": "maimai-3ae26badf02750a0",
       "platform": "脉脉",
-      "title": "⏰莉莉丝游戏： 工作节奏比较宽松、公司内部环境和氛围好...⏰叠纸游戏：…",
+      "title": "⏰吉比特： 公积金规范缴纳且配有住房类长期福利...",
       "summary": "💬职言 职言匿名 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
@@ -6964,24 +7459,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-84bd33b940270be7",
-      "platform": "脉脉",
-      "title": "摸个鱼还能被同事举报。",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/5",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-08-21 11:00",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-3144339c710ee998",
       "platform": "脉脉",
       "title": "我们公司……有战略？",
@@ -6996,6 +7473,24 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-84bd33b940270be7",
+      "platform": "脉脉",
+      "title": "摸个鱼还能被同事举报。",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/5",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-08-21 11:00",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -7125,10 +7620,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-edbaf01c6fb7318e",
+      "id": "maimai-184f99a02b7bb489",
       "platform": "脉脉",
-      "title": "能不能去啊 引流：上海乐元素行政招聘莉莉丝游戏西山居巨人网络三七互娱吉比…",
-      "summary": "💬职言 职言匿名 · 4 赞 36 评论",
+      "title": "上海乐元素行政招聘莉莉丝游戏西山居巨人网络三七互娱吉比特昆仑万维盛趣游戏…",
+      "summary": "💬职言 职言匿名 · 5 赞 41 评论",
       "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
       "time": "2026-08-18 14:04",
@@ -7143,10 +7638,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-184f99a02b7bb489",
+      "id": "maimai-edbaf01c6fb7318e",
       "platform": "脉脉",
-      "title": "上海乐元素行政招聘莉莉丝游戏西山居巨人网络三七互娱吉比特昆仑万维盛趣游戏…",
-      "summary": "💬职言 职言匿名 · 5 赞 41 评论",
+      "title": "能不能去啊 引流：上海乐元素行政招聘莉莉丝游戏西山居巨人网络三七互娱吉比…",
+      "summary": "💬职言 职言匿名 · 4 赞 36 评论",
       "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
       "time": "2026-08-18 14:04",
@@ -7272,7 +7767,7 @@ window.MONITOR_DATA = {
         "GameLook",
         "品牌相关"
       ],
-      "category": "游戏垂媒",
+      "category": "财经新闻",
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
@@ -7296,6 +7791,24 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "xhs-6a82803b000000002800a786",
+      "platform": "小红书",
+      "title": "看吉比特机会，我更想先问项目阶段",
+      "summary": "花生碎 · 👍0 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/6a82803b000000002800a786?xsec_token=ABLyMvZxX0B4EnccMd7_LxiQrjCgR3Dah5BqVXcXC16tU=",
+      "sentiment": "neutral",
+      "time": "2026-08-17 11:30",
+      "tags": [
+        "小红书",
+        "👍0"
+      ],
+      "category": "小红书",
+      "_srcKw": "吉比特 裁员",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "xhs-6a8280610000000028005ef4",
       "platform": "小红书",
       "title": "吉比特校招岗位多，我反而不敢乱投",
@@ -7311,24 +7824,6 @@ window.MONITOR_DATA = {
       "category": "小红书",
       "_srcKw": "吉比特",
       "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "xhs-6a82803b000000002800a786",
-      "platform": "小红书",
-      "title": "看吉比特机会，我更想先问项目阶段",
-      "summary": "花生碎 · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6a82803b000000002800a786?xsec_token=ABLyMvZxX0B4EnccMd7_LxiQrjCgR3Dah5BqVXcXC16tU=",
-      "sentiment": "neutral",
-      "time": "2026-08-17 11:30",
-      "tags": [
-        "小红书",
-        "👍0"
-      ],
-      "category": "小红书",
-      "_srcKw": "吉比特 裁员",
-      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -7440,7 +7935,7 @@ window.MONITOR_DATA = {
         "触乐",
         "品牌相关"
       ],
-      "category": "游戏垂媒",
+      "category": "财经新闻",
       "topic": "经营管理",
       "section": "舆情",
       "pushable": true
@@ -7516,7 +8011,7 @@ window.MONITOR_DATA = {
         "游戏陀螺",
         "品牌相关"
       ],
-      "category": "游戏垂媒",
+      "category": "财经新闻",
       "topic": "企业文化",
       "section": "舆情",
       "pushable": true
@@ -7740,54 +8235,33 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-VERKdm1LU1V0R0VfcEk4",
-      "platform": "知乎",
-      "title": "董事长获2.14亿分红，吉比特利润大涨69%",
-      "summary": "子公司层面，雷霆互动、雷霆股份及深圳雷霆信息均保持较高盈利水平，其中核心发行主体深圳雷霆信息上半年实现净利润4.44亿元，同比提升26%，是公司盈利 ...",
-      "url": "https://www.google.com/goto?url=CAESbQHEIkXXL1i6t-OTWQuNyIgqNpE92FgTWYxuyBisjFJO81-9ifDbR9BjOLEeYo5oytXVa1mtlGvttgEtxkggiYKykUdpw0vWCHjpDbfdFAuls2iNa7p-5AxZHWmdsTY3flC3TDJvmKSUtGE_pI8",
-      "sentiment": "positive",
-      "time": "2026-08-14 00:00",
-      "tags": [
-        "知乎",
-        "吉比特"
-      ],
-      "source": "serp",
-      "category": "知乎",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "zhihu-2071647699951170287",
-      "platform": "知乎",
-      "title": "董事长获2.14亿分红，吉比特利润大涨69%",
-      "summary": "子公司层面，雷霆互动、雷霆股份及深圳雷霆信息均保持较高盈利水平，其中核心发行主体深圳雷霆信息上半年实现净利润4.44亿元，同比提升26%，是公司盈利 ...",
-      "url": "https://zhuanlan.zhihu.com/p/2071647699951170287",
-      "sentiment": "positive",
-      "time": "2026-08-14 00:00",
-      "tags": [
-        "知乎",
-        "吉比特"
-      ],
-      "source": "serp",
-      "lastChange": "2026-09-05 14:16",
-      "changeNote": "摘要有更新",
-      "category": "知乎",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "ann-AN202608131827941663",
+      "id": "ann-AN202608131827941668",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度利润分配方案公告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度利润分配方案公告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941663.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司信息披露管理办法(2026年8月)",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司信息披露管理办法(2026年8月)",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941668.html",
       "sentiment": "neutral",
       "time": "2026-08-14 00:00",
       "tags": [
         "公告",
-        "分配预案"
+        "管理办法/制度"
+      ],
+      "category": "公司公告",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "ann-AN202608131827941665",
+      "platform": "公司公告",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司董事会提名委员会工作规则(2026年8月)",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司董事会提名委员会工作规则(2026年8月)",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941665.html",
+      "sentiment": "neutral",
+      "time": "2026-08-14 00:00",
+      "tags": [
+        "公告",
+        "议事规则/实施细则"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -7795,16 +8269,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202608131827941664",
+      "id": "ann-AN202608131827941666",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941664.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告摘要",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告摘要",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941666.html",
       "sentiment": "neutral",
       "time": "2026-08-14 00:00",
       "tags": [
         "公告",
-        "半年度报告全文"
+        "半年度报告摘要"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -7830,16 +8304,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202608131827941666",
+      "id": "ann-AN202608131827941664",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告摘要",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告摘要",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941666.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度报告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941664.html",
       "sentiment": "neutral",
       "time": "2026-08-14 00:00",
       "tags": [
         "公告",
-        "半年度报告摘要"
+        "半年度报告全文"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -7847,16 +8321,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202608131827941665",
+      "id": "ann-AN202608131827941663",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司董事会提名委员会工作规则(2026年8月)",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司董事会提名委员会工作规则(2026年8月)",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941665.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度利润分配方案公告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年半年度利润分配方案公告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941663.html",
       "sentiment": "neutral",
       "time": "2026-08-14 00:00",
       "tags": [
         "公告",
-        "议事规则/实施细则"
+        "分配预案"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -7864,18 +8338,39 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202608131827941668",
-      "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司信息披露管理办法(2026年8月)",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司信息披露管理办法(2026年8月)",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202608131827941668.html",
-      "sentiment": "neutral",
+      "id": "zhihu-2071647699951170287",
+      "platform": "知乎",
+      "title": "董事长获2.14亿分红，吉比特利润大涨69%",
+      "summary": "子公司层面，雷霆互动、雷霆股份及深圳雷霆信息均保持较高盈利水平，其中核心发行主体深圳雷霆信息上半年实现净利润4.44亿元，同比提升26%，是公司盈利 ...",
+      "url": "https://zhuanlan.zhihu.com/p/2071647699951170287",
+      "sentiment": "positive",
       "time": "2026-08-14 00:00",
       "tags": [
-        "公告",
-        "管理办法/制度"
+        "知乎",
+        "吉比特"
       ],
-      "category": "公司公告",
+      "source": "serp",
+      "lastChange": "2026-09-05 14:16",
+      "changeNote": "摘要有更新",
+      "category": "知乎",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "zhihu-VERKdm1LU1V0R0VfcEk4",
+      "platform": "知乎",
+      "title": "董事长获2.14亿分红，吉比特利润大涨69%",
+      "summary": "子公司层面，雷霆互动、雷霆股份及深圳雷霆信息均保持较高盈利水平，其中核心发行主体深圳雷霆信息上半年实现净利润4.44亿元，同比提升26%，是公司盈利 ...",
+      "url": "https://www.google.com/goto?url=CAESbQHEIkXXL1i6t-OTWQuNyIgqNpE92FgTWYxuyBisjFJO81-9ifDbR9BjOLEeYo5oytXVa1mtlGvttgEtxkggiYKykUdpw0vWCHjpDbfdFAuls2iNa7p-5AxZHWmdsTY3flC3TDJvmKSUtGE_pI8",
+      "sentiment": "positive",
+      "time": "2026-08-14 00:00",
+      "tags": [
+        "知乎",
+        "吉比特"
+      ],
+      "source": "serp",
+      "category": "知乎",
       "topic": "经营管理",
       "section": "舆情",
       "pushable": true
@@ -8092,24 +8587,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-2b5609031df8f3ff",
-      "platform": "脉脉",
-      "title": "福利待遇各方面 引流：乐元素莉莉丝字节跳动腾讯游戏网易上海米哈游叠纸游族…",
-      "summary": "💬职言 职言匿名 · 4 赞 7 评论",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-08-13 11:17",
-      "tags": [
-        "脉脉",
-        "职言",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-ead8cdf2bd1fec67",
       "platform": "脉脉",
       "title": "乐元素莉莉丝字节跳动腾讯游戏网易上海米哈游叠纸游族网络完美世界西山居巨人…",
@@ -8124,6 +8601,24 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-2b5609031df8f3ff",
+      "platform": "脉脉",
+      "title": "福利待遇各方面 引流：乐元素莉莉丝字节跳动腾讯游戏网易上海米哈游叠纸游族…",
+      "summary": "💬职言 职言匿名 · 4 赞 7 评论",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-08-13 11:17",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -10089,7 +10584,7 @@ window.MONITOR_DATA = {
         "版号",
         "官方"
       ],
-      "category": "版号",
+      "category": "财经新闻",
       "topic": "经营管理",
       "section": "舆情",
       "pushable": true
@@ -10221,10 +10716,46 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-9e80964d72419e97",
+      "id": "maimai-285402f71f453c6e",
       "platform": "脉脉",
-      "title": "许愿我今年可以涨工资！",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/2",
+      "title": "降薪离职二选一，各位怎么选？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 7/19/7",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "negative",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-ce19298a30858677",
+      "platform": "脉脉",
+      "title": "为什么突然降薪啊，不是去年今年赚的都挺多的吗",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 3/5/5",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "negative",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-d2c8e892655806d6",
+      "platform": "脉脉",
+      "title": "大家怎么看待G言的？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 1/6/4",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10239,10 +10770,28 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-ec72b2ecd6b1cb34",
+      "id": "maimai-a6c4aeb82fa7e37b",
       "platform": "脉脉",
-      "title": "从夯到垃，给自己过去一年打个分吧，我终极简直拉完了",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
+      "title": "这波职级调整是变相降薪逼人离职吗",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 5/8/10",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "negative",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-c4335e4c30195fae",
+      "platform": "脉脉",
+      "title": "诸位如何看？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/7/4",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10257,10 +10806,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-02cf06b9408a47f4",
+      "id": "maimai-26ef748bcd0eb41c",
       "platform": "脉脉",
-      "title": "感觉今年股市还能涨，感觉要多加一点",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/4",
+      "title": "16楼，有个兄弟或者姐妹，26号早上茶叶没倒哈！   我差点给你接盘了，…",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/6",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10275,10 +10824,46 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-f46b511671978397",
+      "id": "maimai-c589b2cc3ac050cb",
       "platform": "脉脉",
-      "title": "大家都是如何处理职场中的人情世故的？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/1",
+      "title": "旗帜鲜明996",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/7",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-532afa5bd17ab7f4",
+      "platform": "脉脉",
+      "title": "想起来，前面让签署的加班工资包含在工资内的条款，以及自愿加班协议都是无效…",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/2/3",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "negative",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-9277305de99fbf75",
+      "platform": "脉脉",
+      "title": "怎么老发扶农产品啊………",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/2",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10293,10 +10878,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-2da50479fa0375cc",
+      "id": "maimai-3a85ed736d257c82",
       "platform": "脉脉",
-      "title": "1-5分，咱们公司你给打几分？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/2/1",
+      "title": "真的这么多人这么开心？\n底层人民发的奖金和奖品金额都在一定的预算范围内，…",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/3",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10311,10 +10896,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-aaf4e5dddae00f18",
+      "id": "maimai-f80e72fad572b7fd",
       "platform": "脉脉",
-      "title": "啥时候发年终啊，非得磨磨唧唧～笑哭]",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/1",
+      "title": "G刻成长那个成长故事话题互动为啥没人参加呢？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/1",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10329,28 +10914,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-c982a3849c7a2da0",
+      "id": "maimai-901ab16699e70fd1",
       "platform": "脉脉",
-      "title": "今天是不是没人不开心",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/5",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-e9b325c65d8d60b9",
-      "platform": "脉脉",
-      "title": "新年去哪里玩，有推荐的吗？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
+      "title": "中国游戏市场10月销售收入超197亿元，6个月内首次环比正增长\n11月2…",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/3",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "positive",
       "time": "2026-07-22 11:26",
@@ -10365,10 +10932,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-2b50ab1a7baeacb0",
+      "id": "maimai-45e9fc486ee12fab",
       "platform": "脉脉",
-      "title": "大家过年去哪里玩啊？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/2",
+      "title": "一个人，到底应该睡右边或左边？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/9",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10383,279 +10950,9 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-bd189e19254d0d3f",
+      "id": "maimai-4286719fed03cc89",
       "platform": "脉脉",
-      "title": "问一下圈内的友友们，直系领导和大领导都给你派发工作，且冲突，你会咋办？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-de2ecf96d2481972",
-      "platform": "脉脉",
-      "title": "年底了，是不是要准备准备，冲击一下明年的金三银四？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/5",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-5efe14f93de74be8",
-      "platform": "脉脉",
-      "title": "为什么上了班之后越来越觉得世界太草台班子了？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/7",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-e6307a845968f211",
-      "platform": "脉脉",
-      "title": "好羡慕那些能把一点小事吹成大功劳的人啊，为什么我就不会把汇报写的那么有水…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/6",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-01efdcbfb3cfdab1",
-      "platform": "脉脉",
-      "title": "71发生了什么？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-a88ff8ed8981fa7e",
-      "platform": "脉脉",
-      "title": "近年大裁员后，努力干活的人，有能力的人基本全裁了，可惜，我指的也并不是单…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/7/4",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "negative",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-8dd7a4d8a9e78f4f",
-      "platform": "脉脉",
-      "title": "**公司",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/6",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-b37f7050f8bb5545",
-      "platform": "脉脉",
-      "title": "没听太明白，有谁翻译翻译今天大会的主题是啥？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-03c471f0c0563894",
-      "platform": "脉脉",
-      "title": "奋斗多年心身疲，牛马之日何时是个头？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-dc567616310862f9",
-      "platform": "脉脉",
-      "title": "提前放假咯",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/10/5",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-a7ad9f6ebba95c69",
-      "platform": "脉脉",
-      "title": "下班就去狂吃",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/2",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-dfa82c3632c6c054",
-      "platform": "脉脉",
-      "title": "进来的时候说14，现在给的时候就变成12.5了，这年终奖给的我还以为是加…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/11/2",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "negative",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-34b9eb6315a96a6e",
-      "platform": "脉脉",
-      "title": "72成了？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/4",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-1c0b1e2011f1ade4",
-      "platform": "脉脉",
-      "title": "身体是第一位的，感谢今天的祝福卡",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-c5c7331b634e8a3d",
-      "platform": "脉脉",
-      "title": "希望市场可以好起来",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/2",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-f5d21e7cd5dbbc96",
-      "platform": "脉脉",
-      "title": "我的祝福卡是“每次都能获得大额外卖券”，那一会儿就去点外卖",
+      "title": "怎么这里没人说话 隔壁藤子好热闹",
       "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
@@ -10671,48 +10968,12 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-bb11f06591264964",
+      "id": "maimai-c89a500d50fb5126",
       "platform": "脉脉",
-      "title": "哇，这个祝福真是太贴心了，但愿是真的！",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
+      "title": "后悔过来了 太卷了 一点没有做事的氛围",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/8",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-0a90d02e484f7f60",
-      "platform": "脉脉",
-      "title": "运营同学还好不？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/4",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-79a023c85bf0610c",
-      "platform": "脉脉",
-      "title": "深圳运营也996了？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/8/4",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
+      "sentiment": "negative",
       "time": "2026-07-22 11:26",
       "tags": [
         "脉脉",
@@ -10725,9 +10986,27 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-a01b17e9b458a356",
+      "id": "maimai-15afd3b6976dafb6",
       "platform": "脉脉",
-      "title": "有N+1攻略吗？想离职了。",
+      "title": "木有粽子\n连粽子都没有了\nDamn",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/3",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-480155b11cb7adfc",
+      "platform": "脉脉",
+      "title": "不想干了好烦",
       "summary": "🏢同事圈 吉比特游戏同事圈 · 0/2/3",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
@@ -10761,9 +11040,9 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-480155b11cb7adfc",
+      "id": "maimai-a01b17e9b458a356",
       "platform": "脉脉",
-      "title": "不想干了好烦",
+      "title": "有N+1攻略吗？想离职了。",
       "summary": "🏢同事圈 吉比特游戏同事圈 · 0/2/3",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
@@ -10779,10 +11058,28 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-15afd3b6976dafb6",
+      "id": "maimai-79a023c85bf0610c",
       "platform": "脉脉",
-      "title": "木有粽子\n连粽子都没有了\nDamn",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/3",
+      "title": "深圳运营也996了？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/8/4",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-0a90d02e484f7f60",
+      "platform": "脉脉",
+      "title": "运营同学还好不？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/4",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10797,27 +11094,9 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-c89a500d50fb5126",
+      "id": "maimai-bb11f06591264964",
       "platform": "脉脉",
-      "title": "后悔过来了 太卷了 一点没有做事的氛围",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/8",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "negative",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-4286719fed03cc89",
-      "platform": "脉脉",
-      "title": "怎么这里没人说话 隔壁藤子好热闹",
+      "title": "哇，这个祝福真是太贴心了，但愿是真的！",
       "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
@@ -10833,10 +11112,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-45e9fc486ee12fab",
+      "id": "maimai-f5d21e7cd5dbbc96",
       "platform": "脉脉",
-      "title": "一个人，到底应该睡右边或左边？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/9",
+      "title": "我的祝福卡是“每次都能获得大额外卖券”，那一会儿就去点外卖",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10851,63 +11130,9 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-901ab16699e70fd1",
+      "id": "maimai-c5c7331b634e8a3d",
       "platform": "脉脉",
-      "title": "中国游戏市场10月销售收入超197亿元，6个月内首次环比正增长\n11月2…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "positive",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-f80e72fad572b7fd",
-      "platform": "脉脉",
-      "title": "G刻成长那个成长故事话题互动为啥没人参加呢？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/1",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-3a85ed736d257c82",
-      "platform": "脉脉",
-      "title": "真的这么多人这么开心？\n底层人民发的奖金和奖品金额都在一定的预算范围内，…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-9277305de99fbf75",
-      "platform": "脉脉",
-      "title": "怎么老发扶农产品啊………",
+      "title": "希望市场可以好起来",
       "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/2",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
@@ -10923,46 +11148,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-532afa5bd17ab7f4",
+      "id": "maimai-1c0b1e2011f1ade4",
       "platform": "脉脉",
-      "title": "想起来，前面让签署的加班工资包含在工资内的条款，以及自愿加班协议都是无效…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/2/3",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "negative",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-c589b2cc3ac050cb",
-      "platform": "脉脉",
-      "title": "旗帜鲜明996",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/6/7",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-26ef748bcd0eb41c",
-      "platform": "脉脉",
-      "title": "16楼，有个兄弟或者姐妹，26号早上茶叶没倒哈！   我差点给你接盘了，…",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/6",
+      "title": "身体是第一位的，感谢今天的祝福卡",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -10977,29 +11166,137 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-c4335e4c30195fae",
+      "id": "maimai-34b9eb6315a96a6e",
       "platform": "脉脉",
-      "title": "诸位如何看？",
+      "title": "72成了？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/4",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-dfa82c3632c6c054",
+      "platform": "脉脉",
+      "title": "进来的时候说14，现在给的时候就变成12.5了，这年终奖给的我还以为是加…",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/11/2",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "negative",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-a7ad9f6ebba95c69",
+      "platform": "脉脉",
+      "title": "下班就去狂吃",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/2",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-dc567616310862f9",
+      "platform": "脉脉",
+      "title": "提前放假咯",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/10/5",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-03c471f0c0563894",
+      "platform": "脉脉",
+      "title": "奋斗多年心身疲，牛马之日何时是个头？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-b37f7050f8bb5545",
+      "platform": "脉脉",
+      "title": "没听太明白，有谁翻译翻译今天大会的主题是啥？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-8dd7a4d8a9e78f4f",
+      "platform": "脉脉",
+      "title": "**公司",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/6",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-a88ff8ed8981fa7e",
+      "platform": "脉脉",
+      "title": "近年大裁员后，努力干活的人，有能力的人基本全裁了，可惜，我指的也并不是单…",
       "summary": "🏢同事圈 吉比特游戏同事圈 · 0/7/4",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "neutral",
-      "time": "2026-07-22 11:26",
-      "tags": [
-        "脉脉",
-        "同事圈",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-a6c4aeb82fa7e37b",
-      "platform": "脉脉",
-      "title": "这波职级调整是变相降薪逼人离职吗",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 5/8/10",
-      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "negative",
       "time": "2026-07-22 11:26",
       "tags": [
@@ -11013,10 +11310,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-d2c8e892655806d6",
+      "id": "maimai-01efdcbfb3cfdab1",
       "platform": "脉脉",
-      "title": "大家怎么看待G言的？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 1/6/4",
+      "title": "71发生了什么？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
       "sentiment": "neutral",
       "time": "2026-07-22 11:26",
@@ -11031,12 +11328,12 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-ce19298a30858677",
+      "id": "maimai-e6307a845968f211",
       "platform": "脉脉",
-      "title": "为什么突然降薪啊，不是去年今年赚的都挺多的吗",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 3/5/5",
+      "title": "好羡慕那些能把一点小事吹成大功劳的人啊，为什么我就不会把汇报写的那么有水…",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/6",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "time": "2026-07-22 11:26",
       "tags": [
         "脉脉",
@@ -11049,12 +11346,12 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-285402f71f453c6e",
+      "id": "maimai-5efe14f93de74be8",
       "platform": "脉脉",
-      "title": "降薪离职二选一，各位怎么选？",
-      "summary": "🏢同事圈 吉比特游戏同事圈 · 7/19/7",
+      "title": "为什么上了班之后越来越觉得世界太草台班子了？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/7",
       "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
-      "sentiment": "negative",
+      "sentiment": "neutral",
       "time": "2026-07-22 11:26",
       "tags": [
         "脉脉",
@@ -11062,6 +11359,221 @@ window.MONITOR_DATA = {
         "吉比特"
       ],
       "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-de2ecf96d2481972",
+      "platform": "脉脉",
+      "title": "年底了，是不是要准备准备，冲击一下明年的金三银四？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/5",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-bd189e19254d0d3f",
+      "platform": "脉脉",
+      "title": "问一下圈内的友友们，直系领导和大领导都给你派发工作，且冲突，你会咋办？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/3",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-2b50ab1a7baeacb0",
+      "platform": "脉脉",
+      "title": "大家过年去哪里玩啊？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/2",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-e9b325c65d8d60b9",
+      "platform": "脉脉",
+      "title": "新年去哪里玩，有推荐的吗？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "positive",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-c982a3849c7a2da0",
+      "platform": "脉脉",
+      "title": "今天是不是没人不开心",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/5",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-aaf4e5dddae00f18",
+      "platform": "脉脉",
+      "title": "啥时候发年终啊，非得磨磨唧唧～笑哭]",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/1",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-2da50479fa0375cc",
+      "platform": "脉脉",
+      "title": "1-5分，咱们公司你给打几分？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/2/1",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-f46b511671978397",
+      "platform": "脉脉",
+      "title": "大家都是如何处理职场中的人情世故的？",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/1/1",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-02cf06b9408a47f4",
+      "platform": "脉脉",
+      "title": "感觉今年股市还能涨，感觉要多加一点",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/4",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-ec72b2ecd6b1cb34",
+      "platform": "脉脉",
+      "title": "从夯到垃，给自己过去一年打个分吧，我终极简直拉完了",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/0/1",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-9e80964d72419e97",
+      "platform": "脉脉",
+      "title": "许愿我今年可以涨工资！",
+      "summary": "🏢同事圈 吉比特游戏同事圈 · 0/3/2",
+      "url": "https://maimai.cn/company/gossip_discuss?webcid=L9SuHRET",
+      "sentiment": "neutral",
+      "time": "2026-07-22 11:26",
+      "tags": [
+        "脉脉",
+        "同事圈",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "ann-AN202607211827207300",
+      "platform": "公司公告",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司关于公司董事长提议制定2026年半年度利润分配方案的提示性公告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司关于公司董事长提议制定2026年半年度利润分配方案的提示性公告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202607211827207300.html",
+      "sentiment": "neutral",
+      "time": "2026-07-22 00:00",
+      "tags": [
+        "公告",
+        "分配预案"
+      ],
+      "category": "公司公告",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -11081,23 +11593,6 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "股票财务",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "ann-AN202607211827207300",
-      "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司关于公司董事长提议制定2026年半年度利润分配方案的提示性公告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司关于公司董事长提议制定2026年半年度利润分配方案的提示性公告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202607211827207300.html",
-      "sentiment": "neutral",
-      "time": "2026-07-22 00:00",
-      "tags": [
-        "公告",
-        "分配预案"
-      ],
-      "category": "公司公告",
-      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -11724,25 +12219,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "xhs-6a56a03a000000001101f641",
-      "platform": "小红书",
-      "title": "停电怎么凉快",
-      "summary": "吉比特 · 👍0 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6a56a03a000000001101f641?xsec_token=ABlmeEV5sH_EkJbHt6qonjcjytUaoYcpiEMcLRMypzmzM=",
-      "sentiment": "neutral",
-      "time": "2026-07-15 04:46",
-      "tags": [
-        "小红书",
-        "吉比特",
-        "👍0"
-      ],
-      "category": "小红书",
-      "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "xhs-6a56a02c000000000f006368",
       "platform": "小红书",
       "title": "停电怎么凉快",
@@ -11754,6 +12230,25 @@ window.MONITOR_DATA = {
         "小红书",
         "吉比特",
         "👍1"
+      ],
+      "category": "小红书",
+      "_srcKw": "吉比特",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "xhs-6a56a03a000000001101f641",
+      "platform": "小红书",
+      "title": "停电怎么凉快",
+      "summary": "吉比特 · 👍0 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/6a56a03a000000001101f641?xsec_token=ABlmeEV5sH_EkJbHt6qonjcjytUaoYcpiEMcLRMypzmzM=",
+      "sentiment": "neutral",
+      "time": "2026-07-15 04:46",
+      "tags": [
+        "小红书",
+        "吉比特",
+        "👍0"
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
@@ -12588,11 +13083,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202607033793601461",
+      "id": "news-202607033793595520",
       "platform": "证券时报网",
-      "title": "近日海外机构调研股名单",
-      "summary": "13.58 电子 600160 巨化股份 1 49.35 11.85 基础化工 300323 华灿光电 17 17.95 11.28 电子 603163 圣晖集成 1 125.40 11.13 建筑装饰 688322 奥比中光 11 147.33 10.17 电子 603444 吉比特",
-      "url": "http://finance.eastmoney.com/a/202607033793601461.html",
+      "title": "传媒行业今日净流出资金29.50亿元，蓝色光标等7股净流出资金超亿元",
+      "summary": "3353.42 300182 捷成股份 -1.43 3.21 -3285.50 300063 天龙集团 -6.12 8.96 -3275.61 300251 光线传媒 -0.34 2.20 -3209.80 300315 掌趣科技 -2.46 2.81 -3151.20 603444 吉比特",
+      "url": "http://finance.eastmoney.com/a/202607033793595520.html",
       "sentiment": "neutral",
       "time": "2026-07-03 16:39",
       "tags": [
@@ -12605,11 +13100,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202607033793595520",
+      "id": "news-202607033793601461",
       "platform": "证券时报网",
-      "title": "传媒行业今日净流出资金29.50亿元，蓝色光标等7股净流出资金超亿元",
-      "summary": "3353.42 300182 捷成股份 -1.43 3.21 -3285.50 300063 天龙集团 -6.12 8.96 -3275.61 300251 光线传媒 -0.34 2.20 -3209.80 300315 掌趣科技 -2.46 2.81 -3151.20 603444 吉比特",
-      "url": "http://finance.eastmoney.com/a/202607033793595520.html",
+      "title": "近日海外机构调研股名单",
+      "summary": "13.58 电子 600160 巨化股份 1 49.35 11.85 基础化工 300323 华灿光电 17 17.95 11.28 电子 603163 圣晖集成 1 125.40 11.13 建筑装饰 688322 奥比中光 11 147.33 10.17 电子 603444 吉比特",
+      "url": "http://finance.eastmoney.com/a/202607033793601461.html",
       "sentiment": "neutral",
       "time": "2026-07-03 16:39",
       "tags": [
@@ -12778,28 +13273,28 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202607013790564241",
+      "id": "news-202607013790564765",
       "platform": "证券日报",
-      "title": "吉比特：2026年第二季度，《杖剑传说》在中国大陆App Store游戏畅销榜平均排名为69名，最高至该榜单第54名",
-      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，2026年第二季度，《杖剑传说》中国大陆版主要围绕新赛季与周年庆推进核心内容：4月上线与B.Duck小黄鸭的全新联动；5月开启S5赛季“霜焰之歌”，并正式开放新国度“伊格尼斯”，游戏一周年庆典期间还上线了“重建乐园”“梦幻留影”",
-      "url": "http://finance.eastmoney.com/a/202607013790564241.html",
-      "sentiment": "positive",
+      "title": "吉比特：公司一直将游戏出海作为长期战略方向持续推进",
+      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，公司一直将游戏出海作为长期战略方向持续推进，谷歌和苹果渠道分成比例的下调有助于降低发行成本，对境外业务发展有一定积极影响。",
+      "url": "http://finance.eastmoney.com/a/202607013790564765.html",
+      "sentiment": "neutral",
       "time": "2026-07-01 21:34",
       "tags": [
         "吉比特",
         "证券日报"
       ],
       "category": "财经新闻",
-      "topic": "产品游戏",
+      "topic": "经营管理",
       "section": "舆情",
       "pushable": true
     },
     {
-      "id": "news-202607013790564462",
+      "id": "news-202607013790565478",
       "platform": "证券日报",
-      "title": "吉比特：《九牧之野》于2025年12月18日公测，截至2026年第二季度末，游戏已推进至第四个赛季",
-      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，《九牧之野》于2025年12月18日公测，截至2026年第二季度末，游戏已推进至第四个赛季，游戏内容更新节奏稳定，核心玩家社群保持活跃。",
-      "url": "http://finance.eastmoney.com/a/202607013790564462.html",
+      "title": "吉比特：AI技术已深入应用于公司研发的多个环节",
+      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，AI技术已深入应用于公司研发的多个环节。",
+      "url": "http://finance.eastmoney.com/a/202607013790565478.html",
       "sentiment": "neutral",
       "time": "2026-07-01 21:34",
       "tags": [
@@ -12812,12 +13307,12 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202607013790563691",
+      "id": "news-202607013790564095",
       "platform": "证券日报",
-      "title": "吉比特：公司将于2026年下半年推出自研产品《问剑长生（欧美版）》及代理产品《失落城堡2》",
-      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，公司将于2026年下半年推出自研产品《问剑长生（欧美版）》及代理产品《失落城堡2》，产品发行计划可关注雷霆游戏官网。",
-      "url": "http://finance.eastmoney.com/a/202607013790563691.html",
-      "sentiment": "neutral",
+      "title": "吉比特：《杖剑传说》欧美版上线首月曾同时位于10多个区域市场App Store游戏畅销榜Top50",
+      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，《杖剑传说》欧美版（Sword x Staff）于2026年5月19日上线，欧美版延续“轻松冒险、放置成长、策略搭配”的游戏定位，上线首月曾同时位于10多个区域市场App Store游戏畅销榜Top50，其中美国地区平均排名44",
+      "url": "http://finance.eastmoney.com/a/202607013790564095.html",
+      "sentiment": "positive",
       "time": "2026-07-01 21:34",
       "tags": [
         "吉比特",
@@ -12846,12 +13341,12 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202607013790564095",
+      "id": "news-202607013790563691",
       "platform": "证券日报",
-      "title": "吉比特：《杖剑传说》欧美版上线首月曾同时位于10多个区域市场App Store游戏畅销榜Top50",
-      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，《杖剑传说》欧美版（Sword x Staff）于2026年5月19日上线，欧美版延续“轻松冒险、放置成长、策略搭配”的游戏定位，上线首月曾同时位于10多个区域市场App Store游戏畅销榜Top50，其中美国地区平均排名44",
-      "url": "http://finance.eastmoney.com/a/202607013790564095.html",
-      "sentiment": "positive",
+      "title": "吉比特：公司将于2026年下半年推出自研产品《问剑长生（欧美版）》及代理产品《失落城堡2》",
+      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，公司将于2026年下半年推出自研产品《问剑长生（欧美版）》及代理产品《失落城堡2》，产品发行计划可关注雷霆游戏官网。",
+      "url": "http://finance.eastmoney.com/a/202607013790563691.html",
+      "sentiment": "neutral",
       "time": "2026-07-01 21:34",
       "tags": [
         "吉比特",
@@ -12863,11 +13358,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202607013790565478",
+      "id": "news-202607013790564462",
       "platform": "证券日报",
-      "title": "吉比特：AI技术已深入应用于公司研发的多个环节",
-      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，AI技术已深入应用于公司研发的多个环节。",
-      "url": "http://finance.eastmoney.com/a/202607013790565478.html",
+      "title": "吉比特：《九牧之野》于2025年12月18日公测，截至2026年第二季度末，游戏已推进至第四个赛季",
+      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，《九牧之野》于2025年12月18日公测，截至2026年第二季度末，游戏已推进至第四个赛季，游戏内容更新节奏稳定，核心玩家社群保持活跃。",
+      "url": "http://finance.eastmoney.com/a/202607013790564462.html",
       "sentiment": "neutral",
       "time": "2026-07-01 21:34",
       "tags": [
@@ -12880,19 +13375,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202607013790564765",
+      "id": "news-202607013790564241",
       "platform": "证券日报",
-      "title": "吉比特：公司一直将游戏出海作为长期战略方向持续推进",
-      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，公司一直将游戏出海作为长期战略方向持续推进，谷歌和苹果渠道分成比例的下调有助于降低发行成本，对境外业务发展有一定积极影响。",
-      "url": "http://finance.eastmoney.com/a/202607013790564765.html",
-      "sentiment": "neutral",
+      "title": "吉比特：2026年第二季度，《杖剑传说》在中国大陆App Store游戏畅销榜平均排名为69名，最高至该榜单第54名",
+      "summary": "证券日报网7月1日讯 ，吉比特在接受调研者提问时表示，2026年第二季度，《杖剑传说》中国大陆版主要围绕新赛季与周年庆推进核心内容：4月上线与B.Duck小黄鸭的全新联动；5月开启S5赛季“霜焰之歌”，并正式开放新国度“伊格尼斯”，游戏一周年庆典期间还上线了“重建乐园”“梦幻留影”",
+      "url": "http://finance.eastmoney.com/a/202607013790564241.html",
+      "sentiment": "positive",
       "time": "2026-07-01 21:34",
       "tags": [
         "吉比特",
         "证券日报"
       ],
       "category": "财经新闻",
-      "topic": "经营管理",
+      "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
     },
@@ -13159,23 +13654,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202606253782515022",
-      "platform": "界面新闻",
-      "title": "游戏板块震荡上扬，巨人网络触及涨停",
-      "summary": "游戏板块震荡上扬，巨人网络触及涨停，中青宝、冰川网络、三七互娱、完美世界、吉比特跟涨。",
-      "url": "http://finance.eastmoney.com/a/202606253782515022.html",
-      "sentiment": "neutral",
-      "time": "2026-06-25 09:58",
-      "tags": [
-        "吉比特",
-        "界面新闻"
-      ],
-      "category": "财经新闻",
-      "topic": "股票财务",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "news-202606253782485781",
       "platform": "每日经济新闻",
       "title": "游戏板块震荡上扬，巨人网络涨停",
@@ -13193,19 +13671,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202606253782515116",
-      "platform": "财联社",
-      "title": "游戏板块震荡反弹 巨人网络涨停",
-      "summary": "游戏板块震荡反弹，巨人网络涨停，冰川网络、三七互娱、完美世界、吉比特、神州泰岳跟涨。消息面上，5月游戏版号发放节奏保持稳定，单月共发放158款版号，年内累计已达779款，同比增长19.11%。",
-      "url": "http://finance.eastmoney.com/a/202606253782515116.html",
-      "sentiment": "positive",
-      "time": "2026-06-25 09:57",
+      "id": "news-202606253782515022",
+      "platform": "界面新闻",
+      "title": "游戏板块震荡上扬，巨人网络触及涨停",
+      "summary": "游戏板块震荡上扬，巨人网络触及涨停，中青宝、冰川网络、三七互娱、完美世界、吉比特跟涨。",
+      "url": "http://finance.eastmoney.com/a/202606253782515022.html",
+      "sentiment": "neutral",
+      "time": "2026-06-25 09:58",
       "tags": [
         "吉比特",
-        "财联社"
+        "界面新闻"
       ],
       "category": "财经新闻",
-      "topic": "经营管理",
+      "topic": "股票财务",
       "section": "舆情",
       "pushable": true
     },
@@ -13220,6 +13698,23 @@ window.MONITOR_DATA = {
       "tags": [
         "吉比特",
         "东方财富Choice数据"
+      ],
+      "category": "财经新闻",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "news-202606253782515116",
+      "platform": "财联社",
+      "title": "游戏板块震荡反弹 巨人网络涨停",
+      "summary": "游戏板块震荡反弹，巨人网络涨停，冰川网络、三七互娱、完美世界、吉比特、神州泰岳跟涨。消息面上，5月游戏版号发放节奏保持稳定，单月共发放158款版号，年内累计已达779款，同比增长19.11%。",
+      "url": "http://finance.eastmoney.com/a/202606253782515116.html",
+      "sentiment": "positive",
+      "time": "2026-06-25 09:57",
+      "tags": [
+        "吉比特",
+        "财联社"
       ],
       "category": "财经新闻",
       "topic": "经营管理",
@@ -13369,19 +13864,17 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特AI视频面试：直属领导vs大Boss",
       "summary": "黄金豆 · 👍26 收藏19",
-      "url": "https://www.xiaohongshu.com/explore/6a3941ce000000000702e91b?xsec_token=ABoSF3D1Ap8xMyb_Vk61GjOjmYIbMrkPpx2PH1ugyXluo=",
+      "url": "https://www.xiaohongshu.com/explore/6a3941ce000000000702e91b?xsec_token=ABoSF3D1Ap8xMyb_Vk61GjOk43Lkgfu_ajU8ecfjQX7-k=",
       "sentiment": "neutral",
       "time": "2026-06-22 22:08",
       "tags": [
         "小红书",
-        "雷霆游戏",
+        "吉比特",
         "👍26"
       ],
       "category": "小红书",
-      "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "_srcKw": "吉比特",
+      "topic": "招聘求职"
     },
     {
       "id": "news-202606223778357468",
@@ -13504,6 +13997,24 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "xhs-6a33e1a50000000008033cbe",
+      "platform": "小红书",
+      "title": "吉比特（603444）投资分析",
+      "summary": "宁静*.*港湾 · 👍1 收藏2",
+      "url": "https://www.xiaohongshu.com/explore/6a33e1a50000000008033cbe?xsec_token=ABTaA22ePWmONcp23EICHlHf_unUipF4RA621gEc_UlTg=",
+      "sentiment": "neutral",
+      "time": "2026-06-18 20:16",
+      "tags": [
+        "小红书",
+        "吉比特",
+        "👍1"
+      ],
+      "category": "小红书",
+      "topic": "股票财务",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "news-202606183776396728",
       "platform": "时代周报",
       "title": "2500亿上银基金总经理、督察长先后离任！重仓游戏股，“新潮买手”陈博有产品年内亏23%",
@@ -13519,24 +14030,6 @@ window.MONITOR_DATA = {
       "changeNote": "摘要有更新",
       "category": "财经新闻",
       "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "xhs-6a33e1a50000000008033cbe",
-      "platform": "小红书",
-      "title": "吉比特（603444）投资分析",
-      "summary": "宁静*.*港湾 · 👍1 收藏2",
-      "url": "https://www.xiaohongshu.com/explore/6a33e1a50000000008033cbe?xsec_token=ABTaA22ePWmONcp23EICHlHf_unUipF4RA621gEc_UlTg=",
-      "sentiment": "neutral",
-      "time": "2026-06-18 20:16",
-      "tags": [
-        "小红书",
-        "吉比特",
-        "👍1"
-      ],
-      "category": "小红书",
-      "topic": "股票财务",
       "section": "舆情",
       "pushable": true
     },
@@ -13581,20 +14074,18 @@ window.MONITOR_DATA = {
       "id": "xhs-6a3124780000000021019297",
       "platform": "小红书",
       "title": "UE游戏特效｜外派吉比特・深圳 💥",
-      "summary": "紫薯脆可颂🥐 · 👍1 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6a3124780000000021019297?xsec_token=ABQRiPaeLYw0guW3xU6SMXbD4OA0gyqKdDKOOj96Ilc-A=",
+      "summary": "紫薯脆可颂🥐 · 👍2 收藏1",
+      "url": "https://www.xiaohongshu.com/explore/6a3124780000000021019297?xsec_token=ABQRiPaeLYw0guW3xU6SMXbJwLvlTCUTsAmPKYNdhp6y4=",
       "sentiment": "neutral",
       "time": "2026-06-16 18:24",
       "tags": [
         "小红书",
         "吉比特",
-        "👍1"
+        "👍2"
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6a3123de000000002003b805",
@@ -13747,23 +14238,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "news-202606113768325282",
-      "platform": "证券时报网",
-      "title": "今日385只个股突破五日均线",
-      "summary": "到目前为止，今日有385只A股价格突破了五日均线，其中乖离率较大的个股有华特气体、川金诺、爱迪特等，乖离率分别为15.74%、14.95%、14.49%；吉比特、凯瑞德、新产业等个股乖离率较小，刚刚站上五日均线。",
-      "url": "http://finance.eastmoney.com/a/202606113768325282.html",
-      "sentiment": "positive",
-      "time": "2026-06-11 16:52",
-      "tags": [
-        "吉比特",
-        "证券时报网"
-      ],
-      "category": "财经新闻",
-      "topic": "股票财务",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "news-202606113768332746",
       "platform": "证券时报网",
       "title": "传媒行业今日净流出资金31.70亿元，昆仑万维等9股净流出资金超亿元",
@@ -13777,6 +14251,23 @@ window.MONITOR_DATA = {
       ],
       "category": "财经新闻",
       "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "news-202606113768325282",
+      "platform": "证券时报网",
+      "title": "今日385只个股突破五日均线",
+      "summary": "到目前为止，今日有385只A股价格突破了五日均线，其中乖离率较大的个股有华特气体、川金诺、爱迪特等，乖离率分别为15.74%、14.95%、14.49%；吉比特、凯瑞德、新产业等个股乖离率较小，刚刚站上五日均线。",
+      "url": "http://finance.eastmoney.com/a/202606113768325282.html",
+      "sentiment": "positive",
+      "time": "2026-06-11 16:52",
+      "tags": [
+        "吉比特",
+        "证券时报网"
+      ],
+      "category": "财经新闻",
+      "topic": "股票财务",
       "section": "舆情",
       "pushable": true
     },
@@ -14228,7 +14719,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特，游戏人的梦中情司",
       "summary": "GameQuest · 👍70 收藏25",
-      "url": "https://www.xiaohongshu.com/explore/6a1ecdde000000003601ddae?xsec_token=ABqmWIODjVrA1iRbJ2NvLgYpTtIS3UXSVCk1s0bg6_9oc=",
+      "url": "https://www.xiaohongshu.com/explore/6a1ecdde000000003601ddae?xsec_token=ABqmWIODjVrA1iRbJ2NvLgYvKx5SWm-W7GVaOfqAbZoH0=",
       "sentiment": "neutral",
       "time": "2026-06-02 20:34",
       "tags": [
@@ -14238,9 +14729,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
+      "topic": "企业文化"
     },
     {
       "id": "xhs-6a1b959500000000070119fe",
@@ -14265,7 +14754,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "雷霆游戏 | 温泉物语♨️",
       "summary": "一方通行* · 👍9 收藏2",
-      "url": "https://www.xiaohongshu.com/explore/6a1a74ed00000000350319d4?xsec_token=AB4uevUR_oEPyE1TwSKOn4uGEDVJJwbGhpxN1iz1jdDEA=",
+      "url": "https://www.xiaohongshu.com/explore/6a1a74ed00000000350319d4?xsec_token=AB4uevUR_oEPyE1TwSKOn4uPWzxz3cVQ5sgw-PEHU5BXU=",
       "sentiment": "neutral",
       "time": "2026-05-30 13:26",
       "tags": [
@@ -14275,9 +14764,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "maimai-86fce80da11a9f45",
@@ -14571,23 +15058,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202605131822274496",
-      "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2025年年度权益分派实施公告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2025年年度权益分派实施公告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202605131822274496.html",
-      "sentiment": "neutral",
-      "time": "2026-05-14 00:00",
-      "tags": [
-        "公告",
-        "分配方案实施"
-      ],
-      "category": "公司公告",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "ann-AN202605131822274497",
       "platform": "公司公告",
       "title": "吉比特:福建天衡联合律师事务所关于厦门吉比特网络技术股份有限公司差异化权益分派事项的法律意见书",
@@ -14598,6 +15068,23 @@ window.MONITOR_DATA = {
       "tags": [
         "公告",
         "法律意见书"
+      ],
+      "category": "公司公告",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "ann-AN202605131822274496",
+      "platform": "公司公告",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2025年年度权益分派实施公告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2025年年度权益分派实施公告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202605131822274496.html",
+      "sentiment": "neutral",
+      "time": "2026-05-14 00:00",
+      "tags": [
+        "公告",
+        "分配方案实施"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -14718,7 +15205,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "每日一家公司入职建议——吉比特",
       "summary": "小丁职场日记 · 👍25 收藏14",
-      "url": "https://www.xiaohongshu.com/explore/69fee4680000000035030ef0?xsec_token=ABKwdaSm14GVcIRcQPo7GBOC-wj3BQmKYRnSaAnn2NLMo=",
+      "url": "https://www.xiaohongshu.com/explore/69fee4680000000035030ef0?xsec_token=ABKwdaSm14GVcIRcQPo7GBODT0ekKPORoQe-AKKGeFRns=",
       "sentiment": "neutral",
       "time": "2026-05-09 15:38",
       "tags": [
@@ -14727,9 +15214,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 绩效",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "ann-AN202605071822026704",
@@ -14786,23 +15271,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-8ee86b40e470c057",
-      "platform": "脉脉",
-      "title": "东方明珠涨停，华策影视、中国科传涨超4% ，...三七互娱、吉比特、捷成…",
-      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "positive",
-      "time": "2026-04-27 11:05",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-4a29a335d0864306",
       "platform": "脉脉",
       "title": "东方明珠涨停，华策影视、中国科传涨超4% ，...三七互娱、吉比特、捷成…",
@@ -14813,6 +15281,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-8ee86b40e470c057",
+      "platform": "脉脉",
+      "title": "东方明珠涨停，华策影视、中国科传涨超4% ，...三七互娱、吉比特、捷成…",
+      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "positive",
+      "time": "2026-04-27 11:05",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -14839,23 +15324,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-924ede667aada0af",
-      "platform": "脉脉",
-      "title": "517770）跟踪的SHS游戏传媒指数样本股中，吉比特...",
-      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-04-24 12:23",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-895d18138f7a33aa",
       "platform": "脉脉",
       "title": "517770）跟踪的SHS游戏传媒指数样本股中，吉比特...",
@@ -14866,6 +15334,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-924ede667aada0af",
+      "platform": "脉脉",
+      "title": "517770）跟踪的SHS游戏传媒指数样本股中，吉比特...",
+      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-04-24 12:23",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -14908,16 +15393,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202604231821493820",
+      "id": "ann-AN202604231821493824",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年第一季度报告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年第一季度报告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202604231821493820.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司第六届董事会第十二次会议决议公告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司第六届董事会第十二次会议决议公告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202604231821493824.html",
       "sentiment": "neutral",
       "time": "2026-04-24 00:00",
       "tags": [
         "公告",
-        "一季度报告全文"
+        "董事会决议公告"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -14942,16 +15427,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202604231821493824",
+      "id": "ann-AN202604231821493820",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司第六届董事会第十二次会议决议公告",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司第六届董事会第十二次会议决议公告",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202604231821493824.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2026年第一季度报告",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2026年第一季度报告",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202604231821493820.html",
       "sentiment": "neutral",
       "time": "2026-04-24 00:00",
       "tags": [
         "公告",
-        "董事会决议公告"
+        "一季度报告全文"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -15183,6 +15668,23 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "ann-AN202604161821265325",
+      "platform": "公司公告",
+      "title": "吉比特:北京市海问(深圳)律师事务所关于厦门吉比特网络技术股份有限公司2025年年度股东会会议的法律意见书",
+      "summary": "吉比特:北京市海问(深圳)律师事务所关于厦门吉比特网络技术股份有限公司2025年年度股东会会议的法律意见书",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202604161821265325.html",
+      "sentiment": "neutral",
+      "time": "2026-04-17 00:00",
+      "tags": [
+        "公告",
+        "法律意见书"
+      ],
+      "category": "公司公告",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "ann-AN202604161821265324",
       "platform": "公司公告",
       "title": "吉比特:厦门吉比特网络技术股份有限公司2025年年度股东会会议决议公告",
@@ -15194,23 +15696,6 @@ window.MONITOR_DATA = {
         "公告",
         "分配方案决议公告",
         "股东大会决议公告"
-      ],
-      "category": "公司公告",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "ann-AN202604161821265325",
-      "platform": "公司公告",
-      "title": "吉比特:北京市海问(深圳)律师事务所关于厦门吉比特网络技术股份有限公司2025年年度股东会会议的法律意见书",
-      "summary": "吉比特:北京市海问(深圳)律师事务所关于厦门吉比特网络技术股份有限公司2025年年度股东会会议的法律意见书",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202604161821265325.html",
-      "sentiment": "neutral",
-      "time": "2026-04-17 00:00",
-      "tags": [
-        "公告",
-        "法律意见书"
       ],
       "category": "公司公告",
       "topic": "公司综合",
@@ -15437,25 +15922,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "xhs-69cccdfc0000000022001bc4",
-      "platform": "小红书",
-      "title": "「无界计划」校招计划持续纳新，邀你共创！",
-      "summary": "吉比特招聘 · 👍79 收藏57",
-      "url": "https://www.xiaohongshu.com/explore/69cccdfc0000000022001bc4?xsec_token=ABxcIKcWmxpQDFhr5JfMnbBhhThRiYBAtKF7rw0acO3vA=",
-      "sentiment": "neutral",
-      "time": "2026-04-02 11:00",
-      "tags": [
-        "小红书",
-        "吉比特",
-        "👍79"
-      ],
-      "category": "小红书",
-      "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "xhs-69cce4a1000000001a02b6ca",
       "platform": "小红书",
       "title": "「无界计划」投递通道持续开放！职等你来！",
@@ -15480,6 +15946,25 @@ window.MONITOR_DATA = {
       "category": "小红书",
       "_srcKw": "吉比特",
       "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "xhs-69cccdfc0000000022001bc4",
+      "platform": "小红书",
+      "title": "「无界计划」校招计划持续纳新，邀你共创！",
+      "summary": "吉比特招聘 · 👍79 收藏57",
+      "url": "https://www.xiaohongshu.com/explore/69cccdfc0000000022001bc4?xsec_token=ABxcIKcWmxpQDFhr5JfMnbBhhThRiYBAtKF7rw0acO3vA=",
+      "sentiment": "neutral",
+      "time": "2026-04-02 11:00",
+      "tags": [
+        "小红书",
+        "吉比特",
+        "👍79"
+      ],
+      "category": "小红书",
+      "_srcKw": "吉比特",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -15543,7 +16028,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "游戏公司分享：“雷霆游戏”",
       "summary": "Go for it. · 👍6 收藏1",
-      "url": "https://www.xiaohongshu.com/explore/69ca02050000000023016597?xsec_token=ABfAqpXOAA8A5xRZHaY5qOCMTlxkqHvvUzVm7CtQ9rsgk=",
+      "url": "https://www.xiaohongshu.com/explore/69ca02050000000023016597?xsec_token=ABfAqpXOAA8A5xRZHaY5qOCPWdHeq5oWo7oXxIDdX4hww=",
       "sentiment": "neutral",
       "time": "2026-03-30 12:54",
       "tags": [
@@ -15553,9 +16038,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "maimai-0e0594e17000c81a",
@@ -15635,7 +16118,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "原来雷霆游戏是一家企业…",
       "summary": "你什么身份？ · 👍765 收藏34",
-      "url": "https://www.xiaohongshu.com/explore/69c7ad16000000001b000def?xsec_token=ABjbrOxPGkotbRerj6m4RX0fFPVg5rGqi_bVDdLVOhduE=",
+      "url": "https://www.xiaohongshu.com/explore/69c7ad16000000001b000def?xsec_token=ABjbrOxPGkotbRerj6m4RX0epqYIvyqAVUo4bqpVDYHhw=",
       "sentiment": "neutral",
       "time": "2026-03-28 18:27",
       "tags": [
@@ -15645,24 +16128,22 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
-      "id": "ann-AN202603261820769308",
+      "id": "ann-AN202603261820769316",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司董事薪酬管理制度(2026年3月)",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司董事薪酬管理制度(2026年3月)",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202603261820769308.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司2025年度独立董事述职报告-梁燕华",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司2025年度独立董事述职报告-梁燕华",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202603261820769316.html",
       "sentiment": "neutral",
       "time": "2026-03-27 00:00",
       "tags": [
         "公告",
-        "管理办法/制度"
+        "独立董事述职报告"
       ],
       "category": "公司公告",
-      "topic": "经营管理",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -15684,19 +16165,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "ann-AN202603261820769316",
+      "id": "ann-AN202603261820769308",
       "platform": "公司公告",
-      "title": "吉比特:厦门吉比特网络技术股份有限公司2025年度独立董事述职报告-梁燕华",
-      "summary": "吉比特:厦门吉比特网络技术股份有限公司2025年度独立董事述职报告-梁燕华",
-      "url": "https://data.eastmoney.com/notices/detail/603444/AN202603261820769316.html",
+      "title": "吉比特:厦门吉比特网络技术股份有限公司董事薪酬管理制度(2026年3月)",
+      "summary": "吉比特:厦门吉比特网络技术股份有限公司董事薪酬管理制度(2026年3月)",
+      "url": "https://data.eastmoney.com/notices/detail/603444/AN202603261820769308.html",
       "sentiment": "neutral",
       "time": "2026-03-27 00:00",
       "tags": [
         "公告",
-        "独立董事述职报告"
+        "管理办法/制度"
       ],
       "category": "公司公告",
-      "topic": "公司综合",
+      "topic": "经营管理",
       "section": "舆情",
       "pushable": true
     },
@@ -15930,7 +16411,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特雷霆游戏26春招&暑期实习招聘启动！",
       "summary": "吉比特招聘 · 👍138 收藏82",
-      "url": "https://www.xiaohongshu.com/explore/69be2cf10000000022000608?xsec_token=ABjskKgdfhitQvOyaFi6E8AAEgORG6XQlHIHr3OLRrb78=",
+      "url": "https://www.xiaohongshu.com/explore/69be2cf10000000022000608?xsec_token=ABjskKgdfhitQvOyaFi6E8ANzsLsrk6gnJQ68RuJMn1pY=",
       "sentiment": "neutral",
       "time": "2026-03-23 17:30",
       "tags": [
@@ -15940,9 +16421,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "maimai-fd2b5c9121284296",
@@ -16035,6 +16514,25 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "xhs-69b8fef2000000001a030543",
+      "platform": "小红书",
+      "title": "深圳吉比特二面 📍面试公司：深圳吉比特 🕐面试时间：2026.3.12 💻面试岗位：前端开发实",
+      "summary": "Action · 👍13 收藏12",
+      "url": "https://www.xiaohongshu.com/explore/69b8fef2000000001a030543?xsec_token=ABCgINy60uGphMIPg8WOvmQjD1R6NLOLZ_lBfcZpdN5fQ=",
+      "sentiment": "neutral",
+      "time": "2026-03-17 15:12",
+      "tags": [
+        "小红书",
+        "吉比特",
+        "👍13"
+      ],
+      "category": "小红书",
+      "_srcKw": "吉比特",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "xhs-69b8fee0000000002102ea72",
       "platform": "小红书",
       "title": "面经 面试 面试技巧",
@@ -16049,25 +16547,6 @@ window.MONITOR_DATA = {
         "面经",
         "面试",
         "面试技巧"
-      ],
-      "category": "小红书",
-      "_srcKw": "吉比特",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "xhs-69b8fef2000000001a030543",
-      "platform": "小红书",
-      "title": "深圳吉比特二面 📍面试公司：深圳吉比特 🕐面试时间：2026.3.12 💻面试岗位：前端开发实",
-      "summary": "Action · 👍13 收藏12",
-      "url": "https://www.xiaohongshu.com/explore/69b8fef2000000001a030543?xsec_token=ABCgINy60uGphMIPg8WOvmQjD1R6NLOLZ_lBfcZpdN5fQ=",
-      "sentiment": "neutral",
-      "time": "2026-03-17 15:12",
-      "tags": [
-        "小红书",
-        "吉比特",
-        "👍13"
       ],
       "category": "小红书",
       "_srcKw": "吉比特",
@@ -16281,23 +16760,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-776ea9a05e145792",
-      "platform": "脉脉",
-      "title": "厦门一家叫吉比特的游戏公司，开年会直接把整个行业给干沉默了...他们公司…",
-      "summary": "于见专栏·潮起网&于见专栏＆深度美业主编 · 157 赞 81 分享 66 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-15 17:52",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-87718a156a351075",
       "platform": "脉脉",
       "title": "厦门一家叫吉比特的游戏公司，开年会直接把整个行业给干沉默了...他们公司…",
@@ -16308,6 +16770,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-776ea9a05e145792",
+      "platform": "脉脉",
+      "title": "厦门一家叫吉比特的游戏公司，开年会直接把整个行业给干沉默了...他们公司…",
+      "summary": "于见专栏·潮起网&于见专栏＆深度美业主编 · 157 赞 81 分享 66 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-15 17:52",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -16393,7 +16872,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "我将不会再在奥比岛充一分钱！#雷霆游戏#奥比岛#年会#年终奖",
       "summary": "小鹿娱乐酱 · 👍228 收藏27 · 视频",
-      "url": "https://www.xiaohongshu.com/explore/69886ebf000000000903b4aa?xsec_token=ABlJY5Oa88NWapFBh_RV7JqZyYtKWprDsztn7dCWcZBr8=",
+      "url": "https://www.xiaohongshu.com/explore/69886ebf000000000903b4aa?xsec_token=ABlJY5Oa88NWapFBh_RV7JqX78C6t_sBEYxRFc33b4DDE=",
       "sentiment": "neutral",
       "time": "2026-02-08 19:08",
       "tags": [
@@ -16402,9 +16881,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏 绩效",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
+      "topic": "企业文化"
     },
     {
       "id": "xhs-6986b6ab000000000a0337ee",
@@ -16422,23 +16899,6 @@ window.MONITOR_DATA = {
       "category": "小红书",
       "_srcKw": "雷霆游戏",
       "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-ce3b4f84de7e47ad",
-      "platform": "脉脉",
-      "title": "游戏公司吉比特年会给所有员工发顶配版iPhone...17 Pro Ma…",
-      "summary": "AI招聘外包出海唐格·AA投资（vc机构）投后顾问&IR负责人",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-06 22:16",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -16461,19 +16921,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-b752a08e0938e954",
+      "id": "maimai-ce3b4f84de7e47ad",
       "platform": "脉脉",
-      "title": "家公司预告归母净利润超10亿元，分别是世纪华通、吉比特...",
-      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
+      "title": "游戏公司吉比特年会给所有员工发顶配版iPhone...17 Pro Ma…",
+      "summary": "AI招聘外包出海唐格·AA投资（vc机构）投后顾问&IR负责人",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "positive",
-      "time": "2026-02-06 15:15",
+      "sentiment": "neutral",
+      "time": "2026-02-06 22:16",
       "tags": [
         "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "经营管理",
+      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -16488,6 +16948,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-b752a08e0938e954",
+      "platform": "脉脉",
+      "title": "家公司预告归母净利润超10亿元，分别是世纪华通、吉比特...",
+      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "positive",
+      "time": "2026-02-06 15:15",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -16614,7 +17091,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "厦门吉比特大气，人手一台iPhone 17 做游戏超赚钱，这才叫年会啊， 又是别人家的公司。 我们好",
       "summary": "溜溜的了吧！ · 👍7 收藏1",
-      "url": "https://www.xiaohongshu.com/explore/69843153000000001a025128?xsec_token=AB4kvyR7S828iRAW9Lxf8HQYryzLr8oq5aaurANeFj6rk=",
+      "url": "https://www.xiaohongshu.com/explore/69843153000000001a025128?xsec_token=AB4kvyR7S828iRAW9Lxf8HQaFIl2hg004Mo8K1ulL5Z6k=",
       "sentiment": "neutral",
       "time": "2026-02-05 13:57",
       "tags": [
@@ -16623,7 +17100,24 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 绩效",
-      "topic": "企业文化",
+      "topic": "企业文化"
+    },
+    {
+      "id": "maimai-e2673fec88a97788",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏年会，给《杖剑传说》制作人发了一套价值...",
+      "summary": "Lynn·筑英达资深猎头顾问",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-05 12:48",
+      "tags": [
+        "脉脉",
+        "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
     },
@@ -16642,25 +17136,6 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-e2673fec88a97788",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏年会，给《杖剑传说》制作人发了一套价值...",
-      "summary": "Lynn·筑英达资深猎头顾问",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-05 12:48",
-      "tags": [
-        "脉脉",
-        "实名",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
     },
@@ -16701,24 +17176,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-bf4a2c478161f110",
-      "platform": "脉脉",
-      "title": "2月3日，吉比特&雷霆游戏年会上，公司大手笔分奖金...所有已转正并在职…",
-      "summary": "吕建新·北京德尔菲信息咨询服务中心（个人独资）人力内容创作者",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-05 09:20",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-dc43291677b7761c",
       "platform": "脉脉",
       "title": "2月3日，吉比特&雷霆游戏年会上，公司大手笔分奖金...所有已转正并在职…",
@@ -16729,6 +17186,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-bf4a2c478161f110",
+      "platform": "脉脉",
+      "title": "2月3日，吉比特&雷霆游戏年会上，公司大手笔分奖金...所有已转正并在职…",
+      "summary": "吕建新·北京德尔菲信息咨询服务中心（个人独资）人力内容创作者",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-05 09:20",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -16909,23 +17384,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-db6be5344749507f",
-      "platform": "脉脉",
-      "title": "执行主美，3D美术负责人，2D概念负责人，动作专家，UE5引擎专家等大量…",
-      "summary": "古凯·厦门吉比特网络技术股份有限公司HR Supervisor · 13 赞 2 分享 3 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "positive",
-      "time": "2026-02-04 16:15",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-d821c1bf16185600",
       "platform": "脉脉",
       "title": "执行主美，3D美术负责人，2D概念负责人，动作专家，UE5引擎专家等大量…",
@@ -16944,13 +17402,13 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-8ce598f23cd75025",
+      "id": "maimai-db6be5344749507f",
       "platform": "脉脉",
-      "title": "真的不来和我们做同事吗",
-      "summary": "曾臻·吉比特游戏HR · 5 赞 3 分享 2 评论",
+      "title": "执行主美，3D美术负责人，2D概念负责人，动作专家，UE5引擎专家等大量…",
+      "summary": "古凯·厦门吉比特网络技术股份有限公司HR Supervisor · 13 赞 2 分享 3 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-04 15:55",
+      "sentiment": "positive",
+      "time": "2026-02-04 16:15",
       "tags": [
         "脉脉",
         "吉比特"
@@ -16971,6 +17429,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-8ce598f23cd75025",
+      "platform": "脉脉",
+      "title": "真的不来和我们做同事吗",
+      "summary": "曾臻·吉比特游戏HR · 5 赞 3 分享 2 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-04 15:55",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -17002,24 +17477,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-f919336c1cec7be8",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏HC多多，职等你来!...join.g-bits.com…",
-      "summary": "Violet 小秋·吉比特游戏HR · 1 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-04 15:48",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-63835131e2be3e3e",
       "platform": "脉脉",
       "title": "吉比特&雷霆游戏HC多多，职等你来!...join.g-bits.com…",
@@ -17039,16 +17496,17 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-7fe0467a82e7ffe7",
+      "id": "maimai-f919336c1cec7be8",
       "platform": "脉脉",
-      "title": "没错！！！有感兴趣的岗位欢迎投递～欢迎加入",
-      "summary": "李诗瑶·吉比特游戏招聘专员 · 4 赞",
+      "title": "吉比特&雷霆游戏HC多多，职等你来!...join.g-bits.com…",
+      "summary": "Violet 小秋·吉比特游戏HR · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2026-02-04 15:46",
+      "time": "2026-02-04 15:48",
       "tags": [
         "脉脉",
-        "吉比特"
+        "吉比特",
+        "雷霆游戏"
       ],
       "category": "脉脉",
       "topic": "招聘求职",
@@ -17074,20 +17532,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-d77f5ad8f34ec375",
+      "id": "maimai-7fe0467a82e7ffe7",
       "platform": "脉脉",
-      "title": "快和我一起做同事，join.g-bits.com",
-      "summary": "季新波·吉比特游戏HR · 5 赞 4 分享 6 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "title": "没错！！！有感兴趣的岗位欢迎投递～欢迎加入",
+      "summary": "李诗瑶·吉比特游戏招聘专员 · 4 赞",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2026-02-04 15:43",
+      "time": "2026-02-04 15:46",
       "tags": [
         "脉脉",
-        "吉比特",
-        "雷霆游戏"
+        "吉比特"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -17110,20 +17567,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-c767cfd470bd1ed2",
+      "id": "maimai-d77f5ad8f34ec375",
       "platform": "脉脉",
-      "title": "吉比特&雷霆游戏2月招聘岗位，欢迎大家咨询和投递...",
-      "summary": "吉比特游戏·企业号人力资源(HR)/人事 · 2 赞 1 分享 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "title": "快和我一起做同事，join.g-bits.com",
+      "summary": "季新波·吉比特游戏HR · 5 赞 4 分享 6 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2026-02-04 15:40",
+      "time": "2026-02-04 15:43",
       "tags": [
         "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -17138,6 +17595,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-c767cfd470bd1ed2",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏2月招聘岗位，欢迎大家咨询和投递...",
+      "summary": "吉比特游戏·企业号人力资源(HR)/人事 · 2 赞 1 分享 1 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-04 15:40",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -17201,25 +17676,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-e881d8a974cd3bb7",
-      "platform": "脉脉",
-      "title": "2026年开年，有的厂在偷偷优化，吉比特直接全员顶配手机加千万房产...…",
-      "summary": "💬职言 职言匿名",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-04 11:56",
-      "tags": [
-        "脉脉",
-        "职言",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-c6aec04c345057e6",
       "platform": "脉脉",
       "title": "游戏圈卷疯了？ 吉比特年会又刷屏了。...普通员工也有顶配手机保底，这种…",
@@ -17235,6 +17691,25 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-e881d8a974cd3bb7",
+      "platform": "脉脉",
+      "title": "2026年开年，有的厂在偷偷优化，吉比特直接全员顶配手机加千万房产...…",
+      "summary": "💬职言 职言匿名",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-04 11:56",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -17277,24 +17752,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-0b750e8dfa8975f6",
-      "platform": "脉脉",
-      "title": "吉比特的高福利激励，也体现出游戏行业正在向精品化...",
-      "summary": "💬职言 职言匿名",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-04 11:47",
-      "tags": [
-        "脉脉",
-        "职言",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-99d999cf22552f56",
       "platform": "脉脉",
       "title": "吉比特这波年会真的太暖心了，阳光普照+重点激励兼顾...游戏行业本身拼创…",
@@ -17309,6 +17766,24 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-0b750e8dfa8975f6",
+      "platform": "脉脉",
+      "title": "吉比特的高福利激励，也体现出游戏行业正在向精品化...",
+      "summary": "💬职言 职言匿名",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-04 11:47",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -17350,25 +17825,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-84382e0128049a73",
-      "platform": "脉脉",
-      "title": "游戏公司高调发大财，年终奖直接送房。...都在转发招聘而不是吐槽 离职老…",
-      "summary": "💬职言 职言匿名 · 9 赞",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-04 11:12",
-      "tags": [
-        "脉脉",
-        "职言",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-f32b5d9c4b012a70",
       "platform": "脉脉",
       "title": "吉比特这个年会真的高调！...都在转发招聘而不是吐槽 离职老员工：作为曾…",
@@ -17384,6 +17840,25 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-84382e0128049a73",
+      "platform": "脉脉",
+      "title": "游戏公司高调发大财，年终奖直接送房。...都在转发招聘而不是吐槽 离职老…",
+      "summary": "💬职言 职言匿名 · 9 赞",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-04 11:12",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -17424,24 +17899,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-5050911b281beadc",
-      "platform": "脉脉",
-      "title": "吉比特知道游戏行业人才是核心，用千万房产这种重磅福利...",
-      "summary": "💬职言 职言匿名 · 1 赞",
-      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-04 10:50",
-      "tags": [
-        "脉脉",
-        "职言",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-d4d19223fa156588",
       "platform": "脉脉",
       "title": "吉比特这波大方是真有底气！...游戏公司本来利润就高，今年肯定赚得盆满钵…",
@@ -17456,6 +17913,24 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-5050911b281beadc",
+      "platform": "脉脉",
+      "title": "吉比特知道游戏行业人才是核心，用千万房产这种重磅福利...",
+      "summary": "💬职言 职言匿名 · 1 赞",
+      "url": "https://maimai.cn/web/search_center?type=gossip&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-04 10:50",
+      "tags": [
+        "脉脉",
+        "职言",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -17478,25 +17953,7 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-44d3afb9c3162b42",
-      "platform": "脉脉",
-      "title": "2月3日消息，据多方消息，吉比特&雷霆游戏又发房子了...与此同时，今年…",
-      "summary": "慢放·北京品牌故事科技有限公司品牌主理人",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "positive",
-      "time": "2026-02-04 10:26",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-53542fd03aaab379",
+      "id": "maimai-3d825908abe59e8b",
       "platform": "脉脉",
       "title": "据游戏那点事Gamez报道，吉比特及其旗下雷霆游戏针对...",
       "summary": "互联网那些事·南京那些事文化传媒有限公司品牌主理人",
@@ -17505,6 +17962,7 @@ window.MONITOR_DATA = {
       "time": "2026-02-04 10:26",
       "tags": [
         "脉脉",
+        "实名",
         "吉比特",
         "雷霆游戏"
       ],
@@ -17533,7 +17991,7 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-3d825908abe59e8b",
+      "id": "maimai-53542fd03aaab379",
       "platform": "脉脉",
       "title": "据游戏那点事Gamez报道，吉比特及其旗下雷霆游戏针对...",
       "summary": "互联网那些事·南京那些事文化传媒有限公司品牌主理人",
@@ -17542,7 +18000,6 @@ window.MONITOR_DATA = {
       "time": "2026-02-04 10:26",
       "tags": [
         "脉脉",
-        "实名",
         "吉比特",
         "雷霆游戏"
       ],
@@ -17552,13 +18009,13 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-42936f87a1b2a253",
+      "id": "maimai-44d3afb9c3162b42",
       "platform": "脉脉",
-      "title": "在昨日吉比特&雷霆游戏举办的年会上，公司向...所有已转正并年会当天在职…",
-      "summary": "大佬说·南京小马哥文化传媒有限公司运营经理",
+      "title": "2月3日消息，据多方消息，吉比特&雷霆游戏又发房子了...与此同时，今年…",
+      "summary": "慢放·北京品牌故事科技有限公司品牌主理人",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2026-02-04 10:01",
+      "sentiment": "positive",
+      "time": "2026-02-04 10:26",
       "tags": [
         "脉脉",
         "吉比特",
@@ -17580,6 +18037,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-42936f87a1b2a253",
+      "platform": "脉脉",
+      "title": "在昨日吉比特&雷霆游戏举办的年会上，公司向...所有已转正并年会当天在职…",
+      "summary": "大佬说·南京小马哥文化传媒有限公司运营经理",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2026-02-04 10:01",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -17629,7 +18104,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特 🐮",
       "summary": "大强子 · 👍7 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/69821c36000000000d009397?xsec_token=ABkYFjgw-BUv9zRldw1ZfiGPbVyqBh5vZVydj5lCIBSNA=",
+      "url": "https://www.xiaohongshu.com/explore/69821c36000000000d009397?xsec_token=ABkYFjgw-BUv9zRldw1ZfiGLthk1OqrpKKwCq1FGorcOQ=",
       "sentiment": "neutral",
       "time": "2026-02-04 00:03",
       "tags": [
@@ -17637,8 +18112,24 @@ window.MONITOR_DATA = {
         "👍7"
       ],
       "category": "小红书",
-      "_srcKw": "吉比特 离职",
-      "topic": "公司综合",
+      "_srcKw": "吉比特 绩效",
+      "topic": "公司综合"
+    },
+    {
+      "id": "nowcoder-MTkyOTRfMTIxOTg0MTIx",
+      "platform": "牛客",
+      "title": "整个游戏圈，都被吉比特-雷霆游戏的年会给刷爆了!",
+      "summary": "昨天, 整个游戏圈，都被吉比特-雷霆游戏的年会给刷爆了! 公司的正式员工, 每人一部iPhone17 Pro Max ,其中爆款产品《杖剑传说》的项目组，所有研发 ...",
+      "url": "https://www.sohu.com/a/983819294_121984121",
+      "sentiment": "positive",
+      "time": "2026-02-04 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "企业文化",
       "section": "舆情",
       "pushable": true
     },
@@ -17656,24 +18147,6 @@ window.MONITOR_DATA = {
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-MTkyOTRfMTIxOTg0MTIx",
-      "platform": "牛客",
-      "title": "整个游戏圈，都被吉比特-雷霆游戏的年会给刷爆了!",
-      "summary": "昨天, 整个游戏圈，都被吉比特-雷霆游戏的年会给刷爆了! 公司的正式员工, 每人一部iPhone17 Pro Max ,其中爆款产品《杖剑传说》的项目组，所有研发 ...",
-      "url": "https://www.sohu.com/a/983819294_121984121",
-      "sentiment": "positive",
-      "time": "2026-02-04 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
       "topic": "企业文化",
       "section": "舆情",
       "pushable": true
@@ -17720,7 +18193,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特&雷霆游戏这年会夯爆了",
       "summary": "大厂那些事儿 · 👍17 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/69820554000000000e03fb9b?xsec_token=ABkYFjgw-BUv9zRldw1ZfiGNF__MJv4A40EMo4xIu1GgY=",
+      "url": "https://www.xiaohongshu.com/explore/69820554000000000e03fb9b?xsec_token=ABkYFjgw-BUv9zRldw1ZfiGLJq2KbY2qnvyRA_ldGtBn8=",
       "sentiment": "neutral",
       "time": "2026-02-03 22:25",
       "tags": [
@@ -17730,9 +18203,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "maimai-01e2427663561dba",
@@ -17798,7 +18269,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特年会中大奖",
       "summary": "边缘 · 👍36 收藏0",
-      "url": "https://www.xiaohongshu.com/explore/6981f1ae000000002200829e?xsec_token=ABjy_itKxINbNjPM68cgahqEnb4cooOPqanDT18sS-8XE=",
+      "url": "https://www.xiaohongshu.com/explore/6981f1ae000000002200829e?xsec_token=ABjy_itKxINbNjPM68cgahqExW0nbE3F6yEpudILI1Z20=",
       "sentiment": "neutral",
       "time": "2026-02-03 21:01",
       "tags": [
@@ -17807,9 +18278,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 绩效",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "maimai-a8e9250fbe36b690",
@@ -17964,8 +18433,8 @@ window.MONITOR_DATA = {
       "id": "xhs-69804ceb000000002200bc89",
       "platform": "小红书",
       "title": "丙午火马启新局✨吉比特2月热招岗位来啦！",
-      "summary": "吉比特招聘 · 👍404 收藏234",
-      "url": "https://www.xiaohongshu.com/explore/69804ceb000000002200bc89?xsec_token=ABN5kpPDIYX_cjurbLqeMreVx6501a_ZzanL6gPw-kXTA=",
+      "summary": "吉比特招聘 · 👍404 收藏233",
+      "url": "https://www.xiaohongshu.com/explore/69804ceb000000002200bc89?xsec_token=ABN5kpPDIYX_cjurbLqeMrebiQF91m7bY2ZzoNQKlsnJg=",
       "sentiment": "neutral",
       "time": "2026-02-03 11:00",
       "tags": [
@@ -17975,9 +18444,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "zhihu-2002097943726035223",
@@ -18000,11 +18467,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-V25pS0lVNkNFZkE3UTJN",
+      "id": "zhihu-2001656186429261367",
       "platform": "知乎",
       "title": "吉比特18.6亿逆风回升丨2025业绩预告速览",
-      "summary": "回顾吉比特的2025年，公司业绩增长主要受新品稳定贡献推动。目前，吉比特旗下雷霆游戏拥有两款已获版号产品，分别为2025年8月获批的3D割草策略游戏《出动 ...",
-      "url": "https://www.google.com/goto?url=CAESbQHEIkXXmxgR3vrh1KDJmnRjH0zjuLgxjw4gUsaDYsYBJkQ9fPUgtiwOy_v1k02n5xXpbgeZAPGba8ASKG3cpBY1c4MQFZSkfClq4q3XweT0h9N3uUGns6fas8q-kt_eP4ToWniKIU6CEfA7Q2M",
+      "summary": "回顾吉比特的2025年，公司业绩增长主要受新品稳定贡献推动。目前，吉比特旗下雷霆游戏拥有两款已获版号产品，分别为2025年8月获批的3D割草策略游戏《出动吧！",
+      "url": "https://zhuanlan.zhihu.com/p/2001656186429261367",
       "sentiment": "positive",
       "time": "2026-02-02 00:00",
       "tags": [
@@ -18019,11 +18486,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-2001656186429261367",
+      "id": "zhihu-V25pS0lVNkNFZkE3UTJN",
       "platform": "知乎",
       "title": "吉比特18.6亿逆风回升丨2025业绩预告速览",
-      "summary": "回顾吉比特的2025年，公司业绩增长主要受新品稳定贡献推动。目前，吉比特旗下雷霆游戏拥有两款已获版号产品，分别为2025年8月获批的3D割草策略游戏《出动吧！",
-      "url": "https://zhuanlan.zhihu.com/p/2001656186429261367",
+      "summary": "回顾吉比特的2025年，公司业绩增长主要受新品稳定贡献推动。目前，吉比特旗下雷霆游戏拥有两款已获版号产品，分别为2025年8月获批的3D割草策略游戏《出动 ...",
+      "url": "https://www.google.com/goto?url=CAESbQHEIkXXmxgR3vrh1KDJmnRjH0zjuLgxjw4gUsaDYsYBJkQ9fPUgtiwOy_v1k02n5xXpbgeZAPGba8ASKG3cpBY1c4MQFZSkfClq4q3XweT0h9N3uUGns6fas8q-kt_eP4ToWniKIU6CEfA7Q2M",
       "sentiment": "positive",
       "time": "2026-02-02 00:00",
       "tags": [
@@ -18115,20 +18582,18 @@ window.MONITOR_DATA = {
       "id": "xhs-696b5741000000000b008a1b",
       "platform": "小红书",
       "title": "只有我们真正在玩雷霆游戏",
-      "summary": "薄荷桑 · 👍45 收藏2",
-      "url": "https://www.xiaohongshu.com/explore/696b5741000000000b008a1b?xsec_token=ABy5d9bG8ftLo6xrnV5VEuO9_cH4l193aMEP0pt24WVZU=",
+      "summary": "薄荷桑 · 👍46 收藏2",
+      "url": "https://www.xiaohongshu.com/explore/696b5741000000000b008a1b?xsec_token=ABy5d9bG8ftLo6xrnV5VEuO4GUU9GVug6dWDLvs-WxEic=",
       "sentiment": "neutral",
       "time": "2026-01-17 17:32",
       "tags": [
         "小红书",
         "雷霆游戏",
-        "👍45"
+        "👍46"
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6968fb860000000022033ac0",
@@ -18154,7 +18619,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "什么雷霆游戏⚡️",
       "summary": "寓言story · 👍757 收藏31",
-      "url": "https://www.xiaohongshu.com/explore/6961adbd000000002202f5a1?xsec_token=ABqXnr474zke7IyHJbxWmVGsdW8N4ZD7vQ11iR_ZR396o=",
+      "url": "https://www.xiaohongshu.com/explore/6961adbd000000002202f5a1?xsec_token=ABqXnr474zke7IyHJbxWmVGomun9BQv3QIICqwajzH5aw=",
       "sentiment": "neutral",
       "time": "2026-01-10 09:39",
       "tags": [
@@ -18164,45 +18629,23 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-695507ca000000001e017f2c",
       "platform": "小红书",
       "title": "从我的第一家游戏公司吉比特毕业啦！",
-      "summary": "透舞 · 👍947 收藏112",
-      "url": "https://www.xiaohongshu.com/explore/695507ca000000001e017f2c?xsec_token=ABSPBVx1llELYBUeBG2Kc2M9reBxufs3yvTPIKVO7aosg=",
+      "summary": "透舞 · 👍948 收藏112",
+      "url": "https://www.xiaohongshu.com/explore/695507ca000000001e017f2c?xsec_token=ABSPBVx1llELYBUeBG2Kc2MyXrVTJD6RePo30xeJ59XsY=",
       "sentiment": "negative",
       "time": "2025-12-31 19:23",
       "tags": [
         "小红书",
-        "👍947"
+        "👍948"
       ],
       "category": "小红书",
       "_srcKw": "吉比特 离职",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-ZjOWY2NWMmdHA9bmV3cw",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏助力游戏“为世界而生”，游戏全球化研发 ...",
-      "summary": "12月18日上午，吉比特&雷霆游戏承办的2025年中国游戏产业年会分论坛“为世界而生——游戏全球化研发论坛”在上海市徐汇区西岸国际会展中心顺利举办。",
-      "url": "https://www.cgigc.com.cn/details.html?id=08de4362-9b60-4769-8975-e63fa6c9f65c&tp=news",
-      "sentiment": "neutral",
-      "time": "2025-12-25 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "nowcoder-ZjOWY2NWMmdHA9bmV3cw",
@@ -18223,16 +18666,17 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-54395f788ae4f9ea",
+      "id": "maimai-ZjOWY2NWMmdHA9bmV3cw",
       "platform": "脉脉",
-      "title": "深圳的游戏公司：腾讯，尚游，冰川，忘尘，吉比特...",
-      "summary": "卡比皮卡丘·字节跳动运营经理 · 14 赞 3 分享 35 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "title": "吉比特&雷霆游戏助力游戏“为世界而生”，游戏全球化研发 ...",
+      "summary": "12月18日上午，吉比特&雷霆游戏承办的2025年中国游戏产业年会分论坛“为世界而生——游戏全球化研发论坛”在上海市徐汇区西岸国际会展中心顺利举办。",
+      "url": "https://www.cgigc.com.cn/details.html?id=08de4362-9b60-4769-8975-e63fa6c9f65c&tp=news",
       "sentiment": "neutral",
-      "time": "2025-12-21 00:46",
+      "time": "2025-12-25 00:00",
       "tags": [
         "脉脉",
-        "吉比特"
+        "吉比特",
+        "雷霆游戏"
       ],
       "category": "脉脉",
       "topic": "公司综合",
@@ -18258,19 +18702,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-21945c8de6efa656",
+      "id": "maimai-54395f788ae4f9ea",
       "platform": "脉脉",
-      "title": "团队氛围：同事多数来自腾网吉比特等大厂，能力性格都很...",
-      "summary": "Reyson枘森·艾维乐游（深圳）科技有限公司HRBP · 2 赞 2 评论",
+      "title": "深圳的游戏公司：腾讯，尚游，冰川，忘尘，吉比特...",
+      "summary": "卡比皮卡丘·字节跳动运营经理 · 14 赞 3 分享 35 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2025-12-20 22:50",
+      "time": "2025-12-21 00:46",
       "tags": [
         "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "企业文化",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -18285,6 +18729,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-21945c8de6efa656",
+      "platform": "脉脉",
+      "title": "团队氛围：同事多数来自腾网吉比特等大厂，能力性格都很...",
+      "summary": "Reyson枘森·艾维乐游（深圳）科技有限公司HRBP · 2 赞 2 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-12-20 22:50",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -18427,7 +18888,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特营销策划面经（秋招上岸版）",
       "summary": "苏木（游戏打工版） · 👍115 收藏108",
-      "url": "https://www.xiaohongshu.com/explore/692155fb000000001e0069f0?xsec_token=ABUt-8rqXYNCqE0rbKg7Mi7kL7Ta481eIkgsnhpfMpD9Y=",
+      "url": "https://www.xiaohongshu.com/explore/692155fb000000001e0069f0?xsec_token=ABUt-8rqXYNCqE0rbKg7Mi7lSZnT5y5y12ObR9ZtGkmwY=",
       "sentiment": "neutral",
       "time": "2025-11-22 14:19",
       "tags": [
@@ -18437,9 +18898,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
+      "topic": "招聘求职"
     },
     {
       "id": "maimai-d3ab6f2ce2344716",
@@ -18577,7 +19036,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "雷霆游戏IOS的开罗你出快点啊！",
       "summary": "一吨奶茶🥤 · 👍118 收藏29",
-      "url": "https://www.xiaohongshu.com/explore/68ee71dc0000000005038acf?xsec_token=ABQqtzm-qEzKeia6MrIkfXQu72xRwUYXmIC4AgYe1VeHM=",
+      "url": "https://www.xiaohongshu.com/explore/68ee71dc0000000005038acf?xsec_token=ABQqtzm-qEzKeia6MrIkfXQgRmV8Ke2GMXzhVKi7uNKKc=",
       "sentiment": "neutral",
       "time": "2025-10-14 23:53",
       "tags": [
@@ -18587,9 +19046,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
+      "topic": "产品游戏"
     },
     {
       "id": "xhs-68dd1ae50000000005031055",
@@ -18757,25 +19214,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-1947219721842824831",
-      "platform": "知乎",
-      "title": "我们复盘了吉比特数十几亿游戏投资，投了哪些团队？近三年 ...",
-      "summary": "同时吉比特投资主体由子公司雷霆游戏接钵，继续投资游戏行业。 近些年吉比特比较大的投资有：. 2300万投资潮玩平台Suplay，2024年以2800万退出；. 1600 ...",
-      "url": "https://zhuanlan.zhihu.com/p/1947219721842824831",
-      "sentiment": "neutral",
-      "time": "2025-09-05 00:00",
-      "tags": [
-        "知乎",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "source": "serp",
-      "category": "知乎",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "zhihu-TDV6cGJNMTJ5V2hROHpN",
       "platform": "知乎",
       "title": "我们复盘了吉比特数十几亿游戏投资，投了哪些团队？近三年 ...",
@@ -18795,20 +19233,21 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-706cb6ce4e5d7783",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏招聘和小红书职场一起加入...我们将建立更高效透明的求职…",
-      "summary": "张鹤·吉比特游戏招聘hr · 1 赞 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "id": "zhihu-1947219721842824831",
+      "platform": "知乎",
+      "title": "我们复盘了吉比特数十几亿游戏投资，投了哪些团队？近三年 ...",
+      "summary": "同时吉比特投资主体由子公司雷霆游戏接钵，继续投资游戏行业。 近些年吉比特比较大的投资有：. 2300万投资潮玩平台Suplay，2024年以2800万退出；. 1600 ...",
+      "url": "https://zhuanlan.zhihu.com/p/1947219721842824831",
       "sentiment": "neutral",
-      "time": "2025-09-01 19:37",
+      "time": "2025-09-05 00:00",
       "tags": [
-        "脉脉",
+        "知乎",
         "吉比特",
         "雷霆游戏"
       ],
-      "category": "脉脉",
-      "topic": "招聘求职",
+      "source": "serp",
+      "category": "知乎",
+      "topic": "经营管理",
       "section": "舆情",
       "pushable": true
     },
@@ -18823,6 +19262,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-706cb6ce4e5d7783",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏招聘和小红书职场一起加入...我们将建立更高效透明的求职…",
+      "summary": "张鹤·吉比特游戏招聘hr · 1 赞 1 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-09-01 19:37",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -18906,24 +19363,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-05e4572c92613141",
-      "platform": "脉脉",
-      "title": "内推码Z2M6I4",
-      "summary": "陈俊鸿·吉比特雷霆游戏游戏研发工程师 · 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-08-29 15:17",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-cf82a41ab5de15a4",
       "platform": "脉脉",
       "title": "内推码Z2M6I4",
@@ -18942,13 +19381,13 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-4e32c0efb765fa1c",
+      "id": "maimai-05e4572c92613141",
       "platform": "脉脉",
-      "title": "内推码：UL101H",
-      "summary": "林林·吉比特游戏游戏测试工程师",
+      "title": "内推码Z2M6I4",
+      "summary": "陈俊鸿·吉比特雷霆游戏游戏研发工程师 · 1 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2025-08-29 14:24",
+      "time": "2025-08-29 15:17",
       "tags": [
         "脉脉",
         "吉比特",
@@ -18978,6 +19417,24 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-4e32c0efb765fa1c",
+      "platform": "脉脉",
+      "title": "内推码：UL101H",
+      "summary": "林林·吉比特游戏游戏测试工程师",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-08-29 14:24",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "xhs-68b11d5d000000001d028dcf",
       "platform": "小红书",
       "title": "吉比特校招开启啦",
@@ -18991,25 +19448,6 @@ window.MONITOR_DATA = {
         "👍29"
       ],
       "category": "小红书",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "xhs-68b04039000000001d027ec3",
-      "platform": "小红书",
-      "title": "吉比特雷霆游戏2026秋招正式启动啦！",
-      "summary": "吉比特招聘 · 👍92 收藏54",
-      "url": "https://www.xiaohongshu.com/explore/68b04039000000001d027ec3?xsec_token=ABRuTFseSOnKk3uVIgTl_7ERuDkMhRwuUr8XznGaLotnk=",
-      "sentiment": "neutral",
-      "time": "2025-08-29 10:30",
-      "tags": [
-        "小红书",
-        "雷霆游戏",
-        "👍92"
-      ],
-      "category": "小红书",
-      "_srcKw": "雷霆游戏",
       "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
@@ -19034,31 +19472,30 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-2YWNmYmI4NmI4YTVmNGE",
-      "platform": "牛客",
+      "id": "xhs-68b04039000000001d027ec3",
+      "platform": "小红书",
       "title": "吉比特雷霆游戏2026秋招正式启动啦！",
-      "summary": "... 嗨，各位热爱游戏的同学们！ 吉比特雷霆游戏2026秋招正式启动啦。登录https://hr.g-bits.com/ ，用内推码（4N84QX）进行投递，直接快人一步， ...",
-      "url": "https://www.nowcoder.com/feed/main/detail/c80496f73ece42b7a6acfbb86b8a5f4a",
+      "summary": "吉比特招聘 · 👍92 收藏54",
+      "url": "https://www.xiaohongshu.com/explore/68b04039000000001d027ec3?xsec_token=ABRuTFseSOnKk3uVIgTl_7ERuDkMhRwuUr8XznGaLotnk=",
       "sentiment": "neutral",
-      "time": "2025-08-29 00:00",
+      "time": "2025-08-29 10:30",
       "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
+        "小红书",
+        "雷霆游戏",
+        "👍92"
       ],
-      "lastChange": "2026-08-02 12:58",
-      "changeNote": "摘要有更新",
-      "category": "牛客",
+      "category": "小红书",
+      "_srcKw": "雷霆游戏",
       "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
     {
-      "id": "nowcoder-87",
+      "id": "nowcoder-U291cmNlPWhvbWUtYXBp",
       "platform": "牛客",
       "title": "吉比特雷霆游戏2026秋招正式启动啦！",
-      "summary": "本次秋招面向人群：2026届应届毕业生 招聘节点预览: 8月29日起|岗位招满即止,先投先面! ... 10月中下旬|offer发放进行时! Base地点：深圳/厦门 加入 ...",
-      "url": "https://www.nowcoder.com/feed/main/detail/87cb6d3d905c45b89a96e701472607d5?urlSource=sitemap",
+      "summary": "嗨，各位热爱游戏的同学们！ 吉比特雷霆游戏2026秋招正式启动啦。登录https://hr.g-bits.com/ ，用内推码（4N84QX）进行投递，直接快人一步，可以全程跟进 ...",
+      "url": "https://www.nowcoder.com/feed/main/detail/c80496f73ece42b7a6acfbb86b8a5f4a?urlSource=home-api",
       "sentiment": "neutral",
       "time": "2025-08-29 00:00",
       "tags": [
@@ -19090,11 +19527,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-U291cmNlPWhvbWUtYXBp",
+      "id": "nowcoder-87",
       "platform": "牛客",
       "title": "吉比特雷霆游戏2026秋招正式启动啦！",
-      "summary": "嗨，各位热爱游戏的同学们！ 吉比特雷霆游戏2026秋招正式启动啦。登录https://hr.g-bits.com/ ，用内推码（4N84QX）进行投递，直接快人一步，可以全程跟进 ...",
-      "url": "https://www.nowcoder.com/feed/main/detail/c80496f73ece42b7a6acfbb86b8a5f4a?urlSource=home-api",
+      "summary": "本次秋招面向人群：2026届应届毕业生 招聘节点预览: 8月29日起|岗位招满即止,先投先面! ... 10月中下旬|offer发放进行时! Base地点：深圳/厦门 加入 ...",
+      "url": "https://www.nowcoder.com/feed/main/detail/87cb6d3d905c45b89a96e701472607d5?urlSource=sitemap",
       "sentiment": "neutral",
       "time": "2025-08-29 00:00",
       "tags": [
@@ -19102,6 +19539,26 @@ window.MONITOR_DATA = {
         "吉比特",
         "雷霆游戏"
       ],
+      "category": "牛客",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-2YWNmYmI4NmI4YTVmNGE",
+      "platform": "牛客",
+      "title": "吉比特雷霆游戏2026秋招正式启动啦！",
+      "summary": "... 嗨，各位热爱游戏的同学们！ 吉比特雷霆游戏2026秋招正式启动啦。登录https://hr.g-bits.com/ ，用内推码（4N84QX）进行投递，直接快人一步， ...",
+      "url": "https://www.nowcoder.com/feed/main/detail/c80496f73ece42b7a6acfbb86b8a5f4a",
+      "sentiment": "neutral",
+      "time": "2025-08-29 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "lastChange": "2026-08-02 12:58",
+      "changeNote": "摘要有更新",
       "category": "牛客",
       "topic": "招聘求职",
       "section": "舆情",
@@ -19131,7 +19588,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "吉比特旗下运营品牌“雷霆游戏”💰待遇如何",
       "summary": "字符无限课代表 · 👍6 收藏2",
-      "url": "https://www.xiaohongshu.com/explore/68abe304000000001d00140d?xsec_token=ABjRNMvaO4rwO38iY-qpLW2q_RWePG8D2Bgc-WdDbrusA=",
+      "url": "https://www.xiaohongshu.com/explore/68abe304000000001d00140d?xsec_token=ABjRNMvaO4rwO38iY-qpLW2tFwJu3brwV7jUkRXEjWEeE=",
       "sentiment": "neutral",
       "time": "2025-08-25 12:13",
       "tags": [
@@ -19141,9 +19598,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-68a4a40b000000001c033639",
@@ -19248,23 +19703,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-63a6c6befad81843",
-      "platform": "脉脉",
-      "title": "世纪华通、完美世界到掌趣科技、恺英网络、雷霆游戏无不在积极布局...，尤…",
-      "summary": "张晓红·News Break招聘经理",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-07-01 10:54",
-      "tags": [
-        "脉脉",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-01636488e17c8445",
       "platform": "脉脉",
       "title": "世纪华通、完美世界到掌趣科技、恺英网络、雷霆游戏无不在积极布局...，尤…",
@@ -19275,6 +19713,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-63a6c6befad81843",
+      "platform": "脉脉",
+      "title": "世纪华通、完美世界到掌趣科技、恺英网络、雷霆游戏无不在积极布局...，尤…",
+      "summary": "张晓红·News Break招聘经理",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-07-01 10:54",
+      "tags": [
+        "脉脉",
         "雷霆游戏"
       ],
       "category": "脉脉",
@@ -19301,23 +19756,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-d239c4da13edb37c",
-      "platform": "脉脉",
-      "title": "完美世界、心动、掌趣、中手游、有序、电魂、吉比特...",
-      "summary": "AI招聘外包出海唐格·AA投资（vc机构）投后顾问&IR负责人",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-05-15 08:09",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-5947631bd0da77c3",
       "platform": "脉脉",
       "title": "完美世界、心动、掌趣、中手游、有序、电魂、吉比特...",
@@ -19328,6 +19766,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-d239c4da13edb37c",
+      "platform": "脉脉",
+      "title": "完美世界、心动、掌趣、中手游、有序、电魂、吉比特...",
+      "summary": "AI招聘外包出海唐格·AA投资（vc机构）投后顾问&IR负责人",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-05-15 08:09",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -19372,23 +19827,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-0e63802521cf556b",
-      "platform": "脉脉",
-      "title": "为什么吉比特口碑那么好？",
-      "summary": "艾瑞克·腾讯研发工程师 · 11 赞 5 分享 34 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-04-30 08:24",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-25cc3fd5cb2a63a0",
       "platform": "脉脉",
       "title": "为什么吉比特口碑那么好？",
@@ -19399,6 +19837,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-0e63802521cf556b",
+      "platform": "脉脉",
+      "title": "为什么吉比特口碑那么好？",
+      "summary": "艾瑞克·腾讯研发工程师 · 11 赞 5 分享 34 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-04-30 08:24",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -19427,11 +19882,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-pZNUNSNEJiSlRRNWNtRQ",
+      "id": "zhihu-1891109126337168207",
       "platform": "知乎",
-      "title": "吉比特雷霆游戏短剧出海：新公司成立与海外布局",
-      "summary": "... 吉比特雷霆游戏在短剧出海道路上的真实写照。 . 3月25日，吉比特旗下雷霆游戏投资设立了一家名为深圳可引科技的新公司，占股45%。法人李欣逾持有其余 ...",
-      "url": "https://www.google.com/goto?url=CAESZwHEIkXXOGeEcTBtCtZLd2CIOPhF6lGCPu707nvysTE0lbqoKceH-O3FExcXxcoMjczqOND9hdm6-HHWXj22HrSCxEXP39cusLcaqkLpMtvy1ZU7_43yXJtSXNCRZY5CR4BbJTQ5cmE",
+      "title": "2款已拿版号游戏接连被砍，CEO：公司吃亏，我第一个跟着吃亏",
+      "summary": "Q：雷霆游戏从2024年底开始进行业务调整，后续是否会继续收缩代理 ... 另外，我作为吉比特的大股东，吉比特吃亏，我第一个跟着吃亏，所以我们 ...",
+      "url": "https://zhuanlan.zhihu.com/p/1891109126337168207",
       "sentiment": "neutral",
       "time": "2025-04-03 00:00",
       "tags": [
@@ -19465,11 +19920,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-1891109126337168207",
+      "id": "zhihu-pZNUNSNEJiSlRRNWNtRQ",
       "platform": "知乎",
-      "title": "2款已拿版号游戏接连被砍，CEO：公司吃亏，我第一个跟着吃亏",
-      "summary": "Q：雷霆游戏从2024年底开始进行业务调整，后续是否会继续收缩代理 ... 另外，我作为吉比特的大股东，吉比特吃亏，我第一个跟着吃亏，所以我们 ...",
-      "url": "https://zhuanlan.zhihu.com/p/1891109126337168207",
+      "title": "吉比特雷霆游戏短剧出海：新公司成立与海外布局",
+      "summary": "... 吉比特雷霆游戏在短剧出海道路上的真实写照。 . 3月25日，吉比特旗下雷霆游戏投资设立了一家名为深圳可引科技的新公司，占股45%。法人李欣逾持有其余 ...",
+      "url": "https://www.google.com/goto?url=CAESZwHEIkXXOGeEcTBtCtZLd2CIOPhF6lGCPu707nvysTE0lbqoKceH-O3FExcXxcoMjczqOND9hdm6-HHWXj22HrSCxEXP39cusLcaqkLpMtvy1ZU7_43yXJtSXNCRZY5CR4BbJTQ5cmE",
       "sentiment": "neutral",
       "time": "2025-04-03 00:00",
       "tags": [
@@ -19484,24 +19939,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-e10002a93b7d97d5",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏25届春招&26届暑期实习招聘今日启动...【关于我们】…",
-      "summary": "Eric·四川大学通信工程",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-03-27 09:25",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-f9ee9ab19097c6b4",
       "platform": "脉脉",
       "title": "吉比特&雷霆游戏25届春招&26届暑期实习招聘今日启动...【关于我们】…",
@@ -19512,6 +19949,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-e10002a93b7d97d5",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏25届春招&26届暑期实习招聘今日启动...【关于我们】…",
+      "summary": "Eric·四川大学通信工程",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-03-27 09:25",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -19575,24 +20030,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-9a87c7456e1cfb84",
-      "platform": "脉脉",
-      "title": "内推码U8O08F",
-      "summary": "陈俊鸿·吉比特雷霆游戏游戏研发工程师 · 1 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-03-10 15:27",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-3b1a6cb1921fb4ba",
       "platform": "脉脉",
       "title": "内推码U8O08F",
@@ -19611,20 +20048,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-16f8903dc34d193e",
+      "id": "maimai-9a87c7456e1cfb84",
       "platform": "脉脉",
-      "title": "欢迎加入我们一起来做好玩有趣的游戏！...",
-      "summary": "季新波·吉比特游戏HR · 1 赞 1 评论",
+      "title": "内推码U8O08F",
+      "summary": "陈俊鸿·吉比特雷霆游戏游戏研发工程师 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2025-03-10 13:16",
+      "time": "2025-03-10 15:27",
       "tags": [
         "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -19647,20 +20084,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-94e872127f498ec6",
+      "id": "maimai-16f8903dc34d193e",
       "platform": "脉脉",
-      "title": "吉比特雷霆游戏秋招开始咯！！！...",
-      "summary": "挂号金兵·前上海欢乐互娱网络科技有限公司Unity客户端开发工程师",
+      "title": "欢迎加入我们一起来做好玩有趣的游戏！...",
+      "summary": "季新波·吉比特游戏HR · 1 赞 1 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2025-03-10 11:34",
+      "time": "2025-03-10 13:16",
       "tags": [
         "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -19675,6 +20112,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-94e872127f498ec6",
+      "platform": "脉脉",
+      "title": "吉比特雷霆游戏秋招开始咯！！！...",
+      "summary": "挂号金兵·前上海欢乐互娱网络科技有限公司Unity客户端开发工程师",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-03-10 11:34",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -19737,24 +20192,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-347ea075dfc9fa74",
-      "platform": "脉脉",
-      "title": "金三银四就要到了，吉比特&雷霆游戏程序、策划...",
-      "summary": "Richard·雷霆游戏产品运营 · 1 赞 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-02-24 11:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-20b893548987c1e7",
       "platform": "脉脉",
       "title": "金三银四就要到了，吉比特&雷霆游戏程序、策划...",
@@ -19774,11 +20211,29 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-347ea075dfc9fa74",
+      "platform": "脉脉",
+      "title": "金三银四就要到了，吉比特&雷霆游戏程序、策划...",
+      "summary": "Richard·雷霆游戏产品运营 · 1 赞 1 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-02-24 11:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "xhs-67b9f034000000002900ac79",
       "platform": "小红书",
       "title": "每日一家公司职场内幕——吉比特（深圳）",
       "summary": "打工没有自由 · 👍275 收藏146",
-      "url": "https://www.xiaohongshu.com/explore/67b9f034000000002900ac79?xsec_token=ABXV6PDy0Gyd7sLIxUbVNG5NEf7HZmeaWRnGJEWvTJZz8=",
+      "url": "https://www.xiaohongshu.com/explore/67b9f034000000002900ac79?xsec_token=ABXV6PDy0Gyd7sLIxUbVNG5OWQpWQDVhhhWlRBObawB-A=",
       "sentiment": "neutral",
       "time": "2025-02-22 23:41",
       "tags": [
@@ -19787,16 +20242,14 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 绩效",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-67b758630000000029013b59",
       "platform": "小红书",
       "title": "游戏公司吉比特承认广州裁员",
       "summary": "厂里厂外那些事 · 👍10 收藏1",
-      "url": "https://www.xiaohongshu.com/explore/67b758630000000029013b59?xsec_token=AB4XFU8ZV1-B62a5ltH-yxxgrsvPxO6KBl9EsRVEdCQzo=",
+      "url": "https://www.xiaohongshu.com/explore/67b758630000000029013b59?xsec_token=AB4XFU8ZV1-B62a5ltH-yxxuxkj-KPaNAW1rro9OneN-k=",
       "sentiment": "negative",
       "time": "2025-02-21 00:29",
       "tags": [
@@ -19805,21 +20258,18 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 离职",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
-      "id": "maimai-b090b3cd0f4405f3",
+      "id": "maimai-ae345912f94f3a0d",
       "platform": "脉脉",
       "title": "看到吉比特收缩代理线，第一反应是“终于卷不动了...吉比特手里捏着《问道…",
-      "summary": "王西蒙·字节跳动AI产品经理 · 2 赞 1 分享",
+      "summary": "小王·科大讯飞HRBP · 2 赞 1 分享",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "negative",
       "time": "2025-02-20 11:09",
       "tags": [
         "脉脉",
-        "实名",
         "吉比特"
       ],
       "category": "脉脉",
@@ -19846,15 +20296,16 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-ae345912f94f3a0d",
+      "id": "maimai-b090b3cd0f4405f3",
       "platform": "脉脉",
       "title": "看到吉比特收缩代理线，第一反应是“终于卷不动了...吉比特手里捏着《问道…",
-      "summary": "小王·科大讯飞HRBP · 2 赞 1 分享",
+      "summary": "王西蒙·字节跳动AI产品经理 · 2 赞 1 分享",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "negative",
       "time": "2025-02-20 11:09",
       "tags": [
         "脉脉",
+        "实名",
         "吉比特"
       ],
       "category": "脉脉",
@@ -19881,23 +20332,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-8b60bf60df26ee12",
-      "platform": "脉脉",
-      "title": "月15日起，《异象回声》手游运营主体将从雷霆游戏变更为开发方苍火游戏..…",
-      "summary": "青年说·南京背包走天下文化传媒有限公司运营 · 1 分享",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-02-20 09:58",
-      "tags": [
-        "脉脉",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-a918b9e3000fca15",
       "platform": "脉脉",
       "title": "月15日起，《异象回声》手游运营主体将从雷霆游戏变更为开发方苍火游戏..…",
@@ -19908,6 +20342,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-8b60bf60df26ee12",
+      "platform": "脉脉",
+      "title": "月15日起，《异象回声》手游运营主体将从雷霆游戏变更为开发方苍火游戏..…",
+      "summary": "青年说·南京背包走天下文化传媒有限公司运营 · 1 分享",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-02-20 09:58",
+      "tags": [
+        "脉脉",
         "雷霆游戏"
       ],
       "category": "脉脉",
@@ -19938,7 +20389,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "广州吉比特解散?了?",
       "summary": "游戏圈内儿 · 👍257 收藏95",
-      "url": "https://www.xiaohongshu.com/explore/67b58a6e000000000900d7ca?xsec_token=ABNzN-69aP1JncL8l7pC65rO9gqv8U_RLB2sCm8TwkrUQ=",
+      "url": "https://www.xiaohongshu.com/explore/67b58a6e000000000900d7ca?xsec_token=ABNzN-69aP1JncL8l7pC65rJmP_lx7WbwaVjiIqvCaLsI=",
       "sentiment": "neutral",
       "time": "2025-02-19 15:38",
       "tags": [
@@ -19947,9 +20398,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 离职",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "zhihu-24904475351",
@@ -19973,6 +20422,23 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-513566947f425de6",
+      "platform": "脉脉",
+      "title": "星辉娱乐、冰川网络等涨幅居前，仅恺英网络、吉比特...",
+      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2025-01-09 12:44",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "maimai-caa5da54065c3d16",
       "platform": "脉脉",
       "title": "星辉娱乐、冰川网络等涨幅居前，仅恺英网络、吉比特...",
@@ -19983,23 +20449,6 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-513566947f425de6",
-      "platform": "脉脉",
-      "title": "星辉娱乐、冰川网络等涨幅居前，仅恺英网络、吉比特...",
-      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2025-01-09 12:44",
-      "tags": [
-        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -20026,24 +20475,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-10f0005510b1dc04",
-      "platform": "脉脉",
-      "title": "吉比特开年重点项目，问剑长生，1.2公测，...",
-      "summary": "季新波·吉比特游戏HR · 5 赞 2 分享 5 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-12-31 18:34",
-      "tags": [
-        "脉脉",
-        "实名",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-e0282e37a932d87f",
       "platform": "脉脉",
       "title": "吉比特开年重点项目，问剑长生，1.2公测，...",
@@ -20061,13 +20492,13 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-2b77303a16220c3e",
+      "id": "maimai-10f0005510b1dc04",
       "platform": "脉脉",
-      "title": "网龙出来伙伴们，有看机会私戳我们～吉比特需求还很多",
-      "summary": "郑松月·厦门吉比特网络技术股份有限公司HRBP · 5 赞 1 分享 11 评论",
+      "title": "吉比特开年重点项目，问剑长生，1.2公测，...",
+      "summary": "季新波·吉比特游戏HR · 5 赞 2 分享 5 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-12-16 14:20",
+      "time": "2024-12-31 18:34",
       "tags": [
         "脉脉",
         "实名",
@@ -20096,11 +20527,29 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-2b77303a16220c3e",
+      "platform": "脉脉",
+      "title": "网龙出来伙伴们，有看机会私戳我们～吉比特需求还很多",
+      "summary": "郑松月·厦门吉比特网络技术股份有限公司HRBP · 5 赞 1 分享 11 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-12-16 14:20",
+      "tags": [
+        "脉脉",
+        "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "xhs-675e9b37000000000103f151",
       "platform": "小红书",
       "title": "1258天🔚 雷霆游戏X吉比特",
       "summary": "乜（猜到你不会读这个字了） · 👍82 收藏17",
-      "url": "https://www.xiaohongshu.com/explore/675e9b37000000000103f151?xsec_token=ABaIVRAMrVJ1eXXQF55msglzoymKkKEmn3vQk0HMd5Sc8=",
+      "url": "https://www.xiaohongshu.com/explore/675e9b37000000000103f151?xsec_token=ABaIVRAMrVJ1eXXQF55msgl4QW3hoOnur--znYlxTIrnA=",
       "sentiment": "neutral",
       "time": "2024-12-15 17:02",
       "tags": [
@@ -20109,16 +20558,14 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 离职",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-675b07c60000000002024284",
       "platform": "小红书",
       "title": "雷霆游戏新激励制度：绩效奖金拟涨至3倍",
       "summary": "💛 游戏圈神秘人 · 👍4 收藏2",
-      "url": "https://www.xiaohongshu.com/explore/675b07c60000000002024284?xsec_token=ABHcEQmY9gS4S_MhTjegqD9uiDI1AppgsGc7_LaTn8T9w=",
+      "url": "https://www.xiaohongshu.com/explore/675b07c60000000002024284?xsec_token=ABHcEQmY9gS4S_MhTjegqD9pd0N2LovFYGzkpGL5QKKgI=",
       "sentiment": "neutral",
       "time": "2024-12-12 23:56",
       "tags": [
@@ -20127,6 +20574,21 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏 绩效",
+      "topic": "公司综合"
+    },
+    {
+      "id": "maimai-b547af950cac2770",
+      "platform": "脉脉",
+      "title": "该基金三季度末重仓股包括视源股份、灿瑞科技、浩辰软件、吉比特等企业...…",
+      "summary": "王乐·面包财经总裁",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-12-10 14:13",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "category": "脉脉",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -20150,40 +20612,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-b547af950cac2770",
-      "platform": "脉脉",
-      "title": "该基金三季度末重仓股包括视源股份、灿瑞科技、浩辰软件、吉比特等企业...…",
-      "summary": "王乐·面包财经总裁",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-12-10 14:13",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-18b1cdf019c6be80",
-      "platform": "脉脉",
-      "title": "吉比特游戏还在招人，程序策划美术都有hc哦...",
-      "summary": "Hellywang·蕉下招聘运营 · 6 赞 15 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-12-10 10:37",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-f4a30e5810514860",
       "platform": "脉脉",
       "title": "吉比特游戏还在招人，程序策划美术都有hc哦...",
@@ -20202,19 +20630,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-6d07c1bbd53073c0",
+      "id": "maimai-18b1cdf019c6be80",
       "platform": "脉脉",
-      "title": "159869）现翻红微涨，持仓股涨跌互现，吉比特大涨超...12天发布更…",
-      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
+      "title": "吉比特游戏还在招人，程序策划美术都有hc哦...",
+      "summary": "Hellywang·蕉下招聘运营 · 6 赞 15 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-12-09 13:03",
+      "time": "2024-12-10 10:37",
       "tags": [
         "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "经营管理",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -20237,20 +20665,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-NDeTE4QkJYS2hjallibw",
-      "platform": "牛客",
-      "title": "游戏公司吉比特的工作体验分享",
-      "summary": "作为一家专注于网络游戏研发的公司，吉比特在行业里算是个大佬，旗下的雷霆游戏出品了不少热门游戏。 待遇方面，吉比特的薪资在业内算是相当不错的， ...",
-      "url": "https://www.google.com/goto?url=CAEScAHEIkXXNdf87sMwpSOg6do8Na4EgTEtHJDGH4cSFsF8-zmz4vOrY5kYlcGeEHUAFAN0rdKLCRollNoy8NOd2rMPpa0tFJyEr-JowNWpjRlZhEolUfGU6lq-8n55s0aIby2Zr0h8sCy18BBXKhcjYbo",
+      "id": "maimai-6d07c1bbd53073c0",
+      "platform": "脉脉",
+      "title": "159869）现翻红微涨，持仓股涨跌互现，吉比特大涨超...12天发布更…",
+      "summary": "同壁财经·上海同壁企业管理有限公司媒介总监",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-12-08 00:00",
+      "time": "2024-12-09 13:03",
       "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
+        "脉脉",
+        "吉比特"
       ],
-      "category": "牛客",
-      "topic": "招聘求职",
+      "category": "脉脉",
+      "topic": "经营管理",
       "section": "舆情",
       "pushable": true
     },
@@ -20275,71 +20702,29 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-8",
+      "id": "nowcoder-NDeTE4QkJYS2hjallibw",
       "platform": "牛客",
-      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
-      "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "https://www.google.com/goto?url=CAESkwEBxCJF1_oQlN8ZZfdRGRQC97F-RLYw45SIO4XAi0QK7j_8WGG0wACH52wPNXVtq588TaeIWER2tIvOsnPCcHj0VsvgrKp8HaQqsNgIha9CMjhebnu-Bqb6qr8fg7k4vPnTAVIO5ZsZYCOawcdIAkGGbv2vVsGZjaMP2PGsayXNN4sn6Q6SnJX6zv63Sc5hfKsKpvo",
+      "title": "游戏公司吉比特的工作体验分享",
+      "summary": "作为一家专注于网络游戏研发的公司，吉比特在行业里算是个大佬，旗下的雷霆游戏出品了不少热门游戏。 待遇方面，吉比特的薪资在业内算是相当不错的， ...",
+      "url": "https://www.google.com/goto?url=CAEScAHEIkXXNdf87sMwpSOg6do8Na4EgTEtHJDGH4cSFsF8-zmz4vOrY5kYlcGeEHUAFAN0rdKLCRollNoy8NOd2rMPpa0tFJyEr-JowNWpjRlZhEolUfGU6lq-8n55s0aIby2Zr0h8sCy18BBXKhcjYbo",
       "sentiment": "neutral",
-      "time": "2024-12-06 00:00",
+      "time": "2024-12-08 00:00",
       "tags": [
         "牛客",
         "吉比特",
         "雷霆游戏"
       ],
-      "lastChange": "2026-11-20 17:06",
-      "changeNote": "标题、摘要有更新",
       "category": "牛客",
-      "topic": "理念价值观",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
     {
-      "id": "nowcoder-MDc0ZmZkMDAwOS5odG1s",
-      "platform": "牛客",
-      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
-      "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "https://www.leiting.com/terrace/mobile/news/news_detail_ff808081934863fe01939a074ffd0009.html",
-      "sentiment": "neutral",
-      "time": "2024-12-06 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "lastChange": "2026-10-27 14:47",
-      "changeNote": "标题有更新",
-      "category": "牛客",
-      "topic": "理念价值观",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-MDc0ZmZkMDAwOS5odG1s",
+      "id": "maimai-wNzRmZmQwMDA5Lmh0bWw",
       "platform": "脉脉",
       "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
       "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "https://www.leiting.com/terrace/mobile/news/news_detail_ff808081934863fe01939a074ffd0009.html",
-      "sentiment": "neutral",
-      "time": "2024-12-06 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "lastChange": "2026-10-28 15:19",
-      "changeNote": "标题有更新",
-      "category": "脉脉",
-      "topic": "理念价值观",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-lWlZ5NXBxMm9vT1h1WHc",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
-      "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "https://www.google.com/goto?url=CAESmAEB6zswFWXshdCX-S3Xw4egsuyIUkMFR9SkBfNy8rvrrpkKYH5BH5PCaky57LHDzUWId5k6fsEBzTSqmcLlcKXOas2qrlXkCQZunVqJFmZymEOJX1wkpjGn06dAeJBmThOYg2f8t-azGpNh0bORkRreN1HZ-WugqwhJ-8aVRUQxFUf-HDajyDBrouUapydeZVy5pq2ooOXuXw",
+      "url": "https://www.leiting.com/terrace/news/news_detail_ff808081934863fe01939a074ffd0009.html",
       "sentiment": "neutral",
       "time": "2024-12-06 00:00",
       "tags": [
@@ -20353,11 +20738,48 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-7",
+      "id": "nowcoder-wNzRmZmQwMDA5Lmh0bWw",
+      "platform": "牛客",
+      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
+      "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
+      "url": "https://www.leiting.com/terrace/news/news_detail_ff808081934863fe01939a074ffd0009.html",
+      "sentiment": "neutral",
+      "time": "2024-12-06 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "理念价值观",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "zhihu-MDc0ZmZkMDAwOS5odG1s",
+      "platform": "知乎",
+      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月12日 ...",
+      "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
+      "url": "https://www.leiting.com/terrace/mobile/news/news_detail_ff808081934863fe01939a074ffd0009.html",
+      "sentiment": "neutral",
+      "time": "2024-12-06 00:00",
+      "tags": [
+        "知乎",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "source": "serp",
+      "category": "知乎",
+      "topic": "理念价值观",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "zhihu-JmNExJS1BDTmFPOVY3UQ",
       "platform": "知乎",
       "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
       "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "https://www.google.com/goto?url=CAESmAEB6zswFYOqTq50DmUIrYaRVr6z1XW3-yPqd03GmOav9Jxz1Lf7PP3BKZWH-zqjbcVc3amV9r9U9mgyNytr2ekgM2l7GLJ-96AfyP2pc2v00eO-8Lmgs6xYFRRbIIxf25v2PudJj2OgnHN8M9MpCWvy5YA7f9X0dvJqSJssKp7rNUthDsXTxWGHQXMBMF9jfwd0QYLBkiqL8g",
+      "url": "/goto?url=CAESmAEB6zswFc7g2ITtf2nWg23hVIUOvauTmTD7jbA2TBVcVPw2-HnUxa83C59gl9RsR6bpVTFsODNIV1yBd5CGwUKaSF3TWTqZnlz881NNhis55yBIVPJpQSIWUkv44FqBXHXnB34WidJ7wzhE0yjust_k850WYo5ufvDOdre-q3gv1zr6jwFc2VFZCVXKV3pBf4LIKPCNaO9V7Q",
       "sentiment": "neutral",
       "time": "2024-12-06 00:00",
       "tags": [
@@ -20390,11 +20812,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-JmNExJS1BDTmFPOVY3UQ",
+      "id": "zhihu-7",
       "platform": "知乎",
       "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
       "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "/goto?url=CAESmAEB6zswFc7g2ITtf2nWg23hVIUOvauTmTD7jbA2TBVcVPw2-HnUxa83C59gl9RsR6bpVTFsODNIV1yBd5CGwUKaSF3TWTqZnlz881NNhis55yBIVPJpQSIWUkv44FqBXHXnB34WidJ7wzhE0yjust_k850WYo5ufvDOdre-q3gv1zr6jwFc2VFZCVXKV3pBf4LIKPCNaO9V7Q",
+      "url": "https://www.google.com/goto?url=CAESmAEB6zswFYOqTq50DmUIrYaRVr6z1XW3-yPqd03GmOav9Jxz1Lf7PP3BKZWH-zqjbcVc3amV9r9U9mgyNytr2ekgM2l7GLJ-96AfyP2pc2v00eO-8Lmgs6xYFRRbIIxf25v2PudJj2OgnHN8M9MpCWvy5YA7f9X0dvJqSJssKp7rNUthDsXTxWGHQXMBMF9jfwd0QYLBkiqL8g",
       "sentiment": "neutral",
       "time": "2024-12-06 00:00",
       "tags": [
@@ -20409,30 +20831,49 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-MDc0ZmZkMDAwOS5odG1s",
-      "platform": "知乎",
-      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月12日 ...",
+      "id": "maimai-lWlZ5NXBxMm9vT1h1WHc",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
+      "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
+      "url": "https://www.google.com/goto?url=CAESmAEB6zswFWXshdCX-S3Xw4egsuyIUkMFR9SkBfNy8rvrrpkKYH5BH5PCaky57LHDzUWId5k6fsEBzTSqmcLlcKXOas2qrlXkCQZunVqJFmZymEOJX1wkpjGn06dAeJBmThOYg2f8t-azGpNh0bORkRreN1HZ-WugqwhJ-8aVRUQxFUf-HDajyDBrouUapydeZVy5pq2ooOXuXw",
+      "sentiment": "neutral",
+      "time": "2024-12-06 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "理念价值观",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-MDc0ZmZkMDAwOS5odG1s",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
       "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
       "url": "https://www.leiting.com/terrace/mobile/news/news_detail_ff808081934863fe01939a074ffd0009.html",
       "sentiment": "neutral",
       "time": "2024-12-06 00:00",
       "tags": [
-        "知乎",
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
-      "source": "serp",
-      "category": "知乎",
+      "lastChange": "2026-10-28 15:19",
+      "changeNote": "标题有更新",
+      "category": "脉脉",
       "topic": "理念价值观",
       "section": "舆情",
       "pushable": true
     },
     {
-      "id": "nowcoder-wNzRmZmQwMDA5Lmh0bWw",
+      "id": "nowcoder-MDc0ZmZkMDAwOS5odG1s",
       "platform": "牛客",
       "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
       "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "https://www.leiting.com/terrace/news/news_detail_ff808081934863fe01939a074ffd0009.html",
+      "url": "https://www.leiting.com/terrace/mobile/news/news_detail_ff808081934863fe01939a074ffd0009.html",
       "sentiment": "neutral",
       "time": "2024-12-06 00:00",
       "tags": [
@@ -20440,44 +20881,30 @@ window.MONITOR_DATA = {
         "吉比特",
         "雷霆游戏"
       ],
+      "lastChange": "2026-10-27 14:47",
+      "changeNote": "标题有更新",
       "category": "牛客",
       "topic": "理念价值观",
       "section": "舆情",
       "pushable": true
     },
     {
-      "id": "maimai-wNzRmZmQwMDA5Lmh0bWw",
-      "platform": "脉脉",
+      "id": "nowcoder-8",
+      "platform": "牛客",
       "title": "吉比特&雷霆游戏“精品游戏开发创作论坛”将于2024年12月 ...",
       "summary": "吉比特&雷霆游戏承办的“精品游戏开发创作论坛”将于北京石景山首钢国际会展中心二层203会议厅举行.",
-      "url": "https://www.leiting.com/terrace/news/news_detail_ff808081934863fe01939a074ffd0009.html",
+      "url": "https://www.google.com/goto?url=CAESkwEBxCJF1_oQlN8ZZfdRGRQC97F-RLYw45SIO4XAi0QK7j_8WGG0wACH52wPNXVtq588TaeIWER2tIvOsnPCcHj0VsvgrKp8HaQqsNgIha9CMjhebnu-Bqb6qr8fg7k4vPnTAVIO5ZsZYCOawcdIAkGGbv2vVsGZjaMP2PGsayXNN4sn6Q6SnJX6zv63Sc5hfKsKpvo",
       "sentiment": "neutral",
       "time": "2024-12-06 00:00",
       "tags": [
-        "脉脉",
+        "牛客",
         "吉比特",
         "雷霆游戏"
       ],
-      "category": "脉脉",
+      "lastChange": "2026-11-20 17:06",
+      "changeNote": "标题、摘要有更新",
+      "category": "牛客",
       "topic": "理念价值观",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-4c90b2c12c547a57",
-      "platform": "脉脉",
-      "title": "6.吉比特/雷霆游戏通知：25年取消16薪...",
-      "summary": "游戏圈内那些事·米哈游公司员工 · 4 赞 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-12-02 00:43",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -20492,6 +20919,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-4c90b2c12c547a57",
+      "platform": "脉脉",
+      "title": "6.吉比特/雷霆游戏通知：25年取消16薪...",
+      "summary": "游戏圈内那些事·米哈游公司员工 · 4 赞 1 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-12-02 00:43",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -20555,10 +21000,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-53da22c4af85aa76",
+      "id": "maimai-6508df063aa14a63",
       "platform": "脉脉",
-      "title": "吉比特这事儿，真是让人心里不是滋味。...",
-      "summary": "王西蒙·字节跳动AI产品经理 · 9 赞 2 分享 8 评论",
+      "title": "吉比特这次把激励制度给改了，明年开始不搞16...",
+      "summary": "王西蒙·字节跳动AI产品经理 · 3 赞",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
       "time": "2024-11-28 11:30",
@@ -20573,10 +21018,10 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-6508df063aa14a63",
+      "id": "maimai-53da22c4af85aa76",
       "platform": "脉脉",
-      "title": "吉比特这次把激励制度给改了，明年开始不搞16...",
-      "summary": "王西蒙·字节跳动AI产品经理 · 3 赞",
+      "title": "吉比特这事儿，真是让人心里不是滋味。...",
+      "summary": "王西蒙·字节跳动AI产品经理 · 9 赞 2 分享 8 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
       "time": "2024-11-28 11:30",
@@ -20613,7 +21058,7 @@ window.MONITOR_DATA = {
       "platform": "小红书",
       "title": "雷霆游戏：未来3年原则上不调薪",
       "summary": "游戏葡萄 · 👍25 收藏7 · 视频",
-      "url": "https://www.xiaohongshu.com/explore/6747287500000000080079fb?xsec_token=AB0rSIMS9A4eTeYHQmINg3EQ6DfGgl9qJ1SZl3TwZngyY=",
+      "url": "https://www.xiaohongshu.com/explore/6747287500000000080079fb?xsec_token=AB0rSIMS9A4eTeYHQmINg3EWoKTgOPcqtk2HRM9Kv7Yy0=",
       "sentiment": "negative",
       "time": "2024-11-27 22:11",
       "tags": [
@@ -20622,16 +21067,14 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏 绩效",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-67471c470000000008007ee2",
       "platform": "小红书",
       "title": "不裁员的吉比特_雷霆游戏 开始降本增效",
       "summary": "夏天不想读书🤪 · 👍9 收藏4",
-      "url": "https://www.xiaohongshu.com/explore/67471c470000000008007ee2?xsec_token=AB0rSIMS9A4eTeYHQmINg3EXurOgXOR4Sg68-G_QI8j1U=",
+      "url": "https://www.xiaohongshu.com/explore/67471c470000000008007ee2?xsec_token=AB0rSIMS9A4eTeYHQmINg3EbtV7C0Vs0UZkKjc4CzUpBU=",
       "sentiment": "negative",
       "time": "2024-11-27 21:19",
       "tags": [
@@ -20640,16 +21083,14 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "雷霆游戏 绩效",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "xhs-6746ff2f0000000006014982",
       "platform": "小红书",
       "title": "吉比特取消16薪，节前主动离职补偿N+1！",
       "summary": "游戏圈内儿 · 👍418 收藏231",
-      "url": "https://www.xiaohongshu.com/explore/6746ff2f0000000006014982?xsec_token=ABTnfHICj0_LBBScYSTDkX035rArsiwWLu25I3eQH-9qQ=",
+      "url": "https://www.xiaohongshu.com/explore/6746ff2f0000000006014982?xsec_token=ABTnfHICj0_LBBScYSTDkX03TB5eBbWb-uk-ugVIgqkVU=",
       "sentiment": "negative",
       "time": "2024-11-27 19:14",
       "tags": [
@@ -20658,9 +21099,7 @@ window.MONITOR_DATA = {
       ],
       "category": "小红书",
       "_srcKw": "吉比特 绩效",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
+      "topic": "公司综合"
     },
     {
       "id": "maimai-5b7658285894a568",
@@ -20771,6 +21210,23 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-2fccd794b8785e16",
+      "platform": "脉脉",
+      "title": "游开投了一家又一家 灵犀4399友塔吉比特三七巨人白日梦途游西山居哈乐沃…",
+      "summary": "李子琪·东家APP前端开发工程师 · 2 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-10-24 08:04",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "maimai-35a1324eeddea3ec",
       "platform": "脉脉",
       "title": "游开投了一家又一家 灵犀4399友塔吉比特三七巨人白日梦途游西山居哈乐沃…",
@@ -20781,23 +21237,6 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-2fccd794b8785e16",
-      "platform": "脉脉",
-      "title": "游开投了一家又一家 灵犀4399友塔吉比特三七巨人白日梦途游西山居哈乐沃…",
-      "summary": "李子琪·东家APP前端开发工程师 · 2 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-10-24 08:04",
-      "tags": [
-        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -20824,6 +21263,23 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-257358b0988f34db",
+      "platform": "脉脉",
+      "title": "游戏技术岗 面了好几个公司 总结下来，吉比特面试感受最好...",
+      "summary": "康琪·自由职业无线开发专家 · 9 赞 1 分享",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-10-21 17:29",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "maimai-89df4d241d35a120",
       "platform": "脉脉",
       "title": "游戏技术岗 面了好几个公司 总结下来，吉比特面试感受最好...",
@@ -20842,19 +21298,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-257358b0988f34db",
+      "id": "maimai-4889ed71635e533b",
       "platform": "脉脉",
-      "title": "游戏技术岗 面了好几个公司 总结下来，吉比特面试感受最好...",
-      "summary": "康琪·自由职业无线开发专家 · 9 赞 1 分享",
+      "title": "，《盗墓笔记：启程》9月底首轮删档测试；吉比特...",
+      "summary": "魏伯亚·深圳优米有范科技有限公司创始合伙人",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-10-21 17:29",
+      "time": "2024-10-14 08:47",
       "tags": [
         "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -20869,23 +21325,6 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-4889ed71635e533b",
-      "platform": "脉脉",
-      "title": "，《盗墓笔记：启程》9月底首轮删档测试；吉比特...",
-      "summary": "魏伯亚·深圳优米有范科技有限公司创始合伙人",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-10-14 08:47",
-      "tags": [
-        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -20913,6 +21352,24 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-68819d78a7b74ca2",
+      "platform": "脉脉",
+      "title": "● 三七互娱 ● 世纪华通 ● 雷霆游戏...● 睿琪软件 ● 点点互动…",
+      "summary": "刘武华·扬帆出海创始人兼CEO · 2 赞",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-10-11 09:25",
+      "tags": [
+        "脉脉",
+        "实名",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "理念价值观",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "maimai-552780faaf7cb027",
       "platform": "脉脉",
       "title": "● 三七互娱 ● 世纪华通 ● 雷霆游戏...● 睿琪软件 ● 点点互动…",
@@ -20930,20 +21387,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-68819d78a7b74ca2",
+      "id": "maimai-5b0457c5d5ca7779",
       "platform": "脉脉",
-      "title": "● 三七互娱 ● 世纪华通 ● 雷霆游戏...● 睿琪软件 ● 点点互动…",
-      "summary": "刘武华·扬帆出海创始人兼CEO · 2 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "title": "华为节后开面 烽火二面结束 美的投晚了无面 吉比特简历挂...美团简历挂…",
+      "summary": "王迪壬·华为Java开发工程师 · 1 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-10-11 09:25",
+      "time": "2024-10-09 09:30",
       "tags": [
         "脉脉",
-        "实名",
-        "雷霆游戏"
+        "吉比特"
       ],
       "category": "脉脉",
-      "topic": "理念价值观",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -20966,19 +21422,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-5b0457c5d5ca7779",
+      "id": "maimai-830115dec85ebe98",
       "platform": "脉脉",
-      "title": "华为节后开面 烽火二面结束 美的投晚了无面 吉比特简历挂...美团简历挂…",
-      "summary": "王迪壬·华为Java开发工程师 · 1 评论",
+      "title": "🚀 重装前哨 招聘专场开启！...欢迎私信，欢迎砸简历~ 更多资料vv…",
+      "summary": "依依·吉比特游戏HRBP · 1 赞 1 分享 2 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-10-09 09:30",
+      "time": "2024-09-25 11:25",
       "tags": [
         "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -21001,19 +21457,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-830115dec85ebe98",
+      "id": "maimai-920bc5bb5808ed83",
       "platform": "脉脉",
-      "title": "🚀 重装前哨 招聘专场开启！...欢迎私信，欢迎砸简历~ 更多资料vv…",
-      "summary": "依依·吉比特游戏HRBP · 1 赞 1 分享 2 评论",
+      "title": "打造出一条高增长赛道，成就了三七互娱、世纪华通、吉比特...，2024年…",
+      "summary": "韭菜财经·韭菜财经编辑 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-09-25 11:25",
+      "sentiment": "positive",
+      "time": "2024-09-25 09:41",
       "tags": [
         "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -21036,19 +21492,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-920bc5bb5808ed83",
+      "id": "maimai-2f5497ddb12fae81",
       "platform": "脉脉",
-      "title": "打造出一条高增长赛道，成就了三七互娱、世纪华通、吉比特...，2024年…",
-      "summary": "韭菜财经·韭菜财经编辑 · 1 赞",
+      "title": "#吉比特重装前哨招聘",
+      "summary": "melo·吉比特游戏HRBP · 4 赞 1 分享 7 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "positive",
-      "time": "2024-09-25 09:41",
+      "sentiment": "neutral",
+      "time": "2024-09-24 21:14",
       "tags": [
         "脉脉",
+        "实名",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -21062,24 +21519,6 @@ window.MONITOR_DATA = {
       "time": "2024-09-24 21:14",
       "tags": [
         "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-2f5497ddb12fae81",
-      "platform": "脉脉",
-      "title": "#吉比特重装前哨招聘",
-      "summary": "melo·吉比特游戏HRBP · 4 赞 1 分享 7 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-09-24 21:14",
-      "tags": [
-        "脉脉",
-        "实名",
         "吉比特"
       ],
       "category": "脉脉",
@@ -21125,23 +21564,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-f5a39db7b95ee8c5",
-      "platform": "脉脉",
-      "title": "hi 盆友们，预祝大家中秋节快乐呢 今年公司月饼...🥮一如既往地 #…",
-      "summary": "依依·吉比特游戏HRBP · 2 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-09-12 15:00",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-cfc31ec650579bc8",
       "platform": "脉脉",
       "title": "hi 盆友们，预祝大家中秋节快乐呢 今年公司月饼...🥮一如既往地 #…",
@@ -21152,6 +21574,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-f5a39db7b95ee8c5",
+      "platform": "脉脉",
+      "title": "hi 盆友们，预祝大家中秋节快乐呢 今年公司月饼...🥮一如既往地 #…",
+      "summary": "依依·吉比特游戏HRBP · 2 赞",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-09-12 15:00",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -21178,24 +21617,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-04486aea891a4c12",
-      "platform": "脉脉",
-      "title": "吉比特雷霆游戏近期美术需求大爆发，正在看机会的美术大佬们看过来哦...",
-      "summary": "Richard·雷霆游戏产品运营 · 2 赞 2 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-09-11 15:07",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-44a2d3c96667693e",
       "platform": "脉脉",
       "title": "吉比特雷霆游戏近期美术需求大爆发，正在看机会的美术大佬们看过来哦...",
@@ -21215,20 +21636,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-3e0ed235fbca8d3d",
+      "id": "maimai-04486aea891a4c12",
       "platform": "脉脉",
-      "title": "吉比特雷霆游戏9月热招岗位来啦，程序、策划...",
-      "summary": "Richard·雷霆游戏产品运营 · 4 赞",
+      "title": "吉比特雷霆游戏近期美术需求大爆发，正在看机会的美术大佬们看过来哦...",
+      "summary": "Richard·雷霆游戏产品运营 · 2 赞 2 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-09-11 14:59",
+      "time": "2024-09-11 15:07",
       "tags": [
         "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -21243,6 +21664,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-3e0ed235fbca8d3d",
+      "platform": "脉脉",
+      "title": "吉比特雷霆游戏9月热招岗位来啦，程序、策划...",
+      "summary": "Richard·雷霆游戏产品运营 · 4 赞",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-09-11 14:59",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -21270,24 +21709,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-a036636046e113c4",
-      "platform": "脉脉",
-      "title": "吉比特董事长：游戏行业正陷入一种「卷透了之后的迷茫...公司董事长兼总经…",
-      "summary": "Ken·速得伯信息Managing consultant · 4 赞 3 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-09-10 10:44",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-a3806b3db1b40bf6",
       "platform": "脉脉",
       "title": "吉比特董事长：游戏行业正陷入一种「卷透了之后的迷茫...」 吉比特今日（…",
@@ -21299,6 +21720,24 @@ window.MONITOR_DATA = {
         "脉脉",
         "实名",
         "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-a036636046e113c4",
+      "platform": "脉脉",
+      "title": "吉比特董事长：游戏行业正陷入一种「卷透了之后的迷茫...公司董事长兼总经…",
+      "summary": "Ken·速得伯信息Managing consultant · 4 赞 3 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-09-10 10:44",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
       ],
       "category": "脉脉",
       "topic": "公司综合",
@@ -21327,17 +21766,17 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-242878f7ad867baf",
+      "id": "maimai-debb7a523cde3fa0",
       "platform": "脉脉",
-      "title": "4 【北京深圳广州上海长沙香港]途游游戏...5[深圳厦门]吉比特&雷霆…",
+      "title": "北京深圳广州上海长沙香港]途游游戏 5[深圳厦门]吉比特...",
       "summary": "AI招聘外包出海唐格·AA投资（vc机构）投后顾问&IR负责人 · 1 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
       "time": "2024-09-09 23:06",
       "tags": [
         "脉脉",
-        "吉比特",
-        "雷霆游戏"
+        "实名",
+        "吉比特"
       ],
       "category": "脉脉",
       "topic": "招聘求职",
@@ -21364,38 +21803,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-debb7a523cde3fa0",
+      "id": "maimai-242878f7ad867baf",
       "platform": "脉脉",
-      "title": "北京深圳广州上海长沙香港]途游游戏 5[深圳厦门]吉比特...",
+      "title": "4 【北京深圳广州上海长沙香港]途游游戏...5[深圳厦门]吉比特&雷霆…",
       "summary": "AI招聘外包出海唐格·AA投资（vc机构）投后顾问&IR负责人 · 1 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-09-09 23:06",
-      "tags": [
-        "脉脉",
-        "实名",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-b421f094ccbf7622",
-      "platform": "脉脉",
-      "title": "这里投递：hr.g-bits.com",
-      "summary": "季新波·吉比特游戏HR · 5 赞 2 分享",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-09-06 18:19",
+      "time": "2024-09-09 23:06",
       "tags": [
         "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -21418,13 +21839,13 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-246ce7ae17bd6ce9",
+      "id": "maimai-b421f094ccbf7622",
       "platform": "脉脉",
-      "title": "众多新项目新需求！欢迎来投递，join.g-bits.com!",
-      "summary": "季新波·吉比特游戏HR · 4 赞 2 分享 1 评论",
+      "title": "这里投递：hr.g-bits.com",
+      "summary": "季新波·吉比特游戏HR · 5 赞 2 分享",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-09-06 11:31",
+      "time": "2024-09-06 18:19",
       "tags": [
         "脉脉",
         "吉比特",
@@ -21447,6 +21868,24 @@ window.MONITOR_DATA = {
         "脉脉",
         "实名",
         "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-246ce7ae17bd6ce9",
+      "platform": "脉脉",
+      "title": "众多新项目新需求！欢迎来投递，join.g-bits.com!",
+      "summary": "季新波·吉比特游戏HR · 4 赞 2 分享 1 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-09-06 11:31",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
       ],
       "category": "脉脉",
       "topic": "公司综合",
@@ -21510,6 +21949,23 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-b38f728aa30eb767",
+      "platform": "脉脉",
+      "title": "米哈游#叠纸#鹰角#4399#库洛#乐元素#吉比特...",
+      "summary": "土豆泥·莉莉丝游戏研发工程师 · 2 赞 3 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-08-27 20:13",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "maimai-37273823df85edd9",
       "platform": "脉脉",
       "title": "米哈游#叠纸#鹰角#4399#库洛#乐元素#吉比特...",
@@ -21528,19 +21984,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-b38f728aa30eb767",
+      "id": "maimai-81da3c28d8fcfcc6",
       "platform": "脉脉",
-      "title": "米哈游#叠纸#鹰角#4399#库洛#乐元素#吉比特...",
-      "summary": "土豆泥·莉莉丝游戏研发工程师 · 2 赞 3 评论",
+      "title": "游戏测试工程师(吉比特)-秋招",
+      "summary": "凯文·钛动科技后端开发工程师 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-08-27 20:13",
+      "time": "2024-08-23 11:34",
       "tags": [
         "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -21563,41 +22019,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-81da3c28d8fcfcc6",
-      "platform": "脉脉",
-      "title": "游戏测试工程师(吉比特)-秋招",
-      "summary": "凯文·钛动科技后端开发工程师 · 1 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-08-23 11:34",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-e227959d5bfa701e",
-      "platform": "脉脉",
-      "title": "浙版传媒涨超5%，迅游科技、顺网科技、中青宝、吉比特等跟涨...这还仅仅…",
-      "summary": "互联网那些事·南京那些事文化传媒有限公司品牌主理人 · 1 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-08-20 16:09",
-      "tags": [
-        "脉脉",
-        "实名",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-18e4fe4f440a6fe5",
       "platform": "脉脉",
       "title": "浙版传媒涨超5%，迅游科技、顺网科技、中青宝、吉比特等跟涨...这还仅仅…",
@@ -21615,13 +22036,13 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-093b96cf1c90f276",
+      "id": "maimai-e227959d5bfa701e",
       "platform": "脉脉",
-      "title": "米哈游#叠纸#鹰角#4399#库洛#乐元素#吉比特...",
-      "summary": "土豆泥·莉莉丝游戏研发工程师 · 5 赞 4 评论",
+      "title": "浙版传媒涨超5%，迅游科技、顺网科技、中青宝、吉比特等跟涨...这还仅仅…",
+      "summary": "互联网那些事·南京那些事文化传媒有限公司品牌主理人 · 1 赞",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-08-17 00:59",
+      "time": "2024-08-20 16:09",
       "tags": [
         "脉脉",
         "实名",
@@ -21650,20 +22071,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-7426e24885ae40ad",
+      "id": "maimai-093b96cf1c90f276",
       "platform": "脉脉",
-      "title": "吉比特校招开始啦，欢迎投递！...",
-      "summary": "郑松月·厦门吉比特网络技术股份有限公司HRBP · 5 赞",
+      "title": "米哈游#叠纸#鹰角#4399#库洛#乐元素#吉比特...",
+      "summary": "土豆泥·莉莉丝游戏研发工程师 · 5 赞 4 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-08-15 08:57",
+      "time": "2024-08-17 00:59",
       "tags": [
         "脉脉",
         "实名",
         "吉比特"
       ],
       "category": "脉脉",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -21685,20 +22106,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-7a0553ecd3973f35",
+      "id": "maimai-7426e24885ae40ad",
       "platform": "脉脉",
-      "title": "【企业介绍】吉比特&雷霆游戏，研运一体的一家上市游戏公司...cry》《…",
-      "summary": "X · 2 评论",
+      "title": "吉比特校招开始啦，欢迎投递！...",
+      "summary": "郑松月·厦门吉比特网络技术股份有限公司HRBP · 5 赞",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-08-13 21:00",
+      "time": "2024-08-15 08:57",
       "tags": [
         "脉脉",
-        "吉比特",
-        "雷霆游戏"
+        "实名",
+        "吉比特"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -21713,6 +22134,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-7a0553ecd3973f35",
+      "platform": "脉脉",
+      "title": "【企业介绍】吉比特&雷霆游戏，研运一体的一家上市游戏公司...cry》《…",
+      "summary": "X · 2 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-08-13 21:00",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -21740,6 +22179,24 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
+      "id": "maimai-6152b176a3dc82c3",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏有大量招聘需求，在研项目多多...",
+      "summary": "Violet 小秋·吉比特游戏HR · 6 赞 1 分享 3 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-08-09 18:10",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
       "id": "maimai-23501827663dc0ad",
       "platform": "脉脉",
       "title": "吉比特&雷霆游戏有大量招聘需求，在研项目多多...",
@@ -21759,17 +22216,17 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-6152b176a3dc82c3",
+      "id": "maimai-f9ee0650d039208a",
       "platform": "脉脉",
-      "title": "吉比特&雷霆游戏有大量招聘需求，在研项目多多...",
-      "summary": "Violet 小秋·吉比特游戏HR · 6 赞 1 分享 3 评论",
+      "title": "新的一年，吉比特2025秋招启动！",
+      "summary": "季新波·吉比特游戏HR · 4 赞 1 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-08-09 18:10",
+      "time": "2024-08-08 09:06",
       "tags": [
         "脉脉",
-        "吉比特",
-        "雷霆游戏"
+        "实名",
+        "吉比特"
       ],
       "category": "脉脉",
       "topic": "招聘求职",
@@ -21786,24 +22243,6 @@ window.MONITOR_DATA = {
       "time": "2024-08-08 09:06",
       "tags": [
         "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-f9ee0650d039208a",
-      "platform": "脉脉",
-      "title": "新的一年，吉比特2025秋招启动！",
-      "summary": "季新波·吉比特游戏HR · 4 赞 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-08-08 09:06",
-      "tags": [
-        "脉脉",
-        "实名",
         "吉比特"
       ],
       "category": "脉脉",
@@ -21831,23 +22270,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-a4dbaa98bef06d7e",
-      "platform": "脉脉",
-      "title": "胡莱游戏： 其余：腾讯，三七，Dena， 冰川...，中手游，吉比特，雷…",
-      "summary": "邹燕翔·君和佳仕（北京）企业管理咨询有限责任公司猎头合伙人",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-07-17 10:59",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "经营管理",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-2ba38f46ab5b5aaa",
       "platform": "脉脉",
       "title": "胡莱游戏： 其余：腾讯，三七，Dena， 冰川...，中手游，吉比特，雷…",
@@ -21858,6 +22280,23 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "经营管理",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-a4dbaa98bef06d7e",
+      "platform": "脉脉",
+      "title": "胡莱游戏： 其余：腾讯，三七，Dena， 冰川...，中手游，吉比特，雷…",
+      "summary": "邹燕翔·君和佳仕（北京）企业管理咨询有限责任公司猎头合伙人",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-07-17 10:59",
+      "tags": [
+        "脉脉",
         "吉比特"
       ],
       "category": "脉脉",
@@ -21903,24 +22342,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-8d65e29d7831878f",
-      "platform": "脉脉",
-      "title": "#雷霆游戏自研招聘...最近公司有两个游戏自研项目（出海休闲）...#叠…",
-      "summary": "依依·吉比特游戏HRBP · 1 赞 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-06-25 18:16",
-      "tags": [
-        "脉脉",
-        "雷霆游戏",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-7bfdb832e8734c57",
       "platform": "脉脉",
       "title": "#雷霆游戏自研招聘...最近公司有两个游戏自研项目（出海休闲）...#叠…",
@@ -21939,20 +22360,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-ee1e43a90391da10",
+      "id": "maimai-8d65e29d7831878f",
       "platform": "脉脉",
-      "title": "#吉比特...#雷霆游戏",
-      "summary": "依依·吉比特游戏HRBP · 1 评论",
+      "title": "#雷霆游戏自研招聘...最近公司有两个游戏自研项目（出海休闲）...#叠…",
+      "summary": "依依·吉比特游戏HRBP · 1 赞 1 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-06-20 11:29",
+      "time": "2024-06-25 18:16",
       "tags": [
         "脉脉",
-        "吉比特",
-        "雷霆游戏"
+        "雷霆游戏",
+        "吉比特"
       ],
       "category": "脉脉",
-      "topic": "公司综合",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -21976,20 +22397,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-7a3f53f1462c5e4d",
+      "id": "maimai-ee1e43a90391da10",
       "platform": "脉脉",
-      "title": "吉比特雷霆游戏6月热招岗位来啦，程序、策划...",
-      "summary": "Richard·雷霆游戏产品运营 · 1 赞 7 评论",
+      "title": "#吉比特...#雷霆游戏",
+      "summary": "依依·吉比特游戏HRBP · 1 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-06-13 10:12",
+      "time": "2024-06-20 11:29",
       "tags": [
         "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "招聘求职",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -22013,11 +22434,47 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-6",
+      "id": "maimai-7a3f53f1462c5e4d",
+      "platform": "脉脉",
+      "title": "吉比特雷霆游戏6月热招岗位来啦，程序、策划...",
+      "summary": "Richard·雷霆游戏产品运营 · 1 赞 7 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-06-13 10:12",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-MjE1MDYvMjkzNDIwMjg5",
+      "platform": "脉脉",
+      "title": "$吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么 ...",
+      "summary": "吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么吉比特不能把一念逍遥和鬼谷八荒的吸收合并，开发一个“塔瑞斯世界”级别的游仙游戏，老搞一些 ...",
+      "url": "https://xueqiu.com/2120621506/293420289",
+      "sentiment": "neutral",
+      "time": "2024-06-11 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-MjE1MDYvMjkzNDIwMjg5",
       "platform": "牛客",
       "title": "$吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么 ...",
       "summary": "吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么吉比特不能把一念逍遥和鬼谷八荒的吸收合并，开发一个“塔瑞斯世界”级别的游仙游戏，老搞一些 ...",
-      "url": "https://www.google.com/goto?url=CAESZAHEIkXXcXd_tgsDwFWTWeTXq4mVnTYehgG3z2Uanab9WvliqBZnrfvziRep6FwjRMHgQbbMnCHDnnaBUvNEeycM5TfoUEd4XvODpRQ_wITzySUC2l1a4sPPd_isZwTG8D0EHn4",
+      "url": "https://xueqiu.com/2120621506/293420289",
       "sentiment": "neutral",
       "time": "2024-06-11 00:00",
       "tags": [
@@ -22025,8 +22482,6 @@ window.MONITOR_DATA = {
         "吉比特",
         "雷霆游戏"
       ],
-      "lastChange": "2026-11-06 16:27",
-      "changeNote": "标题、摘要有更新",
       "category": "牛客",
       "topic": "产品游戏",
       "section": "舆情",
@@ -22052,11 +22507,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-MjE1MDYvMjkzNDIwMjg5",
+      "id": "nowcoder-6",
       "platform": "牛客",
       "title": "$吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么 ...",
       "summary": "吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么吉比特不能把一念逍遥和鬼谷八荒的吸收合并，开发一个“塔瑞斯世界”级别的游仙游戏，老搞一些 ...",
-      "url": "https://xueqiu.com/2120621506/293420289",
+      "url": "https://www.google.com/goto?url=CAESZAHEIkXXcXd_tgsDwFWTWeTXq4mVnTYehgG3z2Uanab9WvliqBZnrfvziRep6FwjRMHgQbbMnCHDnnaBUvNEeycM5TfoUEd4XvODpRQ_wITzySUC2l1a4sPPd_isZwTG8D0EHn4",
       "sentiment": "neutral",
       "time": "2024-06-11 00:00",
       "tags": [
@@ -22064,25 +22519,9 @@ window.MONITOR_DATA = {
         "吉比特",
         "雷霆游戏"
       ],
+      "lastChange": "2026-11-06 16:27",
+      "changeNote": "标题、摘要有更新",
       "category": "牛客",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-MjE1MDYvMjkzNDIwMjg5",
-      "platform": "脉脉",
-      "title": "$吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么 ...",
-      "summary": "吉比特(SH603444)$ 鬼谷八荒是雷霆游戏代理的？为什么吉比特不能把一念逍遥和鬼谷八荒的吸收合并，开发一个“塔瑞斯世界”级别的游仙游戏，老搞一些 ...",
-      "url": "https://xueqiu.com/2120621506/293420289",
-      "sentiment": "neutral",
-      "time": "2024-06-11 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
@@ -22106,24 +22545,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-df581aad981a7c9c",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏厦门国风扁平在研项目美术岗位...餐饮补贴；休假制度；每…",
-      "summary": "郑松月·厦门吉比特网络技术股份有限公司HRBP · 2 赞 1 分享 4 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-05-31 10:11",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-3e0a05c8308f0a90",
       "platform": "脉脉",
       "title": "吉比特&雷霆游戏厦门国风扁平在研项目美术岗位...餐饮补贴；休假制度；每…",
@@ -22134,6 +22555,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-df581aad981a7c9c",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏厦门国风扁平在研项目美术岗位...餐饮补贴；休假制度；每…",
+      "summary": "郑松月·厦门吉比特网络技术股份有限公司HRBP · 2 赞 1 分享 4 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-05-31 10:11",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -22236,24 +22675,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-af528c1db17ac097",
-      "platform": "脉脉",
-      "title": "长期招： 海外发行制作人（欧美/日韩） 【...爆款项目或经验丰富】 中…",
-      "summary": "依依·吉比特游戏HRBP · 3 赞 1 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-04-12 20:29",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-af89cb39a9a83ed2",
       "platform": "脉脉",
       "title": "长期招： 海外发行制作人（欧美/日韩） 【...爆款项目或经验丰富】 中…",
@@ -22264,6 +22685,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-af528c1db17ac097",
+      "platform": "脉脉",
+      "title": "长期招： 海外发行制作人（欧美/日韩） 【...爆款项目或经验丰富】 中…",
+      "summary": "依依·吉比特游戏HRBP · 3 赞 1 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-04-12 20:29",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -22291,24 +22730,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-56076787894c1d1b",
-      "platform": "脉脉",
-      "title": "吉比特&雷霆游戏4月热招岗位来也！...",
-      "summary": "吉比特游戏·企业号人力资源(HR)/人事 · 4 赞 1 分享 2 评论",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
-      "sentiment": "neutral",
-      "time": "2024-04-08 13:54",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "招聘求职",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-08137091a0eb0be3",
       "platform": "脉脉",
       "title": "吉比特&雷霆游戏4月热招岗位来也！...",
@@ -22328,20 +22749,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-d716b8dd517dbb61",
+      "id": "maimai-56076787894c1d1b",
       "platform": "脉脉",
-      "title": "吉比特&雷霆游戏 所有福利看这个就够了！...",
-      "summary": "宋超·香港大宋投资有限公司高级咨询顾问 · 1 赞 2 评论",
+      "title": "吉比特&雷霆游戏4月热招岗位来也！...",
+      "summary": "吉比特游戏·企业号人力资源(HR)/人事 · 4 赞 1 分享 2 评论",
       "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
       "sentiment": "neutral",
-      "time": "2024-04-01 14:57",
+      "time": "2024-04-08 13:54",
       "tags": [
         "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
       "category": "脉脉",
-      "topic": "企业文化",
+      "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
     },
@@ -22356,6 +22777,24 @@ window.MONITOR_DATA = {
       "tags": [
         "脉脉",
         "实名",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-d716b8dd517dbb61",
+      "platform": "脉脉",
+      "title": "吉比特&雷霆游戏 所有福利看这个就够了！...",
+      "summary": "宋超·香港大宋投资有限公司高级咨询顾问 · 1 赞 2 评论",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E9%9B%B7%E9%9C%86%E6%B8%B8%E6%88%8F&highlight=true&sortby=time",
+      "sentiment": "neutral",
+      "time": "2024-04-01 14:57",
+      "tags": [
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
@@ -23040,20 +23479,55 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-pyVVRaZkdmN3FqOUdmdw",
-      "platform": "知乎",
+      "id": "nowcoder-oySEZRWFAyUEVlU3p3dw",
+      "platform": "牛客",
       "title": "吉比特公司有哪些游戏值得尝试吉比特旗下优质的游戏推荐 ...",
       "summary": "说起吉比特游戏公司这个名字大家应该比较陌生，但提到“雷霆”游戏很多玩家都知道吧，其实雷霆游戏是吉比特公司旗下的游戏品牌，出品过许多硬核耐玩的高分手 ...",
-      "url": "https://www.google.com/goto?url=CAESewHEIkXXlrfLEEc_o6MMSCkdbJ2wqfsBUnHHNyR7MkVbhWAvuQcCjc7yOaRYjHzk-rO4GTUI3K5ruzlbGChR3mtkscjD7h5ROB3V6rNwibN-_RU5X_mvQFtzhHc7BFhAXvnK22HigqoBr6SBEglXQJxzrUTZfGf7qj9Gfw",
+      "url": "https://www.google.com/goto?url=CAESewHEIkXXD04sFmPySxvX_GHNF1J84sGBHnqYovJ_AbpjywKdm-Qsqs1zsyqkqsuNXl8NBqqICHQ3gcQTseliG-OoI5TNAeodGn5dNfNzQoSTBWjosU3jLbKu98IiNlH5e6_9ypXstcj7pS984vGeS1sJ2HFQXP2PEeSzww",
       "sentiment": "neutral",
       "time": "2023-04-10 00:00",
       "tags": [
-        "知乎",
+        "牛客",
         "吉比特",
         "雷霆游戏"
       ],
-      "source": "serp",
-      "category": "知乎",
+      "category": "牛客",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-LbXZjRUZyQ3JZZmI2dFg",
+      "platform": "脉脉",
+      "title": "吉比特公司有哪些游戏值得尝试吉比特旗下优质的游戏推荐 ...",
+      "summary": "说起吉比特游戏公司这个名字大家应该比较陌生，但提到“雷霆”游戏很多玩家都知道吧，其实雷霆游戏是吉比特公司旗下的游戏品牌，出品过许多硬核耐玩的高分手 ...",
+      "url": "https://www.google.com/goto?url=CAESegHEIkXXh2m4fmMfoluTerBnfGgOddFmD0gjpaukYiQV3QWFJQ6X1ahb9KfBysmV0EZJusjFL14MmmXpEwZSHdND-YYclKVVVsMVdIc1j2YbF_bxbKk2q10pENBkkcuHiYA27U9JbSurskvGyMsvpKmvcEFrCrYfb6tX",
+      "sentiment": "neutral",
+      "time": "2023-04-10 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-FXVFBmaGp2MVc3QUxXUQ",
+      "platform": "脉脉",
+      "title": "吉比特公司有哪些游戏值得尝试吉比特旗下优质的游戏推荐 ...",
+      "summary": "说起吉比特游戏公司这个名字大家应该比较陌生，但提到“雷霆”游戏很多玩家都知道吧，其实雷霆游戏是吉比特公司旗下的游戏品牌，出品过许多硬核耐玩的高分手 ...",
+      "url": "https://www.google.com/goto?url=CAESewHEIkXXGrRF2X1iSXNJTjL71iakYuRmG895K8U-zW9dc0VVgybluHyiQQPMYBQ-SNvy4FxEZ1y0m3SK8X8Thr8rFU63_KfV1kfTLnItRz7mUoPYDJghR6F0VJjoBDUutDCi5pCXd8RQI0NpDhAuu24AWTPfhjv1W7ALWQ",
+      "sentiment": "neutral",
+      "time": "2023-04-10 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -23078,55 +23552,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-FXVFBmaGp2MVc3QUxXUQ",
-      "platform": "脉脉",
+      "id": "zhihu-pyVVRaZkdmN3FqOUdmdw",
+      "platform": "知乎",
       "title": "吉比特公司有哪些游戏值得尝试吉比特旗下优质的游戏推荐 ...",
       "summary": "说起吉比特游戏公司这个名字大家应该比较陌生，但提到“雷霆”游戏很多玩家都知道吧，其实雷霆游戏是吉比特公司旗下的游戏品牌，出品过许多硬核耐玩的高分手 ...",
-      "url": "https://www.google.com/goto?url=CAESewHEIkXXGrRF2X1iSXNJTjL71iakYuRmG895K8U-zW9dc0VVgybluHyiQQPMYBQ-SNvy4FxEZ1y0m3SK8X8Thr8rFU63_KfV1kfTLnItRz7mUoPYDJghR6F0VJjoBDUutDCi5pCXd8RQI0NpDhAuu24AWTPfhjv1W7ALWQ",
+      "url": "https://www.google.com/goto?url=CAESewHEIkXXlrfLEEc_o6MMSCkdbJ2wqfsBUnHHNyR7MkVbhWAvuQcCjc7yOaRYjHzk-rO4GTUI3K5ruzlbGChR3mtkscjD7h5ROB3V6rNwibN-_RU5X_mvQFtzhHc7BFhAXvnK22HigqoBr6SBEglXQJxzrUTZfGf7qj9Gfw",
       "sentiment": "neutral",
       "time": "2023-04-10 00:00",
       "tags": [
-        "脉脉",
+        "知乎",
         "吉比特",
         "雷霆游戏"
       ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-LbXZjRUZyQ3JZZmI2dFg",
-      "platform": "脉脉",
-      "title": "吉比特公司有哪些游戏值得尝试吉比特旗下优质的游戏推荐 ...",
-      "summary": "说起吉比特游戏公司这个名字大家应该比较陌生，但提到“雷霆”游戏很多玩家都知道吧，其实雷霆游戏是吉比特公司旗下的游戏品牌，出品过许多硬核耐玩的高分手 ...",
-      "url": "https://www.google.com/goto?url=CAESegHEIkXXh2m4fmMfoluTerBnfGgOddFmD0gjpaukYiQV3QWFJQ6X1ahb9KfBysmV0EZJusjFL14MmmXpEwZSHdND-YYclKVVVsMVdIc1j2YbF_bxbKk2q10pENBkkcuHiYA27U9JbSurskvGyMsvpKmvcEFrCrYfb6tX",
-      "sentiment": "neutral",
-      "time": "2023-04-10 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-oySEZRWFAyUEVlU3p3dw",
-      "platform": "牛客",
-      "title": "吉比特公司有哪些游戏值得尝试吉比特旗下优质的游戏推荐 ...",
-      "summary": "说起吉比特游戏公司这个名字大家应该比较陌生，但提到“雷霆”游戏很多玩家都知道吧，其实雷霆游戏是吉比特公司旗下的游戏品牌，出品过许多硬核耐玩的高分手 ...",
-      "url": "https://www.google.com/goto?url=CAESewHEIkXXD04sFmPySxvX_GHNF1J84sGBHnqYovJ_AbpjywKdm-Qsqs1zsyqkqsuNXl8NBqqICHQ3gcQTseliG-OoI5TNAeodGn5dNfNzQoSTBWjosU3jLbKu98IiNlH5e6_9ypXstcj7pS984vGeS1sJ2HFQXP2PEeSzww",
-      "sentiment": "neutral",
-      "time": "2023-04-10 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
+      "source": "serp",
+      "category": "知乎",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -23207,18 +23646,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-aC9uZXdzLzgxOC5odG1s",
-      "platform": "牛客",
+      "id": "zhihu-aC9uZXdzLzgxOC5odG1s",
+      "platform": "知乎",
       "title": "剪影风怪兽进化手游《超进化物语2》开启预约",
       "summary": "由《超进化物语》的开发团队NTFusion原班人马倾力打造，雷霆游戏代理发行的升级剪影风、开创进化卡牌新体验的全新手游《超进化物语2》今日亮相并开启预约 ...",
       "url": "https://www.g-bits.com/zh/news/818.html",
       "sentiment": "neutral",
       "time": "2023-03-17 00:00",
       "tags": [
-        "牛客",
+        "知乎",
         "雷霆游戏"
       ],
-      "category": "牛客",
+      "source": "serp",
+      "category": "知乎",
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
@@ -23241,19 +23681,18 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-aC9uZXdzLzgxOC5odG1s",
-      "platform": "知乎",
+      "id": "nowcoder-aC9uZXdzLzgxOC5odG1s",
+      "platform": "牛客",
       "title": "剪影风怪兽进化手游《超进化物语2》开启预约",
       "summary": "由《超进化物语》的开发团队NTFusion原班人马倾力打造，雷霆游戏代理发行的升级剪影风、开创进化卡牌新体验的全新手游《超进化物语2》今日亮相并开启预约 ...",
       "url": "https://www.g-bits.com/zh/news/818.html",
       "sentiment": "neutral",
       "time": "2023-03-17 00:00",
       "tags": [
-        "知乎",
+        "牛客",
         "雷霆游戏"
       ],
-      "source": "serp",
-      "category": "知乎",
+      "category": "牛客",
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
@@ -23781,64 +24220,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-xYmU1ZDkwMDA1Lmh0bWw",
-      "platform": "牛客",
-      "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
-      "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
-      "url": "https://www.leiting.com/terrace/news/news_detail_ff8080818455c1c30184981be5d90005.html",
-      "sentiment": "positive",
-      "time": "2022-11-21 00:00",
-      "tags": [
-        "牛客",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "zhihu-xYmU1ZDkwMDA1Lmh0bWw",
-      "platform": "知乎",
-      "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
-      "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
-      "url": "https://www.leiting.com/terrace/news/news_detail_ff8080818455c1c30184981be5d90005.html",
-      "sentiment": "positive",
-      "time": "2022-11-21 00:00",
-      "tags": [
-        "知乎",
-        "雷霆游戏"
-      ],
-      "source": "serp",
-      "category": "知乎",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "zhihu-b1B4Z2RKeXdpcFUzMjY5",
-      "platform": "知乎",
-      "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
-      "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
-      "url": "/goto?url=CAESkQEB6zswFcQNPBnTTlyTeCw6uExRVmiJURZIBoyxREnFZxXVzemn1Ki0SFzU0SbxyNOu82ddRRjEUTa4Kj2CTe1XClzDoj2jF8Qy2eUj8AG-NgsIXd4-e2FkreKc44-57Vo_eWCDksncyZpTGFR4rLjXGert7dPo1f-IbGv2v5r_SnBGq_xaSoPxgdJywipU3269",
-      "sentiment": "positive",
-      "time": "2022-11-21 00:00",
-      "tags": [
-        "知乎",
-        "雷霆游戏"
-      ],
-      "source": "serp",
-      "category": "知乎",
-      "topic": "企业文化",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-MlVCTl8tNV9MV1pVRlhC",
+      "id": "maimai-xYmU1ZDkwMDA1Lmh0bWw",
       "platform": "脉脉",
       "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
       "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
-      "url": "/goto?url=CAESkQEB6zswFYZqv4BNv6FEafWBQv7pA1CsHObGk4urFj5FwHkrU6OcaygnHiwxVAkqx9h7QaWn0JvF-dzLTe4dS5LasX04ma4ciRY3vqoZt4x44rGj5JIU8ZoNfISAcs7myPj2eyQQTaOCjyUyBNRDPZEP9RyjXl6-t7KkXaldKsFY4iOr3Fqnv2UBN_-5_LWZUFXB",
+      "url": "https://www.leiting.com/terrace/news/news_detail_ff8080818455c1c30184981be5d90005.html",
       "sentiment": "positive",
       "time": "2022-11-21 00:00",
       "tags": [
@@ -23868,11 +24254,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-xYmU1ZDkwMDA1Lmh0bWw",
+      "id": "maimai-MlVCTl8tNV9MV1pVRlhC",
       "platform": "脉脉",
       "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
       "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
-      "url": "https://www.leiting.com/terrace/news/news_detail_ff8080818455c1c30184981be5d90005.html",
+      "url": "/goto?url=CAESkQEB6zswFYZqv4BNv6FEafWBQv7pA1CsHObGk4urFj5FwHkrU6OcaygnHiwxVAkqx9h7QaWn0JvF-dzLTe4dS5LasX04ma4ciRY3vqoZt4x44rGj5JIU8ZoNfISAcs7myPj2eyQQTaOCjyUyBNRDPZEP9RyjXl6-t7KkXaldKsFY4iOr3Fqnv2UBN_-5_LWZUFXB",
       "sentiment": "positive",
       "time": "2022-11-21 00:00",
       "tags": [
@@ -23880,6 +24266,59 @@ window.MONITOR_DATA = {
         "雷霆游戏"
       ],
       "category": "脉脉",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "zhihu-b1B4Z2RKeXdpcFUzMjY5",
+      "platform": "知乎",
+      "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
+      "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
+      "url": "/goto?url=CAESkQEB6zswFcQNPBnTTlyTeCw6uExRVmiJURZIBoyxREnFZxXVzemn1Ki0SFzU0SbxyNOu82ddRRjEUTa4Kj2CTe1XClzDoj2jF8Qy2eUj8AG-NgsIXd4-e2FkreKc44-57Vo_eWCDksncyZpTGFR4rLjXGert7dPo1f-IbGv2v5r_SnBGq_xaSoPxgdJywipU3269",
+      "sentiment": "positive",
+      "time": "2022-11-21 00:00",
+      "tags": [
+        "知乎",
+        "雷霆游戏"
+      ],
+      "source": "serp",
+      "category": "知乎",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "zhihu-xYmU1ZDkwMDA1Lmh0bWw",
+      "platform": "知乎",
+      "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
+      "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
+      "url": "https://www.leiting.com/terrace/news/news_detail_ff8080818455c1c30184981be5d90005.html",
+      "sentiment": "positive",
+      "time": "2022-11-21 00:00",
+      "tags": [
+        "知乎",
+        "雷霆游戏"
+      ],
+      "source": "serp",
+      "category": "知乎",
+      "topic": "企业文化",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-xYmU1ZDkwMDA1Lmh0bWw",
+      "platform": "牛客",
+      "title": "雷霆新动作！雷霆游戏会员强势来袭，专属福利大放送！",
+      "summary": "激活成为雷霆游戏会员，通过登陆游戏等活跃游戏行为，可以获得抽奖机会，中奖率100%，有机会赢Iphone14！同时，为回馈用户，有超10款雷霆游戏提供会员日 ...",
+      "url": "https://www.leiting.com/terrace/news/news_detail_ff8080818455c1c30184981be5d90005.html",
+      "sentiment": "positive",
+      "time": "2022-11-21 00:00",
+      "tags": [
+        "牛客",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
       "topic": "企业文化",
       "section": "舆情",
       "pushable": true
@@ -23938,23 +24377,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-WlV5N2ZVc280RlYxZVRR",
-      "platform": "脉脉",
-      "title": "大公司的朋友圈--网易、鹰角等八家公司的游戏投资版图",
-      "summary": "三、投资员工搞副业--吉比特雷霆的朋友圈. 吉比特雷霆*是国内投资比较活跃 ... 吉比特前员工，这在流动性大，又竞业泛滥的游戏行业不太常见。吉 ...",
-      "url": "https://maimai.cn/article/detail?fid\\u003d1759850598\\u0026efid\\u003d7LLgGnUZUy7fUso4FV1eTQ",
-      "sentiment": "neutral",
-      "time": "2022-11-11 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-1759850598",
       "platform": "脉脉",
       "title": "大公司的朋友圈--网易、鹰角等八家公司的游戏投资版图",
@@ -23968,6 +24390,23 @@ window.MONITOR_DATA = {
       ],
       "lastChange": "2026-09-13 14:43",
       "changeNote": "摘要有更新",
+      "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-WlV5N2ZVc280RlYxZVRR",
+      "platform": "脉脉",
+      "title": "大公司的朋友圈--网易、鹰角等八家公司的游戏投资版图",
+      "summary": "三、投资员工搞副业--吉比特雷霆的朋友圈. 吉比特雷霆*是国内投资比较活跃 ... 吉比特前员工，这在流动性大，又竞业泛滥的游戏行业不太常见。吉 ...",
+      "url": "https://maimai.cn/article/detail?fid\\u003d1759850598\\u0026efid\\u003d7LLgGnUZUy7fUso4FV1eTQ",
+      "sentiment": "neutral",
+      "time": "2022-11-11 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
       "category": "脉脉",
       "topic": "公司综合",
       "section": "舆情",
@@ -24082,23 +24521,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-230f733a7e406e14",
-      "platform": "脉脉",
-      "title": "一次可以投递四家游戏公司：真有趣、勇仕网络、极致游戏、吉比特...",
-      "summary": "吉比特游戏·企业号人力资源(HR)/人事 · 3 赞",
-      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true",
-      "sentiment": "neutral",
-      "time": "2022-10-24 20:48",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-1fb4a49cce1a547d",
       "platform": "脉脉",
       "title": "厦门四家游戏公司联合校招启动，动动手指，一次可以投递四家游戏公司...：…",
@@ -24113,6 +24535,23 @@ window.MONITOR_DATA = {
       ],
       "category": "脉脉",
       "topic": "招聘求职",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-230f733a7e406e14",
+      "platform": "脉脉",
+      "title": "一次可以投递四家游戏公司：真有趣、勇仕网络、极致游戏、吉比特...",
+      "summary": "吉比特游戏·企业号人力资源(HR)/人事 · 3 赞",
+      "url": "https://maimai.cn/web/search_center?type=feed&query=%E5%90%89%E6%AF%94%E7%89%B9&highlight=true",
+      "sentiment": "neutral",
+      "time": "2022-10-24 20:48",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "category": "脉脉",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -24840,11 +25279,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-Uk1jd281VGpEeEM5Y1BR",
+      "id": "maimai-1691580146",
       "platform": "脉脉",
       "title": "《一念逍遥》发行负责人宗亚琴：从概念到设计，国风仙侠手游 ...",
       "summary": "在国风游戏产业论坛上，吉比特雷霆游戏《一念逍遥》发行负责人宗亚琴发表了《从概念到设计，国风仙侠手游的修仙之路》的演讲。",
-      "url": "https://maimai.cn/article/detail?fid\\u003d1691580146\\u0026efid\\u003dSIn24ffRMcwo5TjDxC9cPQ",
+      "url": "https://maimai.cn/article/detail?fid=1691580146&efid=SIn24ffRMcwo5TjDxC9cPQ",
       "sentiment": "neutral",
       "time": "2021-12-16 00:00",
       "tags": [
@@ -24858,11 +25297,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-1691580146",
+      "id": "maimai-Uk1jd281VGpEeEM5Y1BR",
       "platform": "脉脉",
       "title": "《一念逍遥》发行负责人宗亚琴：从概念到设计，国风仙侠手游 ...",
       "summary": "在国风游戏产业论坛上，吉比特雷霆游戏《一念逍遥》发行负责人宗亚琴发表了《从概念到设计，国风仙侠手游的修仙之路》的演讲。",
-      "url": "https://maimai.cn/article/detail?fid=1691580146&efid=SIn24ffRMcwo5TjDxC9cPQ",
+      "url": "https://maimai.cn/article/detail?fid\\u003d1691580146\\u0026efid\\u003dSIn24ffRMcwo5TjDxC9cPQ",
       "sentiment": "neutral",
       "time": "2021-12-16 00:00",
       "tags": [
@@ -24929,25 +25368,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-1677318801",
-      "platform": "脉脉",
-      "title": "吉比特技术中心自研编程语言介绍",
-      "summary": "沈予卿，吉比特技术中心负责人，《一念逍遥》制作人。 从高中就开始用文曲星摸索编程到如今与团队自研编程语言，是一名有着一头乌黑浓密的秀发、不爱 ...",
-      "url": "https://maimai.cn/article/detail?fid=1677318801&efid=EY6VzA9ZlRoZns94_2JCbg",
-      "sentiment": "neutral",
-      "time": "2021-10-29 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "lastChange": "2026-07-31 13:04",
-      "changeNote": "摘要有更新",
-      "category": "脉脉",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-WmxSb1puczk0XzJKQ2Jn",
       "platform": "脉脉",
       "title": "吉比特技术中心自研编程语言介绍",
@@ -24960,6 +25380,25 @@ window.MONITOR_DATA = {
         "吉比特"
       ],
       "lastChange": "2026-08-17 10:45",
+      "changeNote": "摘要有更新",
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-1677318801",
+      "platform": "脉脉",
+      "title": "吉比特技术中心自研编程语言介绍",
+      "summary": "沈予卿，吉比特技术中心负责人，《一念逍遥》制作人。 从高中就开始用文曲星摸索编程到如今与团队自研编程语言，是一名有着一头乌黑浓密的秀发、不爱 ...",
+      "url": "https://maimai.cn/article/detail?fid=1677318801&efid=EY6VzA9ZlRoZns94_2JCbg",
+      "sentiment": "neutral",
+      "time": "2021-10-29 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "lastChange": "2026-07-31 13:04",
       "changeNote": "摘要有更新",
       "category": "脉脉",
       "topic": "产品游戏",
@@ -25101,11 +25540,29 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-hwP3RpZD0yNjkyMDI4Nw",
-      "platform": "牛客",
+      "id": "maimai-hwP3RpZD0yNjkyMDI4Nw",
+      "platform": "脉脉",
       "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
       "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
       "url": "https://ngabbs.com/read.php?tid=26920287",
+      "sentiment": "neutral",
+      "time": "2021-05-26 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-9pdG1XVjhkejNsV3MxVg",
+      "platform": "牛客",
+      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
+      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
+      "url": "https://www.google.com/goto?url=CAESZQHEIkXXlzu_RYpX_iPhtLSWAXYj80zA2g40UTS8aTWo8Xo3wIVsfgU9ub0rQEPJV05jcHFLmjBIZQqmK7M_4TglLyMSkXczE4C6i6SG4Z3JjhGUXbly6tcSrOitmWV8dz3lWs1V",
       "sentiment": "neutral",
       "time": "2021-05-26 00:00",
       "tags": [
@@ -25119,11 +25576,65 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-hwP3RpZD0yNjkyMDI4Nw",
+      "id": "maimai-VzRJam5SZkZFa2phaEpV",
+      "platform": "脉脉",
+      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
+      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
+      "url": "https://www.google.com/goto?url=CAESZAHEIkXXv2dzpz3wFF1977lnvJLBYFFj-yWs-ky6-mQShIgDdHpbE4EGX2l0Ybuaz_kB0Hdl7_NR-EVcBJfJZRa-d_TpYA9qXAbyWYAQaUtgEW1D3BOVdMhtW4IjnRfFEkjahJU",
+      "sentiment": "neutral",
+      "time": "2021-05-26 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-FDRmhJbU1FM29ZdkVCdw",
+      "platform": "牛客",
+      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
+      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
+      "url": "https://www.google.com/goto?url=CAESZQHEIkXXv-eqBZtVs_Ec9rD80tiJQ_QNX8xLH9_VwMo-K1sA4aI0cut0IH7g2CKUn1t2rgN5Psk3XCiKT5pvaNqg8Xgx7IqIDBElSPE9IOUyQhRSy0wN_XGjvqCFhImME3oYvEBw",
+      "sentiment": "neutral",
+      "time": "2021-05-26 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-5qX3dMX1FpT0NWV09MMA",
+      "platform": "脉脉",
+      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
+      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
+      "url": "https://www.google.com/goto?url=CAESZQHEIkXX7pfUWx0ViYE1DkzOcCgtS5g0GydyayuLgbDjSMuG7wZG7RWssZdE_W1ehb14xPSJBXecvWKKpTqsxFPUuAbUC9r0o4hzLwgyYhSvaQH_iR5ycTeeENj_wL_QiOCVWOL0",
+      "sentiment": "neutral",
+      "time": "2021-05-26 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "zhihu-EwQzdDMExzYk1XOHJpNg",
       "platform": "知乎",
       "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
       "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
-      "url": "https://ngabbs.com/read.php?tid=26920287",
+      "url": "https://www.google.com/goto?url=CAESZQHEIkXXSRLr6gYSgTHnTct8XUaow-uH7fy0AzVdvfwceil2GWLB0rb7yf4SnY0a3xUBrJC-PlpnTTdLnpzjwlmRuW46AaAvF2hHV2OfhSQ5AgDuTmECQJo0_10C7C0LsbMW8ri6",
       "sentiment": "neutral",
       "time": "2021-05-26 00:00",
       "tags": [
@@ -25156,11 +25667,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-EwQzdDMExzYk1XOHJpNg",
+      "id": "zhihu-hwP3RpZD0yNjkyMDI4Nw",
       "platform": "知乎",
       "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
       "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
-      "url": "https://www.google.com/goto?url=CAESZQHEIkXXSRLr6gYSgTHnTct8XUaow-uH7fy0AzVdvfwceil2GWLB0rb7yf4SnY0a3xUBrJC-PlpnTTdLnpzjwlmRuW46AaAvF2hHV2OfhSQ5AgDuTmECQJo0_10C7C0LsbMW8ri6",
+      "url": "https://ngabbs.com/read.php?tid=26920287",
       "sentiment": "neutral",
       "time": "2021-05-26 00:00",
       "tags": [
@@ -25175,91 +25686,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-5qX3dMX1FpT0NWV09MMA",
-      "platform": "脉脉",
-      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
-      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
-      "url": "https://www.google.com/goto?url=CAESZQHEIkXX7pfUWx0ViYE1DkzOcCgtS5g0GydyayuLgbDjSMuG7wZG7RWssZdE_W1ehb14xPSJBXecvWKKpTqsxFPUuAbUC9r0o4hzLwgyYhSvaQH_iR5ycTeeENj_wL_QiOCVWOL0",
-      "sentiment": "neutral",
-      "time": "2021-05-26 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-FDRmhJbU1FM29ZdkVCdw",
+      "id": "nowcoder-hwP3RpZD0yNjkyMDI4Nw",
       "platform": "牛客",
-      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
-      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
-      "url": "https://www.google.com/goto?url=CAESZQHEIkXXv-eqBZtVs_Ec9rD80tiJQ_QNX8xLH9_VwMo-K1sA4aI0cut0IH7g2CKUn1t2rgN5Psk3XCiKT5pvaNqg8Xgx7IqIDBElSPE9IOUyQhRSy0wN_XGjvqCFhImME3oYvEBw",
-      "sentiment": "neutral",
-      "time": "2021-05-26 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-VzRJam5SZkZFa2phaEpV",
-      "platform": "脉脉",
-      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
-      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
-      "url": "https://www.google.com/goto?url=CAESZAHEIkXXv2dzpz3wFF1977lnvJLBYFFj-yWs-ky6-mQShIgDdHpbE4EGX2l0Ybuaz_kB0Hdl7_NR-EVcBJfJZRa-d_TpYA9qXAbyWYAQaUtgEW1D3BOVdMhtW4IjnRfFEkjahJU",
-      "sentiment": "neutral",
-      "time": "2021-05-26 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-9pdG1XVjhkejNsV3MxVg",
-      "platform": "牛客",
-      "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
-      "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
-      "url": "https://www.google.com/goto?url=CAESZQHEIkXXlzu_RYpX_iPhtLSWAXYj80zA2g40UTS8aTWo8Xo3wIVsfgU9ub0rQEPJV05jcHFLmjBIZQqmK7M_4TglLyMSkXczE4C6i6SG4Z3JjhGUXbly6tcSrOitmWV8dz3lWs1V",
-      "sentiment": "neutral",
-      "time": "2021-05-26 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-hwP3RpZD0yNjkyMDI4Nw",
-      "platform": "脉脉",
       "title": "[提问]吉游社和雷霆游戏是什么关系？ NGA玩家社区",
       "summary": "这两个发行商都是吉比特公司的，有什么区别吗为什么奇葩战斗家、异化之地一开始归属于吉游社，后来发行商会换成雷霆游戏呢？ 吉游社 雷霆游戏 ...",
       "url": "https://ngabbs.com/read.php?tid=26920287",
       "sentiment": "neutral",
       "time": "2021-05-26 00:00",
       "tags": [
-        "脉脉",
+        "牛客",
         "吉比特",
         "雷霆游戏"
       ],
-      "category": "脉脉",
+      "category": "牛客",
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
@@ -25340,24 +25779,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-3d3cubGVpdGluZy5jb20",
-      "platform": "牛客",
-      "title": "吉比特_雷霆游戏官方网站_www.leiting.com - 名站通",
-      "summary": "雷霆游戏由一群热爱游戏的发烧友组成，以“汇聚和培养具有创新精神的人才，追求高效的工作方式，为全球用户提供差异化的产品和服务，创造和传播文娱 ...",
-      "url": "https://mingzhantong.cn/site/www.leiting.com",
-      "sentiment": "neutral",
-      "time": "2021-03-14 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "zhihu-ZXem5jdkcxbGVkLUpiUQ",
       "platform": "知乎",
       "title": "吉比特_雷霆游戏官方网站_www.leiting.com - 名站通",
@@ -25372,6 +25793,24 @@ window.MONITOR_DATA = {
       ],
       "source": "serp",
       "category": "知乎",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-3d3cubGVpdGluZy5jb20",
+      "platform": "牛客",
+      "title": "吉比特_雷霆游戏官方网站_www.leiting.com - 名站通",
+      "summary": "雷霆游戏由一群热爱游戏的发烧友组成，以“汇聚和培养具有创新精神的人才，追求高效的工作方式，为全球用户提供差异化的产品和服务，创造和传播文娱 ...",
+      "url": "https://mingzhantong.cn/site/www.leiting.com",
+      "sentiment": "neutral",
+      "time": "2021-03-14 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -25454,11 +25893,30 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-EwMGVhMTA1YjIuaHRtbA",
+      "id": "zhihu-296266186",
+      "platform": "知乎",
+      "title": "“吉比特雷霆游戏”再次重击私服，涉案金额6000余万元！",
+      "summary": "“吉比特雷霆游戏”再次重击私服，涉案金额6000余万元！ “火速升级”“低价神 ... 近日，“吉比特雷霆游戏”针对打击私服、外挂等黑产的专项行动再获 ...",
+      "url": "https://zhuanlan.zhihu.com/p/296266186",
+      "sentiment": "negative",
+      "time": "2020-11-16 00:00",
+      "tags": [
+        "知乎",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "source": "serp",
+      "category": "知乎",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-UkxiSE9JUVVQdFV4X1dR",
       "platform": "牛客",
       "title": "“吉比特雷霆游戏”再次重击私服涉案金额6000余万元",
       "summary": "在此，“吉比特雷霆游戏”严正声明：私服、外挂严重污染了游戏健康环境，不仅严重损害了《问道手游》品牌的形象和利益，也令玩家的财产无法得到保障。因此 ...",
-      "url": "https://kf.dd373.com/informationdetail/d30d67d94b8b45ff926964a00ea105b2.html",
+      "url": "https://www.google.com/goto?url=CAESiQEBxCJF1_Zx83Mxmjbw5VcD5a3oZiF2QR-Sdnem1P5ccUF1ssRadQ9MLhhIJnHBhmEJ1SmVLniKGxgHI_SmQSMvFfLaXFeOGLJQpeAKnC-v1fXCeONnEPgju98wSc1qr4s89YcFXx4rgEVyqj5IG8J47VsERaMaTn6ir5aDN12RLbHOIQUPtUx_WQ",
       "sentiment": "negative",
       "time": "2020-11-16 00:00",
       "tags": [
@@ -25491,11 +25949,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-UkxiSE9JUVVQdFV4X1dR",
+      "id": "nowcoder-EwMGVhMTA1YjIuaHRtbA",
       "platform": "牛客",
       "title": "“吉比特雷霆游戏”再次重击私服涉案金额6000余万元",
       "summary": "在此，“吉比特雷霆游戏”严正声明：私服、外挂严重污染了游戏健康环境，不仅严重损害了《问道手游》品牌的形象和利益，也令玩家的财产无法得到保障。因此 ...",
-      "url": "https://www.google.com/goto?url=CAESiQEBxCJF1_Zx83Mxmjbw5VcD5a3oZiF2QR-Sdnem1P5ccUF1ssRadQ9MLhhIJnHBhmEJ1SmVLniKGxgHI_SmQSMvFfLaXFeOGLJQpeAKnC-v1fXCeONnEPgju98wSc1qr4s89YcFXx4rgEVyqj5IG8J47VsERaMaTn6ir5aDN12RLbHOIQUPtUx_WQ",
+      "url": "https://kf.dd373.com/informationdetail/d30d67d94b8b45ff926964a00ea105b2.html",
       "sentiment": "negative",
       "time": "2020-11-16 00:00",
       "tags": [
@@ -25509,47 +25967,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-296266186",
-      "platform": "知乎",
-      "title": "“吉比特雷霆游戏”再次重击私服，涉案金额6000余万元！",
-      "summary": "“吉比特雷霆游戏”再次重击私服，涉案金额6000余万元！ “火速升级”“低价神 ... 近日，“吉比特雷霆游戏”针对打击私服、外挂等黑产的专项行动再获 ...",
-      "url": "https://zhuanlan.zhihu.com/p/296266186",
-      "sentiment": "negative",
-      "time": "2020-11-16 00:00",
-      "tags": [
-        "知乎",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "source": "serp",
-      "category": "知乎",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-11",
+      "id": "nowcoder-c3Qvd2QvbmV3cy84NDY0",
       "platform": "牛客",
-      "title": "雷霆游戏官宣代理《像素危城》，全平台预约开启",
-      "summary": "在《像素危城》中，玩家将扮演身为退役特种兵的男主角，在怪物横行的世界中，展开一场又一场割草般爽快的战斗。破碎感强烈的战斗手感、精致的动作特效反馈 ...",
-      "url": "https://www.google.com/goto?url=CAESmgEBxCJF12paO8Xmxktl8oe87N7-oSQJHnu0YXVX2OnZK7RqL-nz6EspCkI0WmCcZnuIaqVS5K-RTAfX-MEEr1QSTAHkEVvZ87MNYZ1bmap11G0-so0s7Pq12JP4qQk4FalVVC3cOYBaxXQQPHP-1PzzeO5LagHLVrl2vlN9UEKcWMML5dm0TzRYgqM6xkhuvmm4YAITmLA1HfPd",
-      "sentiment": "neutral",
-      "time": "2020-11-13 00:00",
-      "tags": [
-        "牛客",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-lZjg1OTkwMDA4Lmh0bWw",
-      "platform": "牛客",
-      "title": "雷霆游戏再次重击私服，涉案金额6000余万元！",
-      "summary": "雷霆游戏再次重击私服，涉案金额6000余万元！ ... Copyright© 2004-2026吉比特雷霆游戏. 互联网违法和不良信息举报邮箱 ...",
-      "url": "https://www.leiting.com/terrace/news/news_detail_ff80808175bf45c50175c0ef85990008.html",
+      "title": "“吉比特雷霆游戏”再次重击私服涉案金额6000余万元！",
+      "summary": "“吉比特雷霆游戏”再次重击私服涉案金额6000余万元！ ... 怎么快速找到这里？ 通过手机浏览器收藏该页面，或添加至手机桌面即可。",
+      "url": "https://game.leiting.com/list/wd/news/8464",
       "sentiment": "neutral",
       "time": "2020-11-13 00:00",
       "tags": [
@@ -25581,11 +26003,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-c3Qvd2QvbmV3cy84NDY0",
+      "id": "nowcoder-lZjg1OTkwMDA4Lmh0bWw",
       "platform": "牛客",
-      "title": "“吉比特雷霆游戏”再次重击私服涉案金额6000余万元！",
-      "summary": "“吉比特雷霆游戏”再次重击私服涉案金额6000余万元！ ... 怎么快速找到这里？ 通过手机浏览器收藏该页面，或添加至手机桌面即可。",
-      "url": "https://game.leiting.com/list/wd/news/8464",
+      "title": "雷霆游戏再次重击私服，涉案金额6000余万元！",
+      "summary": "雷霆游戏再次重击私服，涉案金额6000余万元！ ... Copyright© 2004-2026吉比特雷霆游戏. 互联网违法和不良信息举报邮箱 ...",
+      "url": "https://www.leiting.com/terrace/news/news_detail_ff80808175bf45c50175c0ef85990008.html",
       "sentiment": "neutral",
       "time": "2020-11-13 00:00",
       "tags": [
@@ -25595,6 +26017,23 @@ window.MONITOR_DATA = {
       ],
       "category": "牛客",
       "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-11",
+      "platform": "牛客",
+      "title": "雷霆游戏官宣代理《像素危城》，全平台预约开启",
+      "summary": "在《像素危城》中，玩家将扮演身为退役特种兵的男主角，在怪物横行的世界中，展开一场又一场割草般爽快的战斗。破碎感强烈的战斗手感、精致的动作特效反馈 ...",
+      "url": "https://www.google.com/goto?url=CAESmgEBxCJF12paO8Xmxktl8oe87N7-oSQJHnu0YXVX2OnZK7RqL-nz6EspCkI0WmCcZnuIaqVS5K-RTAfX-MEEr1QSTAHkEVvZ87MNYZ1bmap11G0-so0s7Pq12JP4qQk4FalVVC3cOYBaxXQQPHP-1PzzeO5LagHLVrl2vlN9UEKcWMML5dm0TzRYgqM6xkhuvmm4YAITmLA1HfPd",
+      "sentiment": "neutral",
+      "time": "2020-11-13 00:00",
+      "tags": [
+        "牛客",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
     },
@@ -25676,24 +26115,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-394556185",
-      "platform": "牛客",
-      "title": "吉比特&雷霆游戏未来游戏制作人怎么样？",
-      "summary": "本人虽然喜欢游戏多年，但是还没有游戏制作的经验，最近才看到吉比特这个比赛，奖励挺诱人的但是离初赛截止日期没 ...",
-      "url": "https://www.zhihu.com/question/394556185",
-      "sentiment": "neutral",
-      "time": "2020-05-13 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "maimai-394556185",
       "platform": "脉脉",
       "title": "吉比特&雷霆游戏未来游戏制作人怎么样？",
@@ -25707,6 +26128,24 @@ window.MONITOR_DATA = {
         "雷霆游戏"
       ],
       "category": "脉脉",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-394556185",
+      "platform": "牛客",
+      "title": "吉比特&雷霆游戏未来游戏制作人怎么样？",
+      "summary": "本人虽然喜欢游戏多年，但是还没有游戏制作的经验，最近才看到吉比特这个比赛，奖励挺诱人的但是离初赛截止日期没 ...",
+      "url": "https://www.zhihu.com/question/394556185",
+      "sentiment": "neutral",
+      "time": "2020-05-13 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -25731,23 +26170,6 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-Q4OTc4MDAwMTNhNjVjMg",
-      "platform": "脉脉",
-      "title": "CH-3 十年經典仙俠收妖《問道》： 吉比特雷霆遊戲",
-      "summary": "立志做出差異化，雷霆遊戲最具特點的是像素風roguelike類，復古的街機遊戲既視感，加上隨機形成遊戲設置的回合制，使得這類遊戲有一大批忠實的粉絲，而吉 ...",
-      "url": "https://vocus.cc/article/5e3bbe97fd897800013a65c2",
-      "sentiment": "neutral",
-      "time": "2020-02-06 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
       "id": "nowcoder-Q4OTc4MDAwMTNhNjVjMg",
       "platform": "牛客",
       "title": "CH-3 十年經典仙俠收妖《問道》： 吉比特雷霆遊戲",
@@ -25760,6 +26182,23 @@ window.MONITOR_DATA = {
         "吉比特"
       ],
       "category": "牛客",
+      "topic": "公司综合",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "maimai-Q4OTc4MDAwMTNhNjVjMg",
+      "platform": "脉脉",
+      "title": "CH-3 十年經典仙俠收妖《問道》： 吉比特雷霆遊戲",
+      "summary": "立志做出差異化，雷霆遊戲最具特點的是像素風roguelike類，復古的街機遊戲既視感，加上隨機形成遊戲設置的回合制，使得這類遊戲有一大批忠實的粉絲，而吉 ...",
+      "url": "https://vocus.cc/article/5e3bbe97fd897800013a65c2",
+      "sentiment": "neutral",
+      "time": "2020-02-06 00:00",
+      "tags": [
+        "脉脉",
+        "吉比特"
+      ],
+      "category": "脉脉",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -25840,19 +26279,20 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-YWE0ZDYyNmViMi5odG1s",
-      "platform": "牛客",
+      "id": "zhihu-YWE0ZDYyNmViMi5odG1s",
+      "platform": "知乎",
       "title": "雷霆游戏荣获“2014年度最佳自研厂商”",
       "summary": "作为厦门吉比特网络技术股份有限公司的子公司，雷霆游戏秉持了吉比特“创造美好体验”的理念，集结了吉比特的精英研发团队，自主研运了广受好评的3D战斗 ...",
       "url": "https://www.leiting.com/terrace/mobile/news/news_detail_ff808081495fed120149cbaa4d626eb2.html",
       "sentiment": "positive",
       "time": "2018-06-21 00:00",
       "tags": [
-        "牛客",
+        "知乎",
         "吉比特",
         "雷霆游戏"
       ],
-      "category": "牛客",
+      "source": "serp",
+      "category": "知乎",
       "topic": "理念价值观",
       "section": "舆情",
       "pushable": true
@@ -25876,20 +26316,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "zhihu-YWE0ZDYyNmViMi5odG1s",
-      "platform": "知乎",
+      "id": "nowcoder-YWE0ZDYyNmViMi5odG1s",
+      "platform": "牛客",
       "title": "雷霆游戏荣获“2014年度最佳自研厂商”",
       "summary": "作为厦门吉比特网络技术股份有限公司的子公司，雷霆游戏秉持了吉比特“创造美好体验”的理念，集结了吉比特的精英研发团队，自主研运了广受好评的3D战斗 ...",
       "url": "https://www.leiting.com/terrace/mobile/news/news_detail_ff808081495fed120149cbaa4d626eb2.html",
       "sentiment": "positive",
       "time": "2018-06-21 00:00",
       "tags": [
-        "知乎",
+        "牛客",
         "吉比特",
         "雷霆游戏"
       ],
-      "source": "serp",
-      "category": "知乎",
+      "category": "牛客",
       "topic": "理念价值观",
       "section": "舆情",
       "pushable": true
@@ -25914,11 +26353,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-SVmFJVEV1dktvdDlnb2o",
+      "id": "maimai-NjEyNTg5MzFfMjA0ODI0",
       "platform": "脉脉",
       "title": "专访雷霆游戏CEO翟健：做游戏，如果什么火了就要远离它",
       "summary": "但是《地下城堡》1、2，以及《不思议迷宫》的口碑大卖，或许让吉比特和雷霆游戏更加坚定了和过去的传统告别，从而走不同的路线。 近日，我们与雷霆游戏 ...",
-      "url": "/goto?url=CAESYgHrOzAVDROrVAM8k3-CSgFvreAN97cCHNgAEn5pGZ42nsIee9vhI6GcVOjGKXXTDSMTpnceZ6RVoK-Q1aSx6OJdmNnkPr65Yfz3_JAhQyQZOexhJbyfJRVaITEuvKot9goj",
+      "url": "https://www.sohu.com/a/161258931_204824",
       "sentiment": "neutral",
       "time": "2017-07-31 00:00",
       "tags": [
@@ -25927,6 +26366,42 @@ window.MONITOR_DATA = {
         "雷霆游戏"
       ],
       "category": "脉脉",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-mNEloRTlpejFZZldBR3M",
+      "platform": "牛客",
+      "title": "专访雷霆游戏CEO翟健：做游戏，如果什么火了就要远离它",
+      "summary": "但是《地下城堡》1、2，以及《不思议迷宫》的口碑大卖，或许让吉比特和雷霆游戏更加坚定了和过去的传统告别，从而走不同的路线。 近日，我们与雷霆游戏 ...",
+      "url": "/goto?url=CAESYgHrOzAVTJNkNQwQEqj1KTFiJipdM7jkWYS5E5jbyF0CiveM90plmojSVyRB6MupMnZ16xCXuyF9LVT8x6GYFanoFaj0-8kQaebgbm5CFn8Mr2CK00Y8Tf4IhE9iz1YfWAGs",
+      "sentiment": "neutral",
+      "time": "2017-07-31 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
+      "topic": "产品游戏",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-NjEyNTg5MzFfMjA0ODI0",
+      "platform": "牛客",
+      "title": "专访雷霆游戏CEO翟健：做游戏，如果什么火了就要远离它",
+      "summary": "但是《地下城堡》1、2，以及《不思议迷宫》的口碑大卖，或许让吉比特和雷霆游戏更加坚定了和过去的传统告别，从而走不同的路线。 近日，我们与雷霆游戏 ...",
+      "url": "https://www.sohu.com/a/161258931_204824",
+      "sentiment": "neutral",
+      "time": "2017-07-31 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
@@ -25952,47 +26427,11 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-NjEyNTg5MzFfMjA0ODI0",
-      "platform": "牛客",
-      "title": "专访雷霆游戏CEO翟健：做游戏，如果什么火了就要远离它",
-      "summary": "但是《地下城堡》1、2，以及《不思议迷宫》的口碑大卖，或许让吉比特和雷霆游戏更加坚定了和过去的传统告别，从而走不同的路线。 近日，我们与雷霆游戏 ...",
-      "url": "https://www.sohu.com/a/161258931_204824",
-      "sentiment": "neutral",
-      "time": "2017-07-31 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-mNEloRTlpejFZZldBR3M",
-      "platform": "牛客",
-      "title": "专访雷霆游戏CEO翟健：做游戏，如果什么火了就要远离它",
-      "summary": "但是《地下城堡》1、2，以及《不思议迷宫》的口碑大卖，或许让吉比特和雷霆游戏更加坚定了和过去的传统告别，从而走不同的路线。 近日，我们与雷霆游戏 ...",
-      "url": "/goto?url=CAESYgHrOzAVTJNkNQwQEqj1KTFiJipdM7jkWYS5E5jbyF0CiveM90plmojSVyRB6MupMnZ16xCXuyF9LVT8x6GYFanoFaj0-8kQaebgbm5CFn8Mr2CK00Y8Tf4IhE9iz1YfWAGs",
-      "sentiment": "neutral",
-      "time": "2017-07-31 00:00",
-      "tags": [
-        "牛客",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "牛客",
-      "topic": "产品游戏",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "maimai-NjEyNTg5MzFfMjA0ODI0",
+      "id": "maimai-SVmFJVEV1dktvdDlnb2o",
       "platform": "脉脉",
       "title": "专访雷霆游戏CEO翟健：做游戏，如果什么火了就要远离它",
       "summary": "但是《地下城堡》1、2，以及《不思议迷宫》的口碑大卖，或许让吉比特和雷霆游戏更加坚定了和过去的传统告别，从而走不同的路线。 近日，我们与雷霆游戏 ...",
-      "url": "https://www.sohu.com/a/161258931_204824",
+      "url": "/goto?url=CAESYgHrOzAVDROrVAM8k3-CSgFvreAN97cCHNgAEn5pGZ42nsIee9vhI6GcVOjGKXXTDSMTpnceZ6RVoK-Q1aSx6OJdmNnkPr65Yfz3_JAhQyQZOexhJbyfJRVaITEuvKot9goj",
       "sentiment": "neutral",
       "time": "2017-07-31 00:00",
       "tags": [
@@ -26044,21 +26483,19 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "nowcoder-36659279",
-      "platform": "牛客",
+      "id": "maimai-5OGVTSlBXR2U2ZERzRVE",
+      "platform": "脉脉",
       "title": "厦门吉比特的分公司雷霆游戏怎么样？",
       "summary": "营销岗，基本工资5500，不提供住房，可以去吗？哪位有经验的前辈给点建议啊",
-      "url": "https://www.zhihu.com/question/36659279",
+      "url": "https://www.google.com/goto?url=CAESYwHEIkXXJpDRCXW53CSmX64DXamQneEmgDWk28YglkfvgaPLojfruv3VU7QoaWQ19_c2RmsnWaEoo88HMtTjiVyrXB5XANY6-N6wKBLrp_4FsQfifyXiLofy8eSJPWGe6dDsEQ",
       "sentiment": "neutral",
       "time": "2015-10-19 00:00",
       "tags": [
-        "牛客",
+        "脉脉",
         "吉比特",
         "雷霆游戏"
       ],
-      "lastChange": "2026-11-17 17:42",
-      "changeNote": "标题、摘要有更新",
-      "category": "牛客",
+      "category": "脉脉",
       "topic": "公司综合",
       "section": "舆情",
       "pushable": true
@@ -26084,38 +26521,22 @@ window.MONITOR_DATA = {
       "pushable": true
     },
     {
-      "id": "maimai-5OGVTSlBXR2U2ZERzRVE",
-      "platform": "脉脉",
+      "id": "nowcoder-36659279",
+      "platform": "牛客",
       "title": "厦门吉比特的分公司雷霆游戏怎么样？",
       "summary": "营销岗，基本工资5500，不提供住房，可以去吗？哪位有经验的前辈给点建议啊",
-      "url": "https://www.google.com/goto?url=CAESYwHEIkXXJpDRCXW53CSmX64DXamQneEmgDWk28YglkfvgaPLojfruv3VU7QoaWQ19_c2RmsnWaEoo88HMtTjiVyrXB5XANY6-N6wKBLrp_4FsQfifyXiLofy8eSJPWGe6dDsEQ",
+      "url": "https://www.zhihu.com/question/36659279",
       "sentiment": "neutral",
       "time": "2015-10-19 00:00",
-      "tags": [
-        "脉脉",
-        "吉比特",
-        "雷霆游戏"
-      ],
-      "category": "脉脉",
-      "topic": "公司综合",
-      "section": "舆情",
-      "pushable": true
-    },
-    {
-      "id": "nowcoder-25342693",
-      "platform": "牛客",
-      "title": "厦门吉比特游戏公司怎么样？ - 翟健的回答",
-      "summary": "1、吉比特以及雷霆游戏是一家只想扎根游戏行业，坚持创造美好游戏理念的研发和运营的公司，也许现在还没达到，但这是目标。 2、在公司赚钱的前提下 ...",
-      "url": "https://www.zhihu.com/question/25342693/answer/108489415",
-      "sentiment": "neutral",
-      "time": "2014-09-12 00:00",
       "tags": [
         "牛客",
         "吉比特",
         "雷霆游戏"
       ],
+      "lastChange": "2026-11-17 17:42",
+      "changeNote": "标题、摘要有更新",
       "category": "牛客",
-      "topic": "理念价值观",
+      "topic": "公司综合",
       "section": "舆情",
       "pushable": true
     },
@@ -26133,6 +26554,24 @@ window.MONITOR_DATA = {
         "雷霆游戏"
       ],
       "category": "脉脉",
+      "topic": "理念价值观",
+      "section": "舆情",
+      "pushable": true
+    },
+    {
+      "id": "nowcoder-25342693",
+      "platform": "牛客",
+      "title": "厦门吉比特游戏公司怎么样？ - 翟健的回答",
+      "summary": "1、吉比特以及雷霆游戏是一家只想扎根游戏行业，坚持创造美好游戏理念的研发和运营的公司，也许现在还没达到，但这是目标。 2、在公司赚钱的前提下 ...",
+      "url": "https://www.zhihu.com/question/25342693/answer/108489415",
+      "sentiment": "neutral",
+      "time": "2014-09-12 00:00",
+      "tags": [
+        "牛客",
+        "吉比特",
+        "雷霆游戏"
+      ],
+      "category": "牛客",
       "topic": "理念价值观",
       "section": "舆情",
       "pushable": true
@@ -26172,6 +26611,74 @@ window.MONITOR_DATA = {
       "topic": "产品游戏",
       "section": "舆情",
       "pushable": true
+    },
+    {
+      "id": "xhs-d5539875-3d4d-48d6-b670-57e39b5ca5b7#1795932432324",
+      "platform": "小红书",
+      "title": "",
+      "summary": "👍0 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/d5539875-3d4d-48d6-b670-57e39b5ca5b7#1795932432324?xsec_token=ABtTFV5SJM4Zt6PgyeJSVI5vl3H8uoTRYinSMT1TySVoIf18dLKVAWJeGFstXbUWbLUKW7p0I5kW2WDjIZNBt3cbwb_6_4tk4i3lpMbyc2IOc=",
+      "sentiment": "neutral",
+      "time": "",
+      "tags": [
+        "小红书",
+        "吉比特",
+        "👍0"
+      ],
+      "category": "小红书",
+      "_srcKw": "吉比特",
+      "topic": "公司综合"
+    },
+    {
+      "id": "xhs-50802743-8897-4945-b109-ff9beafdfe2f#1795932433152",
+      "platform": "小红书",
+      "title": "",
+      "summary": "👍0 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/50802743-8897-4945-b109-ff9beafdfe2f#1795932433152?xsec_token=ABofvxtFH9ZcrhjuPtrr4k8bEhoPqngvoxC2K4-BHGob5CledRrUjCIRprPJxpPfuxPmDbvWw-dUPhFQCMfQbkyOk5ex8YTdfw6Zp4BzSEQao=",
+      "sentiment": "neutral",
+      "time": "",
+      "tags": [
+        "小红书",
+        "吉比特",
+        "👍0"
+      ],
+      "category": "小红书",
+      "_srcKw": "吉比特",
+      "topic": "公司综合"
+    },
+    {
+      "id": "xhs-6e440200-f20c-4fe0-9cfd-8211147cb95b#1795932441266",
+      "platform": "小红书",
+      "title": "",
+      "summary": "👍0 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/6e440200-f20c-4fe0-9cfd-8211147cb95b#1795932441266?xsec_token=ABRgGEB9EDh56F8oSwG6UwY3q9wJDaeGnTDoBmbaYt9On9FVXL_m6thVEEvSq1gM1zZv3hua1vYu3IW_W0qXFVYNtAzX0ghCb61ryTCZa6DvI=",
+      "sentiment": "neutral",
+      "time": "",
+      "tags": [
+        "小红书",
+        "雷霆游戏",
+        "👍0"
+      ],
+      "category": "小红书",
+      "_srcKw": "雷霆游戏",
+      "topic": "公司综合"
+    },
+    {
+      "id": "xhs-c7b4d30e-af1d-494e-b260-25e86743b4ed#1795932442277",
+      "platform": "小红书",
+      "title": "",
+      "summary": "👍0 收藏0",
+      "url": "https://www.xiaohongshu.com/explore/c7b4d30e-af1d-494e-b260-25e86743b4ed#1795932442277?xsec_token=ABVnd6yQfIzgTT9egIBRPSzzr48qCyd9dfJQvgKdrRfiqKvAPHADVczW510v1UW0RlclHU2HonF0xS_FMDPGdS_EPLzJaC87cbt2HVPiZVjy8=",
+      "sentiment": "neutral",
+      "time": "",
+      "tags": [
+        "小红书",
+        "雷霆游戏",
+        "👍0"
+      ],
+      "category": "小红书",
+      "_srcKw": "雷霆游戏",
+      "topic": "公司综合"
     },
     {
       "id": "maimai-1886207695",
@@ -37834,516 +38341,6 @@ window.MONITOR_DATA = {
       "topic": "招聘求职",
       "section": "舆情",
       "pushable": true
-    },
-    {
-      "id": "media-21xnpo",
-      "platform": "触乐",
-      "title": "触乐本周行业大事：《GTA6》首周末销量预估超4490万份，《蓝色星原：旅谣》流水破亿，年末二游混战正式拉开序幕",
-      "summary": "■ 北京市出版版权协会主办的游戏年会在京举行 11月25日，由北京市出版版权协会主办的游戏年会在北京国家会议中心举行，本次年会由北京朝阳国家文化产业创新实验区管理委员会、北京市朝阳区奥运村街道办事处协办，以&ldquo;智汇京游，竞驰新程&rdquo;为主题。 本次年会设置了四场特色配套活动，覆盖产业出海、合规维权、安全防护、政企服务多个维度，在25日下午同步开展。 本次年会是北京市出版版权协会举办的首次年会，集中展示北京游戏产业年度发",
-      "url": "http://www.chuapp.com/article/291796.html",
-      "sentiment": "negative",
-      "time": "2026-11-28 19:03",
-      "tags": [
-        "触乐",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "经营管理"
-    },
-    {
-      "id": "media-1kw1bh",
-      "platform": "触乐",
-      "title": "游戏大厂都在投入的AI漫剧，中小团队却用不起",
-      "summary": "&ldquo;啊？真出剧了，我还以为广告呢？&rdquo;这是一条来自3D AI短剧《全球淹没，我靠净水器称霸末日》的评论。 这部短剧是益世界《疯狂水世界》官方自制的衍生作品，今年8月在红果漫剧、火龙漫剧、抖音等多平台上线。它沿用了游戏的世界观，同时增加了网文爽剧常见的&ldquo;底层逆袭&rdquo;情节元素。目前，该部短剧在抖音总播放量已超346.9万。 《疯狂水世界》官方短剧《全球淹没，我靠净水器称霸末日》 2026年以来，AI",
-      "url": "http://www.chuapp.com/article/291797.html",
-      "sentiment": "positive",
-      "time": "2026-11-27 19:05",
-      "tags": [
-        "触乐",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8ck8f",
-      "platform": "GameLook",
-      "title": "游戏人热议：《GTA6》有哪些不可思议之处？",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/《GTA6》已经上线差不多一周时间了，这一周时间我们已经听到了太多《GTA6》在数据层面创造历史的消息，包括MC站媒体评...",
-      "url": "http://www.gamelook.com.cn/2026/11/607358/",
-      "sentiment": "positive",
-      "time": "2026-11-27 10:59",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8chbd",
-      "platform": "GameLook",
-      "title": "育碧要求新立项游戏用AI、不用AI必须给解释！引发员工吐槽",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/接连在生成式AI领域动作频频的育碧，近日又一次整出了新活。 先是上周高调成立了专注于生成式AI的子公司Motherbra...",
-      "url": "http://www.gamelook.com.cn/2026/11/607396/",
-      "sentiment": "negative",
-      "time": "2026-11-27 09:13",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "经营管理"
-    },
-    {
-      "id": "media-fyyr1z",
-      "platform": "游戏陀螺",
-      "title": "七年研发、三年创收534亿元，这款休闲游戏再创记录",
-      "summary": "近日，Scopely官宣旗下休闲游戏《Monopoly Go》玩家累计支出突破80亿美元（约534亿元人民币）。 这一成绩在2026年夏季达成，较2025年公布的60亿美元有明显增长。 《Monopoly Go》于2023年4月正式上线，项目研发周期长达七年。游戏上线不到半年，玩家累计支出突破10亿美元，上线一周年达到30亿美元，直至2026年夏季跨过80亿美元关口，从首发算起历时三年有余。 目前该游戏的收入主要来自应用内购买，以及网页",
-      "url": "https://www.youxituoluo.com/535096.html",
-      "sentiment": "positive",
-      "time": "2026-11-26 23:02",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-gg0dg6",
-      "platform": "游戏陀螺",
-      "title": "超3000万预约，上海厂商今天把「没人做过」的大世界二游做成了",
-      "summary": "今天，《蓝色星原：旅谣》（以下简称《蓝色星原》）正式公测了。 作为今年市场上压箱底的美少女捉宠大世界二游，《蓝色星原》上线前就已经达成了全网3000万玩家预约。 目前，游戏在B站的评价也稳定在9.2的高分。 回过头来看，这款产品的首次亮相依然让人印象深刻：作为蛮啾旗下首款3D大世界旗舰产品，它既有&ldquo;蛮啾味&rdquo;美少女的熟悉感，又有奇波的新鲜感，还带着浓厚的异世界王道冒险氛围。 而今天，《蓝色星原》正式交出了答卷：这款",
-      "url": "https://www.youxituoluo.com/535095.html",
-      "sentiment": "positive",
-      "time": "2026-11-26 19:16",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "企业文化"
-    },
-    {
-      "id": "media-gx1zud",
-      "platform": "游戏陀螺",
-      "title": "日本畅销榜第一：出版数十本轻小说的作家，烧光积蓄转行做游戏？",
-      "summary": "《异病侦探》曾登上日本Steam畅销榜第一。 来自日本玩家的喜好与讨论，让制作人小鹿感到意外，但在接受游戏陀螺采访时，他说，游戏仍在回本过程中。 为了把项目撑下来，小鹿投入了个人存款，也借了一些钱：&ldquo;现在就是已经烧干了，大概这种感觉。&rdquo; 在进入游戏行业之前，他已经出版过数十本轻小说，通过台湾角川的轻小说比赛获奖出道，与多家出版社合作。 后来，他选择封笔，重新学习如何做游戏，理由很直接：&ldquo;想让自己的故事",
-      "url": "https://www.youxituoluo.com/535094.html",
-      "sentiment": "positive",
-      "time": "2026-11-26 18:04",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "公司综合"
-    },
-    {
-      "id": "media-a8d9jh",
-      "platform": "GameLook",
-      "title": "腾讯魔方新游戏《狩》首曝，没练过连招的朋友能一起玩吗？",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/动作游戏大概是最容易让人在屏幕前手痒的游戏。看别人把对手挑上天，再一套连招砸回地面，谁都知道这一套打得漂亮。 可等朋友让...",
-      "url": "http://www.gamelook.com.cn/2026/11/607224/",
-      "sentiment": "neutral",
-      "time": "2026-11-26 10:00",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8d5u0",
-      "platform": "GameLook",
-      "title": "《昭和米国物语》再次跳票：2027年10月28日发售、内容已全部完成",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/在不久前《影之刃零》上线并取得优异市场表现后，GameLook曾说这反映了国产单机游戏行业已经取得了脚踏实地的进...",
-      "url": "http://www.gamelook.com.cn/2026/11/607274/",
-      "sentiment": "neutral",
-      "time": "2026-11-26 09:58",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8d7yn",
-      "platform": "GameLook",
-      "title": "“二游大佬”散爆乔迁！首次在上海拥有独栋办公楼，全力冲刺新游戏",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/昨天（11月24日），散爆网络正式宣布搬进新的办公地址，这是散爆成立十一年来首次拥有独栋办公大楼。 此前散爆是在...",
-      "url": "http://www.gamelook.com.cn/2026/11/607248/",
-      "sentiment": "neutral",
-      "time": "2026-11-26 09:53",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8d9hr",
-      "platform": "GameLook",
-      "title": "《因缘精灵》三测开启：米哈游的老绝活与新花样",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 GameLook报道/今天（11月25日），米哈游的《崩坏：因缘精灵》（以下简称为《因缘精灵》）开启了三测。 作为崩坏IP的新一代旗舰...",
-      "url": "http://www.gamelook.com.cn/2026/11/607226/",
-      "sentiment": "neutral",
-      "time": "2026-11-26 09:48",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "公司综合"
-    },
-    {
-      "id": "media-a8d51l",
-      "platform": "GameLook",
-      "title": "制作人卢克：“游戏一定要自己也爱玩”，《DNF手游》迎来大重构",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/11月的成都，DNF嘉年华（DNFU2026）的热度还未散去。在这场汇聚了DNF IP旗下五款产品的年度盛会上，DNF手...",
-      "url": "http://www.gamelook.com.cn/2026/11/607286/",
-      "sentiment": "neutral",
-      "time": "2026-11-26 08:12",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-fs8p5b",
-      "platform": "触乐",
-      "title": "做出百万销量爆款后，他们现在不做超过一年半的项目",
-      "summary": "&ldquo;当时已经不想考虑太多，做完了赶紧上。&rdquo;2024年1月底，折腾近三年，&ldquo;奥秘之家&rdquo;终于上架了国风解谜游戏《山河旅探》。当时正是春节前夕，陈振没事会打开Steam瞄一眼后台&mdash;&mdash;越看他越心灰意冷，觉得游戏恐怕要&ldquo;扑街&rdquo;了。 陈振是奥秘之家的联合创始人。当时，他对这个结果不太意外。&ldquo;我们花了不少功夫做推广，但折腾到上线前，愿望单也没过3",
-      "url": "http://www.chuapp.com/article/291788.html",
-      "sentiment": "positive",
-      "time": "2026-11-26 00:30",
-      "tags": [
-        "触乐",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "理念价值观"
-    },
-    {
-      "id": "media-ic6v0y",
-      "platform": "游戏陀螺",
-      "title": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo",
-      "summary": "2026年11月24日，广州&mdash;&mdash;跨境支付风险管理服务商跨拒通SecureGo与全球领先的AI营销科技企业钛动科技正式举行品牌战略合作签约仪式。 双方将整合全球营销与跨境交易风险管理领域的专业资源，围绕游戏、电商及数字业务出海需求，探索营销增长与交易风控的协同服务模式。 近年来，游戏出海持续升温，AI技术进一步提升了海外市场洞察、广告投放和用户运营效率。通过 Facebook、Google、TikTok 等媒体渠道",
-      "url": "https://www.youxituoluo.com/535091.html",
-      "sentiment": "positive",
-      "time": "2026-11-25 18:52",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "经营管理"
-    },
-    {
-      "id": "media-a8dv47",
-      "platform": "GameLook",
-      "title": "《甄嬛传》小游戏大乱斗，有人靠AI漫剧摸到微信畅销榜第16名！",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/很长一段时间里，国内游戏行业对「女性向游戏」的认知，几乎与叠纸代表的乙女游戏划上等号。这类游戏特征很明显：精致的美术乃至...",
-      "url": "http://www.gamelook.com.cn/2026/11/607141/",
-      "sentiment": "neutral",
-      "time": "2026-11-25 10:33",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "公司综合"
-    },
-    {
-      "id": "media-a8ducn",
-      "platform": "GameLook",
-      "title": "耗时数年《饥困荒野》国服今日发布！世纪华通向腾讯兑现承诺",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/今天（11月24日），由腾讯代理发行、盛趣游戏研发的《饥困荒野》正式上线。这是一款由 Klei 正版授权的饥荒IP改编沙...",
-      "url": "http://www.gamelook.com.cn/2026/11/607152/",
-      "sentiment": "positive",
-      "time": "2026-11-25 10:32",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8dsso",
-      "platform": "GameLook",
-      "title": "魔方新游《异人之下》定档12月17日！年末“二游大混战”全部就位",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/临近11月底，2026年年末国内游戏市场的“神仙打架”局势已经彻底明朗。 此前各家大厂的新游相继公布档期，把跨年时间表排...",
-      "url": "http://www.gamelook.com.cn/2026/11/607175/",
-      "sentiment": "neutral",
-      "time": "2026-11-25 10:05",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8dvo0",
-      "platform": "GameLook",
-      "title": "俄罗斯要搞游戏版号？考虑强制游戏许可，并允许安全局获取玩家数据",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/据《莫斯科时报》消息，俄罗斯当局正在考虑对游戏实施强制性的发行许可制度，同时还会设定相关监控要求，以便联邦安全局（FSB...",
-      "url": "http://www.gamelook.com.cn/2026/11/607139/",
-      "sentiment": "neutral",
-      "time": "2026-11-25 09:25",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "经营管理"
-    },
-    {
-      "id": "media-t8863f",
-      "platform": "游戏陀螺",
-      "title": "手握3款Top 30出海榜单产品，这家华南大厂正式切入二合赛道",
-      "summary": "在今年的出海游戏中，三七互娱在自己擅长的SLG阵地交出了两大新作： 《Last Asylum: Plague》和《Z Route:Redemption》。 凭借这两款SLG新品，加上长青产品《Puzzles &amp; Survival》，三七互娱在Sensor Tower统计的中国出海收入Top 30榜单里同时占据了三个席位。 但在SLG之外，这家老牌厂商今年悄悄在另一个出海热门赛道落下了子。 今年6月，三七互娱旗下首款二合产品《Me",
-      "url": "https://www.youxituoluo.com/535089.html",
-      "sentiment": "neutral",
-      "time": "2026-11-24 22:57",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "公司综合"
-    },
-    {
-      "id": "media-u6bevt",
-      "platform": "游戏陀螺",
-      "title": "英雄联盟的王牌女团K/DA，这次给大学生们组了个不一样的局",
-      "summary": "11月初，英雄联盟的人气女团K/DA迎来了第三代回归，分别在《英雄联盟》和《英雄联盟手游》上线不同主题风格的&ldquo;打歌服&rdquo;。 时隔六年，K/DA新EP《FIRESTARTER》上线，首支同名MV在24小时内拿下920万次播放，刷新了女团在 YouTube 的首日播放纪录。在B站，这支MV的播放量也接近480万。 11月14日，K/DA还和True Damage一起登上了《英雄联盟》全球总决赛开幕式，在布鲁克林巴克莱中",
-      "url": "https://www.youxituoluo.com/535087.html",
-      "sentiment": "positive",
-      "time": "2026-11-24 18:14",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8eglh",
-      "platform": "GameLook",
-      "title": "“猫咪游戏专业户”来中国踢馆：上线抖音微信小游戏，月收入破5000万！",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/小游戏，是这几年中国游戏版图里最具辨识度的阵地之一，甚至成为海外同行观望学习的对象。 不只有《Whiteout Surv...",
-      "url": "http://www.gamelook.com.cn/2026/11/607062/",
-      "sentiment": "positive",
-      "time": "2026-11-24 10:54",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-und1a0",
-      "platform": "游戏陀螺",
-      "title": "汉末十周年 制作人众筹开发新产品《汉末霸业：再起》",
-      "summary": "2016年启动的三国历史策略游戏《汉末霸业》，至今已经走过十年。近日，《汉末霸业》制作人邓钢（网名：浪子韩柏）发布了一段十周年特别分享视频，回顾了团队过去十年的开发历程，并首次较为系统地展示了此前续作开发过程中积累的部分内容。同时，基于这些开发积累打造的新作《汉末霸业：再起》，也正式开启了众筹，希望借助玩家的支持，让项目重新踏上开发征程。 十年开发历程：一款游戏背后的坚持与遗憾 《汉末霸业》是一款以东汉末年三国历史为背景的策略模拟游戏。",
-      "url": "https://www.youxituoluo.com/535086.html",
-      "sentiment": "neutral",
-      "time": "2026-11-24 01:51",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "理念价值观"
-    },
-    {
-      "id": "media-v4eno7",
-      "platform": "游戏陀螺",
-      "title": "腾讯Q3游戏收入665亿，网易游戏收入下滑，《GTA6》首日销售额超253亿元｜陀螺周报",
-      "summary": "随着这些年国内游戏厂商声量壮大，中国游戏全球化、区域化新品布局，以及中国厂商在宣发联动、投资并购等领域的动作日益频繁。在越来越多成功案例的推动下，我们是否能从中寻找适合自己的新机遇？每周末，我们将为大家盘点一周的产业要点。 业内声音🔊 &mdash;&mdash;&ldquo;短剧今年呈现爆炸式发展，对用户注意力的吸引力巨大，短期内确实会对游戏产生影响。&rdquo; 11月19日晚，网易举行2026年第三季度业绩电话会。面对投资者有",
-      "url": "https://www.youxituoluo.com/535085.html",
-      "sentiment": "negative",
-      "time": "2026-11-23 23:12",
-      "tags": [
-        "游戏陀螺",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "经营管理"
-    },
-    {
-      "id": "media-i5gt4a",
-      "platform": "触乐",
-      "title": "《星际理想国》删档测试：野心勃勃的开放宇宙",
-      "summary": "&ldquo;问题很多，但是问题不大，需要耐心玩。&rdquo;一位玩家在《星际理想国》测试群里这样说。在一款刚刚开放测试的游戏里，玩家愿意花多少时间去适应这些&ldquo;不大的问题&rdquo;，又能从中得到多少乐趣？ 11月18日，由像素软件研发、腾讯游戏发行的开放宇宙沙盒游戏《星际理想国》开启了首次删档公开测试&ldquo;比邻星测试&rdquo;，这款游戏最早在2024年腾讯游戏发布会上亮相，当时还叫《硅基宇宙》。他们邀请了墨",
-      "url": "http://www.chuapp.com/article/291783.html",
-      "sentiment": "negative",
-      "time": "2026-11-23 17:37",
-      "tags": [
-        "触乐",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8ek98",
-      "platform": "GameLook",
-      "title": "二游大佬傲娇：“8款游戏成了7款，成功率高达88%”，老板拍板：再做7个游戏！",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/做二游，什么样的新作算打赢了一仗？ 拿国内厂商来说，鹰角能拿出《明日方舟：终末地》开服两周全球全平台流水超过12亿元的成...",
-      "url": "http://www.gamelook.com.cn/2026/11/607014/",
-      "sentiment": "neutral",
-      "time": "2026-11-23 11:51",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-a8skib",
-      "platform": "GameLook",
-      "title": "“AI垃圾” 堵死Steam：过审时间几天变几周，有独游被卡到错过发售日",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 游戏发售前夕，TwoMenGames 大概还在改商店页的图和文案。游戏做完了、测试结束了、demo也放出去了。唯一没到位的是Valve...",
-      "url": "http://www.gamelook.com.cn/2026/11/606933/",
-      "sentiment": "neutral",
-      "time": "2026-11-23 09:51",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "公司综合"
-    },
-    {
-      "id": "media-a8t33e",
-      "platform": "GameLook",
-      "title": "“上班摸鱼神器”！《挂币英雄》Steam在线破 4.3万人，好评率却卡在一半",
-      "summary": "【GameLook专稿，未经允许禁止转载！】 晚上十点，方案还差最后两页。你把游戏窗口拖到屏幕最底下，本来只想看一眼，结果发现那条战斗带里的小人正自己往前冲、自己砍怪、自己捡钱，金...",
-      "url": "http://www.gamelook.com.cn/2026/11/606891/",
-      "sentiment": "positive",
-      "time": "2026-11-23 09:41",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "公司综合"
-    },
-    {
-      "id": "media-a8smm3",
-      "platform": "GameLook",
-      "title": "《原神》IP新项目曝光，UE5新概念PVP；AI时代下技术人员应该如何成长？",
-      "summary": "【GameLook专稿，禁止转载！】 GameLook报道/昨天（11月19日），米哈游在电子科技大学举行了一场校招宣讲会，主讲人为《原神》项目技术负责人王萌。由于本场宣讲会是面向...",
-      "url": "http://www.gamelook.com.cn/2026/11/606908/",
-      "sentiment": "neutral",
-      "time": "2026-11-23 09:38",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "招聘求职"
-    },
-    {
-      "id": "media-a8sg30",
-      "platform": "GameLook",
-      "title": "一款未上线的游戏全额退款，网易这个团队准备做点不一样的",
-      "summary": "【GamneLook专稿。未经允许禁止转载！】 GameLook报道/一款尚处在研发阶段的游戏，突然宣布为过往付费测试玩家办理全额退款。 这件事，放在游戏行业里并不常见。 11月1...",
-      "url": "http://www.gamelook.com.cn/2026/11/606992/",
-      "sentiment": "neutral",
-      "time": "2026-11-23 08:59",
-      "tags": [
-        "GameLook",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
-    },
-    {
-      "id": "media-veq85q",
-      "platform": "触乐",
-      "title": "触乐本周行业大事：腾讯网易Q3财报发布，《哈利波特：魔法觉醒》宣布停运，《GTA 6》发售席卷全球市场",
-      "summary": "■ 腾讯Q3财报：游戏总收入665亿，本土增长11% 腾讯2026年第三季度财报于11月18日公布。网络游戏业务总收入665亿元，同比增长5%。其中，本土市场游戏收入476亿元，同比增长11%；国际市场游戏收入189亿元，同比下降9%。 本土游戏收入增长主要来自《三角洲行动》《无畏契约：源能行动》和《王者荣耀》等产品。《三角洲行动》DAU已突破5800万，上线两年仍在持续扩大用户规模。《无畏契约：源能行动》累计注册用户突破1亿。《王者荣",
-      "url": "http://www.chuapp.com/article/291776.html",
-      "sentiment": "positive",
-      "time": "2026-11-21 14:16",
-      "tags": [
-        "触乐",
-        "行业"
-      ],
-      "section": "行业",
-      "pushable": false,
-      "category": "游戏垂媒",
-      "topic": "产品游戏"
     }
   ]
 };
